@@ -35,10 +35,15 @@ jobs:
       - run: pip install -r requirements.txt
 
       - name: Fetch fund list, overview, fees, portfolio
+        id: fetch
+        continue-on-error: true # ไม่ให้งานหยุดก่อน commit; last_run.json จะบันทึก error ไว้
         run: python -m scraper.run weekly ${{ inputs.limit && format('--limit {0}', inputs.limit) || '' }}
 
       - name: Commit if data changed
         id: commit
+        env:
+          # ถ้าการดึงล้มเหลวทั้งงาน ให้ commit last_run.json ด้วย เพื่อให้เห็น error ใน repo
+          FORCE_META: ${{ steps.fetch.outcome == 'failure' && '1' || '' }}
         run: |
           scripts/commit-data.sh "data: weekly update $(TZ=Asia/Bangkok date +%F)"
 
@@ -47,3 +52,9 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run deploy-pages.yml --ref "${{ github.ref_name }}"
+
+      - name: Fail if fetch failed
+        if: steps.fetch.outcome == 'failure'
+        run: |
+          echo "การดึงข้อมูลล้มเหลวทั้งงาน ดูรายละเอียดใน data/meta/last_run.json" >&2
+          exit 1

@@ -41,3 +41,7 @@
   rules for scraper, data, web, workflows and tests, agents `data-auditor` and `web-reviewer`, skills
   `update-data`, `add-indicator`, `pre-push-check`. Written from the spec because the source folder
   `claude-setup/repo/` was not found.
+- 2026-12-08: Data workflows now commit `last_run.json` even when the whole fetch fails
+  (`continue-on-error` on the fetch step, `FORCE_META=1` in `commit-data.sh`), then fail the job so
+  the failure is visible. Note: scheduled workflows only run on the default branch (`main`), so the
+  cron starts after `develop` is merged into `main`.
