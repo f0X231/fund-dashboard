@@ -1,0 +1,74 @@
+name: deploy-pages
+
+# Build the static site from data/ and deploy it to GitHub Pages.
+# - push to main: code or data changed by a person (pushes made by the data workflows with
+#   GITHUB_TOKEN do not trigger workflows, so they are covered by workflow_run below)
+# - workflow_run: after each daily/weekly data update. Runs even when the update "failed",
+#   because a run stopped by the time budget or rate limiting still commits partial data.
+# workflow_run only fires for workflows on the default branch, so this starts working on main.
+on:
+  push:
+    branches: [main]
+  workflow_run:
+    workflows: [daily-update, weekly-update]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.event_name != 'workflow_run' || contains(fromJSON('["success", "failure"]'), github.event.workflow_run.conclusion)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # workflow_run: take the latest main, which includes the data commit just made
+          ref: ${{ github.event_name == 'workflow_run' && github.event.repository.default_branch || github.ref }}
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Build site data (web/public/data)
+        run: python -m scraper.run build
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+
+      - name: Install, test and build web
+        working-directory: web
+        run: |
+          npm ci
+          npm test
+          npm run build
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: web/dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

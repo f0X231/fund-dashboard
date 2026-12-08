@@ -17,9 +17,30 @@ Finnomena API ──(GitHub Actions: daily / weekly)──> scraper ──> data
 | `scraper.run build` | in deploy | raw + NAV → compact JSON for the site |
 
 Both data workflows share the concurrency group `data-update`, then run `scripts/commit-data.sh`,
-which commits only if something other than `data/meta/last_run.json` changed, and then triggers
-`deploy-pages.yml` (once it exists) with `gh workflow run`. Pushes made with `GITHUB_TOKEN` do not
-trigger other workflows, so that explicit dispatch is needed.
+which commits only if something other than `data/meta/last_run.json` changed (or the resume cursor
+moved). Pushes made with `GITHUB_TOKEN` do not trigger other workflows, so `deploy-pages.yml` listens
+to `workflow_run` of both data workflows (conclusion success or failure) as well as to pushes to `main`.
+
+## Deploy (`deploy-pages.yml`)
+
+`python -m scraper.run build` → `web/public/data/` → `npm ci && npm test && npm run build` (Vite copies
+`public/` into `dist/`) → `actions/upload-pages-artifact` → `actions/deploy-pages`. Pages source must
+be set to "GitHub Actions". The built JSON is never committed.
+
+## Web (`web/`)
+
+Vite + React + TypeScript, ECharts (modular imports, chart pages lazy-loaded). Hash routing so Pages
+needs no rewrites; Vite `base` is `/fund-dashboard/`.
+
+| Route | Page | Data loaded |
+|---|---|---|
+| `#/` | fund table: search, filters (broad category, AIMC category, AMC, risk), sort, compare checkboxes | `meta.json`, `funds.json` |
+| `#/risk` | risk vs return scatter (1y/3y/5y), click opens the fund | `funds.json` |
+| `#/fund/{id}` | detail, returns vs peer average, yearly returns, portfolio, NAV chart with EMA/Bollinger toggles and MACD/RSI/Stochastic panels | `funds/{id}.json`, `nav/{id}.json` |
+| `#/compare?ids=A,B` | 2–4 funds, cumulative return from a common start date | `funds.json`, `nav/{id}.json` per fund |
+
+Every page shows the data date from `meta.json` and the Thai disclaimer (in `components/Layout.tsx`).
+The compare selection is kept in `localStorage`.
 
 ## Scraper modules
 
@@ -34,7 +55,7 @@ trigger other workflows, so that explicit dispatch is needed.
 | `fetch_nav.py` | incremental NAV: skip if `performance.data_date` ≤ last date in file, otherwise smallest range covering the gap, append only missing dates |
 | `indicators.py` | EMA 20/50/90/200, MACD 12/26/9, RSI 14 (Wilder) + EMA5 signal, pseudo-Stochastic 14/3, Bollinger 20/2, streaks |
 | `clean.py` | parse/explode portfolio JSON, split region vs market, active filter, null handling, fee parsing, fund table |
-| `build_site_data.py` | writes `funds.json`, `filters.json`, `market.json`, `last_run.json`, `funds/{id}.json` |
+| `build_site_data.py` | writes `meta.json`, `funds.json`, `filters.json`, `market.json`, `funds/{id}.json`, `nav/{id}.json` |
 | `run.py` | CLI, writes `last_run.json`, exit 2 only if the main step failed completely |
 | `import_legacy.py` | one-off conversion of the notebook's CSV exports |
 

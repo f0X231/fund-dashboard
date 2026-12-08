@@ -3,7 +3,8 @@
 ระบบดึงข้อมูลกองทุนรวมไทยจาก [Finnomena](https://www.finnomena.com) ทุกวันด้วย GitHub Actions
 เก็บไว้ใน repo นี้ แล้วแสดงผลบนเว็บ static ที่ host บน GitHub Pages
 
-> สถานะ: ส่วน scraper และ workflow ดึงข้อมูลเสร็จแล้ว, ส่วนเว็บ (`web/`) และ `deploy-pages.yml` กำลังทำ
+> สถานะ: scraper, workflow ดึงข้อมูล, เว็บ (`web/`) และ `deploy-pages.yml` เสร็จแล้ว
+> เว็บ: https://f0x231.github.io/fund-dashboard/
 
 ## โครงสร้าง
 
@@ -129,13 +130,14 @@ Stochastic 14/3 (ใช้ NAV แทน high/low เพราะกองทุ
 
 | ไฟล์ | เนื้อหา |
 |---|---|
-| `last_run.json` | สำเนาจาก `data/meta/` สำหรับแสดงวันที่ข้อมูลล่าสุด |
-| `funds.json` | ตารางกองทั้งหมดสำหรับ Screener (`{columns, rows}`) |
+| `meta.json` | วันที่ข้อมูลล่าสุดและเวลาอัปเดต (จาก `last_run.json`) แสดงทุกหน้า |
+| `funds.json` | ตารางกองที่ยังเปิดอยู่สำหรับหน้าแรก (`{columns, rows}`) |
 | `filters.json` | ตัวเลือก filter: ประเภท, บลจ., ระดับความเสี่ยง, ประเภทภาษี |
 | `market.json` | จำนวนกอง ขนาดรวม และ median return 1/3/5 ปี ตามประเภท, บลจ., ความเสี่ยง, ภาษี |
-| `funds/{fund_id}.json` | รายละเอียดกอง, ผลตอบแทนเทียบค่าเฉลี่ยกลุ่ม, ผลตอบแทนรายปี, พอร์ต, NAV + indicator |
+| `funds/{fund_id}.json` | รายละเอียดกอง, ผลตอบแทนเทียบค่าเฉลี่ยกลุ่ม, ผลตอบแทนรายปี, พอร์ต |
+| `nav/{fund_id}.json` | NAV + indicator (โหลดเฉพาะตอนเปิดหน้ากองหรือหน้าเทียบ) |
 
-NAV ในไฟล์กองเก็บวันที่แบบระยะห่าง: `t0` คือวันแรก, `dt[i]` คือจำนวนวันจากแถวก่อนหน้า
+NAV ในไฟล์ `nav/` เก็บวันที่แบบระยะห่าง: `t0` คือวันแรก, `dt[i]` คือจำนวนวันจากแถวก่อนหน้า
 และ indicator มีเฉพาะ `FD_SITE_INDICATOR_ROWS` แถวสุดท้าย (เริ่มที่ index `ind_from`)
 
 ## GitHub Actions
@@ -144,12 +146,34 @@ NAV ในไฟล์กองเก็บวันที่แบบระย�
 |---|---|---|
 | `daily-update.yml` | จันทร์–ศุกร์ 22:00 น. และอังคาร–เสาร์ 05:00 น. (ไทย) | `scraper.run daily` ทำต่อจากจุดที่ค้าง แล้ว commit ถ้าข้อมูลเปลี่ยน |
 | `weekly-update.yml` | เสาร์ 08:00, 14:00 และอาทิตย์ 08:00 น. (ไทย) | `scraper.run weekly` ทำต่อจากจุดที่ค้าง แล้ว commit ถ้าข้อมูลเปลี่ยน |
-| `tests.yml` | ทุก push/PR ที่แก้ scraper | pytest |
+| `tests.yml` | ทุก push/PR ที่แก้ scraper หรือ web | pytest และ lint/test/build ของเว็บ |
+| `deploy-pages.yml` | push เข้า `main` และหลัง daily/weekly รันจบ | สร้าง JSON + build เว็บ แล้ว deploy ขึ้น GitHub Pages |
 
 - ทั้งสองงานใช้ `concurrency: data-update` จึงไม่รันทับกัน
 - `scripts/commit-data.sh` จะไม่ commit ถ้าไฟล์ที่เปลี่ยนมีแค่ `last_run.json` (ซึ่งเปลี่ยนทุกรอบเพราะมีเวลา)
 - กดรันเองได้ที่แท็บ Actions → เลือก workflow → *Run workflow* (ใส่ `limit` เพื่อทดสอบกับไม่กี่กองได้)
 - ต้องเปิดสิทธิ์ให้ workflow เขียน repo ได้: Settings → Actions → General → Workflow permissions → *Read and write permissions*
+- ต้องเปิด Pages: Settings → Pages → Source → *GitHub Actions*
+- `deploy-pages` ที่ต่อจาก daily/weekly (`workflow_run`) ทำงานเฉพาะบน branch หลัก (`main`)
+
+## เว็บ (`web/`)
+
+Vite + React + TypeScript + ECharts, route แบบ hash (`#/fund/F00000XXXX`) และ base `/fund-dashboard/`
+
+| หน้า | เนื้อหา |
+|---|---|
+| `#/` | ตารางกอง ค้นหาชื่อ/รหัส, กรองประเภท กลุ่ม AIMC บลจ. ความเสี่ยง, เรียงตามผลตอบแทนหรือค่าธรรมเนียม |
+| `#/risk` | กราฟกระจายความผันผวนเทียบผลตอบแทน คลิกจุดเพื่อเปิดหน้ากอง |
+| `#/fund/{id}` | ข้อมูลกอง, ผลตอบแทนแต่ละช่วง, พอร์ต, กราฟ NAV + EMA/Bollinger และ MACD/RSI/Stochastic |
+| `#/compare?ids=A,B` | เทียบผลตอบแทนสะสม 2–4 กอง |
+
+```bash
+python -m scraper.run build     # สร้าง web/public/data/ ก่อน
+cd web
+npm ci
+npm run dev                     # http://localhost:5173/fund-dashboard/
+npm test && npm run lint && npm run build
+```
 
 ## นำเข้าข้อมูลเดิมจาก notebook
 

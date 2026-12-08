@@ -5,7 +5,7 @@ Thai mutual fund dashboard. A Python scraper pulls public data from Finnomena's 
 built from that data and deployed to GitHub Pages.
 
 - Repo: https://github.com/f0X231/fund-dashboard
-- Site: https://f0x231.github.io/fund-dashboard/ (once `deploy-pages.yml` exists and Pages is enabled)
+- Site: https://f0x231.github.io/fund-dashboard/ (deployed by `deploy-pages.yml` once Pages is enabled)
 - Current status and next steps: @PROGRESS.md
 - Architecture and data formats: @docs/architecture.md, @docs/data-schema.md
 - Finnomena endpoints: @docs/finnomena-api.md
@@ -28,7 +28,7 @@ web/            Vite + React + TS; web/public/data/ is built at deploy time  (gi
 tests/          pytest
 notebooks/      original notebook, reference only; do not import from it
 docs/           architecture, data schema, API notes
-.github/workflows/  daily-update, weekly-update, tests (deploy-pages planned)
+.github/workflows/  daily-update, weekly-update, tests (pytest + web), deploy-pages
 ```
 
 ## Commands
@@ -44,7 +44,7 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 .venv/bin/python -m scraper.import_legacy           # one-off seed from notebook CSVs
 ```
 
-Web (once scaffolded): `cd web && npm ci && npm run dev | build | lint`.
+Web: `cd web && npm ci && npm run dev | test | lint | build` (run `scraper.run build` first for data).
 
 ## Rules that matter
 

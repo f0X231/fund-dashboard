@@ -1,11 +1,12 @@
 """สร้าง JSON ขนาดเล็กสำหรับเว็บที่ web/public/data/
 
-ไฟล์ที่ได้:
-- last_run.json        สำเนาจาก data/meta (วันที่ข้อมูลล่าสุด, จำนวนกอง, error)
-- funds.json           ตารางกองทั้งหมดสำหรับหน้า Screener (columnar: {columns, rows})
+ไฟล์ที่ได้ (สร้างตอน deploy ไม่ commit ลง repo):
+- meta.json            วันที่อัปเดตล่าสุด, วันที่ข้อมูล, จำนวนกอง
+- funds.json           กองที่ active ทั้งหมดสำหรับตาราง/กราฟ (columnar: {columns, rows})
 - filters.json         ตัวเลือกสำหรับ filter (ประเภท, บลจ., ความเสี่ยง, ภาษี)
-- market.json          สรุปตามประเภทและ บลจ. สำหรับหน้า MarketOverview
-- funds/{fund_id}.json รายละเอียดกอง + พอร์ต + ผลตอบแทนรายปี + NAV และ indicator
+- market.json          สรุปตามประเภทและ บลจ.
+- funds/{fund_id}.json รายละเอียดกอง + พอร์ต + ผลตอบแทนแต่ละช่วงและรายปี
+- nav/{fund_id}.json   NAV รายวัน + EMA, MACD, RSI, Stochastic, Bollinger (เฉพาะกองที่มีไฟล์ NAV)
 
     python -m scraper.build_site_data
 """
@@ -35,7 +36,7 @@ SCREENER_COLUMNS = [
     "fee_front_end", "fee_back_end", "fee_management", "fee_total_expense",
     "return_1m", "return_3m", "return_6m", "return_1y", "return_3y", "return_5y", "return_10y",
     "std_1y", "std_3y", "std_5y", "sharpe_1y", "sharpe_3y", "max_drawdown_1y",
-    "net_assets", "nav_date", "nav", "rsi14", "above_ema200_streak", "macd_hist_streak",
+    "net_assets", "nav_date", "nav", "rsi14", "above_ema200_streak", "macd_hist_streak", "has_nav",
 ]
 
 DETAIL_FIELDS = [
@@ -183,10 +184,11 @@ def build(out_dir: Path | None = None, indicator_rows: int = config.SITE_INDICAT
     yearly = {p["fund_id"]: clean.returns_by_year(p) for p in performance if p.get("fund_id")}
     cat_avg = category_year_averages(funds, yearly)
 
-    funds_dir = out_dir / "funds"
-    if funds_dir.exists():
-        shutil.rmtree(funds_dir)
-    funds_dir.mkdir(parents=True)
+    funds_dir, nav_dir = out_dir / "funds", out_dir / "nav"
+    for d in (funds_dir, nav_dir):
+        if d.exists():
+            shutil.rmtree(d)
+        d.mkdir(parents=True)
 
     snapshots: dict[str, dict] = {}
     nav_count = 0
@@ -200,6 +202,8 @@ def build(out_dir: Path | None = None, indicator_rows: int = config.SITE_INDICAT
             except Exception as e:  # noqa: BLE001 - ไฟล์เสียกองเดียวไม่ควรทำให้ build ล้ม
                 log.warning("คำนวณ NAV ของ %s ไม่ได้: %s", fid, e)
         snapshots[fid] = snap
+        if nav_data:
+            storage.write_json(nav_dir / f"{fid}.json", {"fund_id": fid, **nav_data}, compact=True)
 
         cat = row.get("aimc_category_id")
         avg = cat_avg.get(cat, {})
@@ -219,7 +223,7 @@ def build(out_dir: Path | None = None, indicator_rows: int = config.SITE_INDICAT
                 for r in yearly.get(fid, [])
             ],
             "portfolio": {name: sec.get(fid) for name, sec in sections.items()},
-            "nav": nav_data or None,
+            "has_nav": bool(nav_data),
             "snapshot": snap or None,
         }
         storage.write_json(funds_dir / f"{fid}.json", detail, compact=True)
@@ -228,6 +232,7 @@ def build(out_dir: Path | None = None, indicator_rows: int = config.SITE_INDICAT
     table = funds.copy()
     for col in ("nav", "rsi14", "above_ema200_streak", "macd_hist_streak"):
         table[col] = [snapshots.get(fid, {}).get(col) for fid in table.index]
+    table["has_nav"] = [bool(snapshots.get(fid)) for fid in table.index]
     rows = [[fid] + [_jsonable(r.get(c)) for c in SCREENER_COLUMNS] for fid, r in table.iterrows()]
     storage.write_json(out_dir / "funds.json", {"columns": ["fund_id"] + SCREENER_COLUMNS, "rows": rows}, compact=True)
 
@@ -260,9 +265,19 @@ def build(out_dir: Path | None = None, indicator_rows: int = config.SITE_INDICAT
         "by_tax_type": _group_stats(funds, "tax_type"),
     }, compact=True)
 
-    # ---------- last_run.json
+    # ---------- meta.json (from data/meta/last_run.json)
     last_run = storage.read_json(config.LAST_RUN_FILE, default={}) or {}
-    storage.write_json(out_dir / "last_run.json", last_run)
+    storage.write_json(out_dir / "meta.json", {
+        "updated_at": last_run.get("updated_at"),
+        "data_date": last_run.get("data_date"),
+        "fund_count": int(len(funds)),
+        "funds_with_nav": nav_count,
+        "source": "Finnomena",
+        "source_url": "https://www.finnomena.com",
+    }, compact=True)
+    stale = out_dir / "last_run.json"  # replaced by meta.json
+    if stale.exists():
+        stale.unlink()
 
     summary = {"funds": int(len(funds)), "with_nav": nav_count, "out_dir": str(out_dir)}
     log.info("build เสร็จ: %s", summary)

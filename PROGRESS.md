@@ -5,30 +5,29 @@
 | Part | State |
 |---|---|
 | Scraper (`scraper/`) | Done: client, fetchers, incremental NAV, indicators, clean, build_site_data, legacy import |
-| Tests (`tests/`) | Done: 64 tests for clean, indicators, NAV merge, client retries |
-| Data workflows | Done: `daily-update.yml`, `weekly-update.yml`, `tests.yml` (not yet run on GitHub) |
+| Tests (`tests/`) | Done: 105 pytest (incl. `build_site_data`), 18 Vitest in `web/src` |
+| Data workflows | Done: `daily-update.yml`, `weekly-update.yml`, `tests.yml` (+ web job) (not yet run on GitHub) |
 | Seed data | Legacy notebook export (Aug 2025) + 5 freshly fetched funds |
-| Web (`web/`) | Not started: Vite + React + TS, pages Screener / FundDetail / MarketOverview |
-| Deploy (`deploy-pages.yml`) | Not started |
+| Web (`web/`) | Done: Vite + React + TS + ECharts; fund table, risk/return scatter, fund detail, compare |
+| Deploy (`deploy-pages.yml`) | Done, not yet run: push to `main` + `workflow_run` after data updates |
 | Claude Code setup (`.claude/`, `CLAUDE.md`, `docs/`) | Installed, not committed yet |
 
 ## Next steps
 
-1. Scaffold `web/` (Vite + React + TS + ECharts) and build the three pages against the JSON in
-   `web/public/data/` (`python3 -m scraper.run build` to generate it locally). Show the data date from
-   `last_run.json` on every page.
-2. Add `.github/workflows/deploy-pages.yml`: run `scraper.build_site_data`, `npm ci && npm run build`,
-   upload and deploy to Pages; triggered by push to `main` (web/**) and by the data workflows.
-3. Push `develop`, enable Actions write permission and Pages, then run `weekly-update` and
-   `daily-update` manually with `limit` first, then a full run; check `last_run.json` errors.
+1. Merge the `develop` → `main` PR. Then in repo settings: Actions → Workflow permissions →
+   *Read and write*; Pages → Source → *GitHub Actions*. Run `deploy-pages` once by hand.
+2. Run `weekly-update` and `daily-update` manually with `limit` first, then a full run; check
+   `last_run.json` errors and that `deploy-pages` follows each run (`workflow_run`).
+3. Check the live site on a phone; watch site size once NAV covers all funds (see below).
+4. Possible later work: market overview page from `market.json` (built but not used yet), tax-type filter.
 
 ## Open decisions
 
 - Repo size: NAV for all ~3,600 funds is ~300 MB, and `performance.jsonl` (~8 MB) changes almost
   every line daily. Options: drop `amount` from NAV CSVs, or stop committing `performance.jsonl`
   and rebuild it at deploy time.
-- Site size: per-fund JSON is 50–95 KB with NAV (~170 MB total). Tunable via
-  `FD_SITE_INDICATOR_ROWS` (default 500).
+- Site size: NAV now lives in `nav/{id}.json`, ~85 KB per fund (~280 MB for 3,322 funds; Pages
+  limit is 1 GB). Detail files are ~5 KB. Tunable via `FD_SITE_INDICATOR_ROWS` (default 500).
 - Delete the legacy files `data/raw/*.csv` and `data/nav/*_nav.csv` (gitignored, already imported)?
 
 ## Log
@@ -45,3 +44,8 @@
   (`continue-on-error` on the fetch step, `FORCE_META=1` in `commit-data.sh`), then fail the job so
   the failure is visible. Note: scheduled workflows only run on the default branch (`main`), so the
   cron starts after `develop` is merged into `main`.
+- 2026-12-08: Web dashboard in `web/` (React 19, Vite 8, ECharts 6, hash routing, base `/fund-dashboard/`,
+  chart pages lazy-loaded) and `deploy-pages.yml`. `build_site_data` now writes `meta.json` and
+  separate `nav/{id}.json`; detail files carry `has_nav`. Data workflows no longer call
+  `gh workflow run` (deploy listens to `workflow_run`), rule `workflows.md` updated. Checked in
+  headless Chrome at desktop and 390 px widths with 35 local funds.

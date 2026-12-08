@@ -16,7 +16,6 @@ on:
 
 permissions:
   contents: write
-  actions: write
 
 concurrency:
   group: data-update
@@ -51,11 +50,6 @@ jobs:
         run: |
           scripts/commit-data.sh "data: weekly update $(TZ=Asia/Bangkok date +%F)"
 
-      - name: Trigger deploy
-        if: steps.commit.outputs.changed == 'true' && hashFiles('.github/workflows/deploy-pages.yml') != ''
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh workflow run deploy-pages.yml --ref "${{ github.ref_name }}"
 
       - name: Fail if fetch failed
         if: steps.fetch.outcome == 'failure'
