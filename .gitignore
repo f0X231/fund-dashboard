@@ -1,0 +1,21 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node / web
+web/node_modules/
+web/dist/
+# สร้างตอน deploy จาก data/ ด้วย scraper.build_site_data
+web/public/data/
+
+# ไฟล์เดิมจาก notebook (แปลงเป็น data/raw/*.jsonl และ data/nav/{id}.csv แล้วด้วย scraper.import_legacy)
+data/raw/*.csv
+data/nav/*_nav.csv
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.tmp

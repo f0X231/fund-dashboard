@@ -1,0 +1,49 @@
+name: weekly-update
+
+# ข้อมูลที่เปลี่ยนไม่บ่อย: รายชื่อกอง, overview, ค่าธรรมเนียม, พอร์ต
+# 20:00 UTC วันเสาร์ = 03:00 น. วันอาทิตย์ เวลาไทย
+on:
+  schedule:
+    - cron: "0 20 * * 6"
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "ทดสอบกับ N กองแรก (เว้นว่าง = ทุกกอง)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: data-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Fetch fund list, overview, fees, portfolio
+        run: python -m scraper.run weekly ${{ inputs.limit && format('--limit {0}', inputs.limit) || '' }}
+
+      - name: Commit if data changed
+        id: commit
+        run: |
+          scripts/commit-data.sh "data: weekly update $(TZ=Asia/Bangkok date +%F)"
+
+      - name: Trigger deploy
+        if: steps.commit.outputs.changed == 'true' && hashFiles('.github/workflows/deploy-pages.yml') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run deploy-pages.yml --ref "${{ github.ref_name }}"

@@ -1,0 +1,49 @@
+name: daily-update
+
+# ดึงผลตอบแทน + NAV (incremental) ทุกวันทำการ หลังตลาดปิดและ บลจ. ประกาศ NAV
+# 15:00 UTC = 22:00 น. เวลาไทย (จันทร์-ศุกร์) NAV ที่ประกาศช้าจะถูกเก็บในรอบถัดไป
+on:
+  schedule:
+    - cron: "0 15 * * 1-5"
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "ทดสอบกับ N กองแรก (เว้นว่าง = ทุกกอง)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+  actions: write # สั่งรัน deploy-pages เมื่อข้อมูลเปลี่ยน
+
+concurrency:
+  group: data-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Fetch performance + NAV
+        run: python -m scraper.run daily ${{ inputs.limit && format('--limit {0}', inputs.limit) || '' }}
+
+      - name: Commit if data changed
+        id: commit
+        run: |
+          scripts/commit-data.sh "data: daily update $(TZ=Asia/Bangkok date +%F)"
+
+      - name: Trigger deploy
+        if: steps.commit.outputs.changed == 'true' && hashFiles('.github/workflows/deploy-pages.yml') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run deploy-pages.yml --ref "${{ github.ref_name }}"

@@ -1,0 +1,57 @@
+{
+  "updated_at": "2026-12-08T05:25:57+00:00",
+  "data_date": "2026-12-04",
+  "fund_count": 3653,
+  "active_fund_count": 3322,
+  "jobs": {
+    "weekly": {
+      "started_at": "2026-12-08T05:25:39+00:00",
+      "finished_at": "2026-12-08T05:25:45+00:00",
+      "duration_sec": 6,
+      "requests": 16,
+      "steps": {
+        "overview": {
+          "ok": 5,
+          "failed": 0,
+          "stored": 3347
+        },
+        "fee": {
+          "ok": 5,
+          "failed": 0,
+          "stored": 5
+        },
+        "portfolio": {
+          "ok": 5,
+          "failed": 0,
+          "stored": 3347
+        }
+      },
+      "error_count": 0,
+      "errors": []
+    },
+    "daily": {
+      "started_at": "2026-12-08T05:25:55+00:00",
+      "finished_at": "2026-12-08T05:25:57+00:00",
+      "duration_sec": 2,
+      "requests": 5,
+      "steps": {
+        "performance": {
+          "ok": 5,
+          "failed": 0,
+          "stored": 3347
+        },
+        "nav": {
+          "ok": 5,
+          "failed": 0,
+          "updated": 0,
+          "up_to_date": 5,
+          "no_new_data": 0,
+          "new_rows": 0,
+          "latest_nav_date": "2026-12-04"
+        }
+      },
+      "error_count": 0,
+      "errors": []
+    }
+  }
+}
