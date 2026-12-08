@@ -1,0 +1,45 @@
+# Architecture
+
+```
+Finnomena API ──(GitHub Actions: daily / weekly)──> scraper ──> data/ (committed)
+                                                                  │
+                                       deploy-pages: build_site_data
+                                                                  ▼
+                                          web/public/data/*.json ──> Vite build ──> GitHub Pages
+```
+
+## Jobs
+
+| Job | Schedule | Steps |
+|---|---|---|
+| `scraper.run weekly` | Sun 03:00 Asia/Bangkok | fund list → overview (all listed) → fee + portfolio (active only) |
+| `scraper.run daily` | Mon–Fri 22:00 Asia/Bangkok | performance (active) → NAV incremental (active) |
+| `scraper.run build` | in deploy | raw + NAV → compact JSON for the site |
+
+Both data workflows share the concurrency group `data-update`, then run `scripts/commit-data.sh`,
+which commits only if something other than `data/meta/last_run.json` changed, and then triggers
+`deploy-pages.yml` (once it exists) with `gh workflow run`. Pushes made with `GITHUB_TOKEN` do not
+trigger other workflows, so that explicit dispatch is needed.
+
+## Scraper modules
+
+| Module | Responsibility |
+|---|---|
+| `config.py` | Paths and tunables (`FD_*` env vars) |
+| `client.py` | `FinnomenaClient`: shared `RateLimiter`, retries with backoff on timeout/5xx, pause on 429, no retry on other 4xx, unwraps `{status, data}`. `fetch_all()` runs a per-fund function in a thread pool and collects errors |
+| `storage.py` | Deterministic JSONL/CSV/JSON writers, write only when content changed, `merge_records()` keeps old data for failed funds |
+| `fetch_funds.py` | fund list, overview, fee, performance → `data/raw/*.jsonl` |
+| `fetch_portfolio.py` | portfolio → `data/raw/portfolio.jsonl` |
+| `fetch_nav.py` | incremental NAV: skip if `performance.data_date` ≤ last date in file, otherwise smallest range covering the gap, append only missing dates |
+| `indicators.py` | EMA 20/50/90/200, MACD 12/26/9, RSI 14 (Wilder) + EMA5 signal, pseudo-Stochastic 14/3, Bollinger 20/2, streaks |
+| `clean.py` | parse/explode portfolio JSON, split region vs market, active filter, null handling, fee parsing, fund table |
+| `build_site_data.py` | writes `funds.json`, `filters.json`, `market.json`, `last_run.json`, `funds/{id}.json` |
+| `run.py` | CLI, writes `last_run.json`, exit 2 only if the main step failed completely |
+| `import_legacy.py` | one-off conversion of the notebook's CSV exports |
+
+## Failure model
+
+- A fund that fails is skipped, logged in `last_run.json → jobs.<job>.errors` (capped at 300, with
+  `error_count`), and its previous record is kept.
+- If the fund list cannot be fetched, the stored list is used.
+- The job exits 2 (workflow goes red, nothing committed) only when every request in the main step failed.

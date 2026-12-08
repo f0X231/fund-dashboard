@@ -1,0 +1,8 @@
+# Personal notes for Claude (copy to CLAUDE.local.md; that file is gitignored)
+
+<!-- Anything here applies only to your machine. Examples: -->
+
+- Python launcher on this machine: `python3` (venv at `.venv/`).
+- When testing live fetches, use `--limit 3` at most.
+- TODO: preferred browser / port for `npm run dev`.
+- TODO: anything about your local setup Claude should know.
