@@ -1,12 +1,26 @@
-"""HTTP client สำหรับ Finnomena API: retry, timeout, rate limit และดึงหลายกองพร้อมกัน"""
+"""HTTP client for the Finnomena API that is deliberately slow and polite.
+
+- One request at a time (no threads), one ``requests.Session`` per run.
+- A random gap between requests (FINNOMENA_MIN_DELAY..FINNOMENA_MAX_DELAY seconds) and a longer
+  random pause after every FINNOMENA_BATCH_SIZE requests.
+- 429 / 5xx / network errors are retried with exponential backoff plus jitter (at most
+  FINNOMENA_MAX_RETRIES retries); a ``Retry-After`` header is honoured.
+- Several 429 responses in a row raise ``RateLimitedError`` so the caller stops the run and
+  resumes from the same fund next time. Running past the time budget raises ``BudgetExceeded``.
+- An honest User-Agent that names this project; no browser impersonation, no header or proxy rotation.
+
+Time, sleeping and randomness are injectable so tests run instantly.
+"""
 
 from __future__ import annotations
 
 import logging
-import threading
+import random
 import time
-from concurrent.futures import ThreadPoolExecutor, as_completed
-from typing import Any, Callable, Iterable
+from dataclasses import dataclass, field
+from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
+from typing import Any, Callable
 
 import requests
 
@@ -15,102 +29,233 @@ from . import config
 log = logging.getLogger(__name__)
 
 
+# ------------------------------------------------------------------ errors
 class FetchError(Exception):
-    """ดึงข้อมูลไม่สำเร็จ (หลัง retry ครบแล้ว หรือเป็น error ที่ไม่ควร retry)"""
+    """One request failed for good (after retries, or a non-retryable 4xx). Skip that fund."""
 
 
-class RateLimiter:
-    """บังคับระยะห่างขั้นต่ำระหว่าง request ทุกตัว ใช้ร่วมกันได้หลาย thread"""
+class StopRun(Exception):
+    """Stop the whole run now; the next run resumes from the current fund."""
 
-    def __init__(self, min_interval: float):
-        self.min_interval = min_interval
-        self._lock = threading.Lock()
-        self._next_at = 0.0
-
-    def wait(self) -> None:
-        with self._lock:
-            now = time.monotonic()
-            wait_for = self._next_at - now
-            self._next_at = max(now, self._next_at) + self.min_interval
-        if wait_for > 0:
-            time.sleep(wait_for)
-
-    def pause(self, seconds: float) -> None:
-        """หยุดทุก thread ชั่วคราว (ใช้ตอนโดน 429)"""
-        with self._lock:
-            self._next_at = max(self._next_at, time.monotonic() + seconds)
+    reason = "stopped"
 
 
+class RateLimitedError(StopRun):
+    reason = "rate_limited"
+
+
+class BudgetExceeded(StopRun):
+    reason = "time_budget"
+
+
+# ------------------------------------------------------------------ settings
+@dataclass(frozen=True)
+class PoliteSettings:
+    min_delay: float = 1.5
+    max_delay: float = 4.0
+    batch_size: int = 50
+    batch_pause_min: float = 30.0
+    batch_pause_max: float = 90.0
+    timeout: float = 30.0
+    max_retries: int = 5
+    backoff_base: float = 5.0          # 5xx / network: ~5, 10, 20, 40, 80 s (+ jitter)
+    backoff_base_429: float = 30.0     # 429 without Retry-After: ~30, 60, 120 s (+ jitter)
+    backoff_cap: float = 300.0
+    max_retry_after: float = 900.0     # a longer Retry-After stops the run instead of waiting
+    max_consecutive_429: int = 3
+
+    @classmethod
+    def from_env(cls) -> "PoliteSettings":
+        e = config.env_float
+        s = cls(
+            min_delay=e("FINNOMENA_MIN_DELAY", cls.min_delay),
+            max_delay=e("FINNOMENA_MAX_DELAY", cls.max_delay),
+            batch_size=int(e("FINNOMENA_BATCH_SIZE", cls.batch_size)),
+            batch_pause_min=e("FINNOMENA_BATCH_PAUSE_MIN", cls.batch_pause_min),
+            batch_pause_max=e("FINNOMENA_BATCH_PAUSE_MAX", cls.batch_pause_max),
+            timeout=e("FINNOMENA_TIMEOUT", cls.timeout),
+            max_retries=int(e("FINNOMENA_MAX_RETRIES", cls.max_retries)),
+            backoff_base=e("FINNOMENA_BACKOFF_BASE", cls.backoff_base),
+            backoff_base_429=e("FINNOMENA_BACKOFF_BASE_429", cls.backoff_base_429),
+            backoff_cap=e("FINNOMENA_BACKOFF_CAP", cls.backoff_cap),
+            max_retry_after=e("FINNOMENA_MAX_RETRY_AFTER", cls.max_retry_after),
+            max_consecutive_429=int(e("FINNOMENA_MAX_CONSECUTIVE_429", cls.max_consecutive_429)),
+        )
+        return s.normalized()
+
+    def normalized(self) -> "PoliteSettings":
+        lo, hi = sorted((max(0.0, self.min_delay), max(0.0, self.max_delay)))
+        plo, phi = sorted((max(0.0, self.batch_pause_min), max(0.0, self.batch_pause_max)))
+        return PoliteSettings(
+            min_delay=lo, max_delay=hi,
+            batch_size=max(1, self.batch_size),
+            batch_pause_min=plo, batch_pause_max=phi,
+            timeout=max(1.0, self.timeout),
+            max_retries=max(0, self.max_retries),
+            backoff_base=max(0.0, self.backoff_base),
+            backoff_base_429=max(0.0, self.backoff_base_429),
+            backoff_cap=max(0.0, self.backoff_cap),
+            max_retry_after=max(0.0, self.max_retry_after),
+            max_consecutive_429=max(1, self.max_consecutive_429),
+        )
+
+
+@dataclass
+class Stats:
+    requests: int = 0
+    http_429: int = 0
+    http_5xx: int = 0
+    network_errors: int = 0
+    retries: int = 0
+    long_pauses: int = 0
+    sleep_sec: float = 0.0
+
+    def as_dict(self) -> dict:
+        d = dict(self.__dict__)
+        d["sleep_sec"] = round(self.sleep_sec)
+        return d
+
+    def minus(self, other: "Stats") -> dict:
+        return {k: (round(v - getattr(other, k)) if isinstance(v, float) else v - getattr(other, k))
+                for k, v in self.__dict__.items()}
+
+    def copy(self) -> "Stats":
+        return Stats(**self.__dict__)
+
+
+# ------------------------------------------------------------------ throttle
+@dataclass
+class Throttle:
+    """Spaces requests out and enforces the run's deadline. Not thread-safe on purpose."""
+
+    settings: PoliteSettings
+    clock: Callable[[], float] = time.monotonic
+    sleep: Callable[[float], None] = time.sleep
+    rng: random.Random = field(default_factory=random.Random)
+    deadline: float | None = None
+    stats: Stats = field(default_factory=Stats)
+    _last_end: float | None = None
+
+    def before_request(self) -> None:
+        s = self.settings
+        if self.stats.requests > 0:
+            if self.stats.requests % s.batch_size == 0:
+                self.stats.long_pauses += 1
+                self.wait(self.rng.uniform(s.batch_pause_min, s.batch_pause_max))
+            else:
+                gap = self.rng.uniform(s.min_delay, s.max_delay)
+                elapsed = self.clock() - self._last_end if self._last_end is not None else 0.0
+                self.wait(gap - elapsed)
+        self.check_deadline()
+        self.stats.requests += 1
+
+    def after_request(self) -> None:
+        self._last_end = self.clock()
+
+    def wait(self, seconds: float) -> None:
+        if seconds <= 0:
+            return
+        if self.deadline is not None and self.clock() + seconds > self.deadline:
+            raise BudgetExceeded(f"waiting {seconds:.0f}s would pass the time budget")
+        self.sleep(seconds)
+        self.stats.sleep_sec += seconds
+
+    def check_deadline(self) -> None:
+        if self.deadline is not None and self.clock() >= self.deadline:
+            raise BudgetExceeded("time budget used up")
+
+    def remaining(self) -> float | None:
+        return None if self.deadline is None else self.deadline - self.clock()
+
+    def backoff(self, attempt: int, base: float) -> float:
+        """Exponential backoff with "equal jitter": half fixed, half random. attempt starts at 0."""
+        exp = min(self.settings.backoff_cap, base * (2 ** attempt))
+        return exp / 2 + self.rng.uniform(0, exp / 2)
+
+
+# ------------------------------------------------------------------ client
 class FinnomenaClient:
     def __init__(
         self,
         base_url: str = config.API_BASE,
-        min_interval: float = config.MIN_INTERVAL,
-        timeout: float = config.TIMEOUT,
-        max_retries: int = config.MAX_RETRIES,
-        backoff_base: float = config.BACKOFF_BASE,
-        rate_limit_wait: float = config.RATE_LIMIT_WAIT,
+        settings: PoliteSettings | None = None,
         session: requests.Session | None = None,
+        throttle: Throttle | None = None,
+        now: Callable[[], datetime] = lambda: datetime.now(timezone.utc),
     ):
         self.base_url = base_url.rstrip("/")
-        self.timeout = timeout
-        self.max_retries = max_retries
-        self.backoff_base = backoff_base
-        self.rate_limit_wait = rate_limit_wait
-        self.limiter = RateLimiter(min_interval)
+        self.settings = settings or PoliteSettings.from_env()
+        self.throttle = throttle or Throttle(self.settings)
         self.session = session or requests.Session()
         self.session.headers.update({"User-Agent": config.USER_AGENT, "Accept": "application/json"})
-        self.request_count = 0
-        self._count_lock = threading.Lock()
+        self.now = now
+        self.consecutive_429 = 0
 
-    # ------------------------------------------------------------------ core
+    @property
+    def stats(self) -> Stats:
+        return self.throttle.stats
+
     def get_json(self, path: str, params: dict | None = None) -> Any:
+        s, t = self.settings, self.throttle
         url = f"{self.base_url}/{path.lstrip('/')}"
-        last_err: str = ""
-        for attempt in range(1, self.max_retries + 1):
-            self.limiter.wait()
-            with self._count_lock:
-                self.request_count += 1
+        last_err = ""
+        for attempt in range(s.max_retries + 1):
+            t.before_request()
             try:
-                resp = self.session.get(url, params=params, timeout=self.timeout)
+                resp = self.session.get(url, params=params, timeout=s.timeout)
             except (requests.ConnectionError, requests.Timeout) as e:
+                t.after_request()
+                t.stats.network_errors += 1
                 last_err = f"{type(e).__name__}: {e}"
-                self._sleep_backoff(attempt)
+                if attempt < s.max_retries:
+                    t.stats.retries += 1
+                    t.wait(t.backoff(attempt, s.backoff_base))
                 continue
+            t.after_request()
 
             if resp.status_code == 429:
-                wait = _retry_after(resp) or self.rate_limit_wait * attempt
-                log.warning("429 จาก %s รอ %.0f วินาที", url, wait)
-                self.limiter.pause(wait)
+                t.stats.http_429 += 1
+                self.consecutive_429 += 1
+                retry_after = parse_retry_after(resp.headers.get("Retry-After"), self.now())
+                if self.consecutive_429 >= s.max_consecutive_429:
+                    raise RateLimitedError(f"HTTP 429 {self.consecutive_429} times in a row ({url})")
+                if retry_after is not None and retry_after > s.max_retry_after:
+                    raise RateLimitedError(f"Retry-After {retry_after:.0f}s is longer than allowed")
                 last_err = "HTTP 429 Too Many Requests"
+                if attempt < s.max_retries:
+                    wait = retry_after if retry_after is not None else t.backoff(attempt, s.backoff_base_429)
+                    log.warning("429 from %s, waiting %.0fs", url, wait)
+                    t.stats.retries += 1
+                    t.wait(wait)
                 continue
+
+            self.consecutive_429 = 0
             if resp.status_code >= 500:
+                t.stats.http_5xx += 1
                 last_err = f"HTTP {resp.status_code}"
-                self._sleep_backoff(attempt)
+                if attempt < s.max_retries:
+                    retry_after = parse_retry_after(resp.headers.get("Retry-After"), self.now())
+                    wait = retry_after if retry_after is not None else t.backoff(attempt, s.backoff_base)
+                    t.stats.retries += 1
+                    t.wait(min(wait, s.max_retry_after))
                 continue
             if resp.status_code >= 400:
-                # 4xx อื่น ๆ (เช่น 404 ไม่พบกอง) retry ไปก็ไม่หาย
+                # other 4xx (e.g. 404 unknown fund) will not fix itself
                 raise FetchError(f"HTTP {resp.status_code}: {_short(resp.text)}")
 
             try:
                 payload = resp.json()
             except ValueError:
-                last_err = f"JSON ไม่ถูกต้อง: {_short(resp.text)}"
-                self._sleep_backoff(attempt)
-                continue
+                raise FetchError(f"invalid JSON: {_short(resp.text)}") from None
             return _unwrap(payload)
 
-        raise FetchError(f"ลอง {self.max_retries} ครั้งไม่สำเร็จ ({last_err})")
-
-    def _sleep_backoff(self, attempt: int) -> None:
-        if attempt < self.max_retries:
-            time.sleep(self.backoff_base * (2 ** (attempt - 1)))
+        raise FetchError(f"gave up after {s.max_retries} retries ({last_err})")
 
     # ------------------------------------------------------------- endpoints
     def fund_list(self) -> list[dict]:
         data = self.get_json("public/list/")
         if not isinstance(data, list):
-            raise FetchError(f"fund list ควรเป็น list แต่ได้ {type(data).__name__}")
+            raise FetchError(f"fund list should be a list, got {type(data).__name__}")
         return data
 
     def fund_overview(self, fund_id: str) -> dict:
@@ -128,12 +273,30 @@ class FinnomenaClient:
     def fund_nav(self, fund_id: str, range_: str = "MAX") -> list[dict]:
         data = self.get_json(f"v2/public/funds/{fund_id}/nav/q", params={"range": range_})
         if not isinstance(data, dict) or "navs" not in data:
-            raise FetchError("โครงสร้าง NAV ไม่ถูกต้อง (ไม่มี navs)")
+            raise FetchError("unexpected NAV payload (no navs)")
         return data["navs"] or []
 
 
+def parse_retry_after(value: str | None, now: datetime) -> float | None:
+    """Retry-After is either delay-seconds or an HTTP date. Returns seconds (>= 0) or None."""
+    if not value:
+        return None
+    value = value.strip()
+    try:
+        return max(0.0, float(value))
+    except ValueError:
+        pass
+    try:
+        when = parsedate_to_datetime(value)
+    except (TypeError, ValueError):
+        return None
+    if when.tzinfo is None:
+        when = when.replace(tzinfo=timezone.utc)
+    return max(0.0, (when - now).total_seconds())
+
+
 def _unwrap(payload: Any) -> Any:
-    """API v2 ห่อข้อมูลด้วย {status, data}; ถ้า status เป็นเท็จถือว่าล้มเหลว"""
+    """v2 responses are wrapped in {status, data}; status false means failure."""
     if isinstance(payload, dict) and "status" in payload:
         if not payload.get("status"):
             msg = payload.get("error_message") or payload.get("message") or "status=false"
@@ -142,50 +305,5 @@ def _unwrap(payload: Any) -> Any:
     return payload
 
 
-def _retry_after(resp: requests.Response) -> float | None:
-    value = resp.headers.get("Retry-After")
-    try:
-        return float(value) if value else None
-    except ValueError:
-        return None
-
-
 def _short(text: str, n: int = 160) -> str:
-    text = " ".join((text or "").split())
-    return text[:n]
-
-
-def fetch_all(
-    ids: Iterable[str],
-    fn: Callable[[str], Any],
-    step: str,
-    workers: int = config.WORKERS,
-) -> tuple[dict[str, Any], list[dict]]:
-    """เรียก fn(fund_id) กับทุกกอง กองที่พลาดจะถูกข้ามและคืนเป็นรายการ error
-
-    คืนค่า (results: {fund_id: data}, errors: [{step, fund_id, error}])
-    """
-    ids = list(dict.fromkeys(ids))
-    results: dict[str, Any] = {}
-    errors: list[dict] = []
-    total = len(ids)
-    if not total:
-        return results, errors
-
-    def _one(fid: str):
-        return fid, fn(fid)
-
-    done = 0
-    with ThreadPoolExecutor(max_workers=max(1, workers)) as pool:
-        futures = {pool.submit(_one, fid): fid for fid in ids}
-        for fut in as_completed(futures):
-            fid = futures[fut]
-            done += 1
-            try:
-                _, data = fut.result()
-                results[fid] = data
-            except Exception as e:  # noqa: BLE001 - กองเดียวพลาดต้องไม่ทำให้ทั้งงานล้ม
-                errors.append({"step": step, "fund_id": fid, "error": f"{type(e).__name__}: {e}"[:300]})
-            if done % 200 == 0 or done == total:
-                log.info("[%s] %d/%d (error %d)", step, done, total, len(errors))
-    return results, errors
+    return " ".join((text or "").split())[:n]

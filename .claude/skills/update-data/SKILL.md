@@ -13,7 +13,8 @@ Arguments: `$ARGUMENTS` (job and size; default `daily --limit 5`).
 2. Run tests first: `.venv/bin/python -m pytest -q`. Stop if they fail.
 3. Run the job with a limit. Never do a full run unless the user explicitly asked for one:
    `.venv/bin/python -m scraper.run <job> --limit <N>` or `--funds F1,F2`.
-   A full run is 7,000+ requests and takes 30–90 minutes; it belongs in GitHub Actions.
+   A full cycle is 6,600 (daily) to 10,300 (weekly) requests and takes 8–12 hours at the polite
+   rate; it belongs in GitHub Actions, which split it across runs.
 4. Read `data/meta/last_run.json` and report: steps (ok/failed), `error_count`, top errors,
    `data_date`, request count and duration.
 5. Run it again with the same arguments and confirm that nothing in `data/` changed except

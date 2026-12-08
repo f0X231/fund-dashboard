@@ -1,7 +1,8 @@
 # Finnomena public API (as used here)
 
 Base: `https://www.finnomena.com/fn3/api/fund`. Unofficial and undocumented: shapes can change
-without notice. Be polite: the client defaults to ~3 requests/second at most.
+without notice. Be polite: one request at a time with a random 1.5–4 s gap and a 30–90 s pause every
+50 requests (see `scraper/client.py`).
 
 | Endpoint | Returns |
 |---|---|

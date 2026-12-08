@@ -1,4 +1,8 @@
-"""ค่าตั้งค่าและ path ที่ใช้ร่วมกันทั้งโปรเจค (ปรับได้ผ่าน environment variable)"""
+"""ค่าตั้งค่าและ path ที่ใช้ร่วมกันทั้งโปรเจค (ปรับได้ผ่าน environment variable)
+
+ค่าที่เกี่ยวกับความสุภาพต่อ API (delay, retry, backoff) อยู่ใน client.PoliteSettings
+และตั้งผ่าน FINNOMENA_* env
+"""
 
 from __future__ import annotations
 
@@ -17,34 +21,37 @@ SITE_DATA_DIR = ROOT / "web" / "public" / "data"
 
 API_BASE = "https://www.finnomena.com/fn3/api/fund"
 
+# ระบุตัวตนตรง ๆ ว่าเป็นสคริปต์ของโปรเจคนี้ ไม่ปลอมเป็นเบราว์เซอร์
+USER_AGENT = "fund-dashboard-scraper/1.1 (+https://github.com/f0X231/fund-dashboard)"
 
-def _env_float(name: str, default: float) -> float:
+
+def env_float(name: str, default: float) -> float:
     try:
         return float(os.environ.get(name, default))
     except ValueError:
         return default
 
 
-def _env_int(name: str, default: int) -> int:
+def env_int(name: str, default: int) -> int:
     try:
-        return int(os.environ.get(name, default))
+        return int(float(os.environ.get(name, default)))
     except ValueError:
         return default
 
 
-# ระยะห่างขั้นต่ำระหว่าง request (วินาที) ใช้ร่วมกันทุก thread
-MIN_INTERVAL = _env_float("FD_MIN_INTERVAL", 0.35)
-# จำนวน thread ที่ยิง request พร้อมกัน (ยังถูกจำกัดด้วย MIN_INTERVAL)
-WORKERS = _env_int("FD_WORKERS", 3)
-TIMEOUT = _env_float("FD_TIMEOUT", 20)
-MAX_RETRIES = _env_int("FD_MAX_RETRIES", 4)
-BACKOFF_BASE = _env_float("FD_BACKOFF_BASE", 2.0)
-# เมื่อโดน 429 ให้รออย่างน้อยกี่วินาที (ถ้า server ไม่ส่ง Retry-After มา)
-RATE_LIMIT_WAIT = _env_float("FD_RATE_LIMIT_WAIT", 60)
+# เวลาสูงสุดของการดึงข้อมูลต่อหนึ่งรอบ (นาที) เมื่อหมดเวลาจะหยุด บันทึกจุดที่ค้าง แล้วรอบถัดไปทำต่อ
+# GitHub-hosted runner จำกัดงานละ 360 นาที จึงเผื่อเวลาไว้สำหรับติดตั้งและ commit; 0 = ไม่จำกัด
+TIME_BUDGET_MIN = env_float("FINNOMENA_TIME_BUDGET_MIN", 300)
+# ถ้าเวลาที่เหลือน้อยกว่านี้ (วินาที) จะไม่เริ่มกองใหม่
+STOP_RESERVE_SEC = env_float("FINNOMENA_STOP_RESERVE_SEC", 180)
+
+# รอบ (cycle) ที่ดึงครบทุกกองแล้ว จะเริ่มรอบใหม่ได้เมื่อห่างจากรอบก่อนอย่างน้อยกี่ชั่วโมง
+CYCLE_MIN_GAP_HOURS = {
+    "daily": env_float("FINNOMENA_DAILY_MIN_GAP_HOURS", 12),
+    "weekly": env_float("FINNOMENA_WEEKLY_MIN_GAP_HOURS", 96),
+}
 
 # จำนวนแถวท้ายสุดของ indicator ที่ส่งไปหน้าเว็บ (ประมาณ 2 ปีทำการ)
-SITE_INDICATOR_ROWS = _env_int("FD_SITE_INDICATOR_ROWS", 500)
+SITE_INDICATOR_ROWS = env_int("FD_SITE_INDICATOR_ROWS", 500)
 # เก็บ error ใน last_run.json สูงสุดกี่รายการ (นับจำนวนจริงไว้แยก)
 MAX_LOGGED_ERRORS = 300
-
-USER_AGENT = "Mozilla/5.0 (compatible; fund-dashboard/1.0; +https://github.com/)"

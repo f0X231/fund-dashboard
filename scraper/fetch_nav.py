@@ -12,7 +12,7 @@ from pathlib import Path
 import pandas as pd
 
 from . import config, storage
-from .client import FinnomenaClient, fetch_all
+from .client import FinnomenaClient
 
 log = logging.getLogger(__name__)
 
@@ -96,31 +96,3 @@ def update_fund_nav(
         "range": range_,
         "last_date": merged["date"].max() if not merged.empty else None,
     }
-
-
-def update_all(
-    client: FinnomenaClient,
-    ids: list[str],
-    today: date | None = None,
-    latest_dates: dict[str, str] | None = None,
-    nav_dir: Path | None = None,
-    workers: int = config.WORKERS,
-) -> tuple[dict, list[dict]]:
-    today = today or date.today()
-    latest_dates = latest_dates or {}
-
-    results, errors = fetch_all(
-        ids,
-        lambda fid: update_fund_nav(client, fid, today, latest_dates.get(fid), nav_dir),
-        step="nav",
-        workers=workers,
-    )
-    summary = {"ok": len(results), "failed": len(errors), "updated": 0, "up_to_date": 0, "no_new_data": 0, "new_rows": 0}
-    last_dates = []
-    for r in results.values():
-        summary[r["status"]] = summary.get(r["status"], 0) + 1
-        summary["new_rows"] += r["new_rows"]
-        if r.get("last_date"):
-            last_dates.append(r["last_date"])
-    summary["latest_nav_date"] = max(last_dates) if last_dates else None
-    return summary, errors

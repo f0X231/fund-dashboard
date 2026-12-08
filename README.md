@@ -41,36 +41,63 @@ python -m scraper.run build               # สร้าง JSON ให้เว
 
 ### คำสั่ง
 
-| คำสั่ง | ทำอะไร | เวลาโดยประมาณ (ทุกกอง) |
-|---|---|---|
-| `python -m scraper.run daily` | ผลตอบแทน + NAV เฉพาะวันที่ยังไม่มี | 20–40 นาที |
-| `python -m scraper.run weekly` | รายชื่อกอง, overview, ค่าธรรมเนียม, พอร์ต | ~1 ชั่วโมง |
-| `python -m scraper.run all` | weekly แล้วต่อด้วย daily | |
-| `python -m scraper.run build` | สร้าง `web/public/data/` จาก `data/` | < 1 นาที |
+| คำสั่ง | ทำอะไร | request ต่อรอบ (ทุกกอง) | เวลาโดยประมาณ |
+|---|---|---|---|
+| `python -m scraper.run daily` | ผลตอบแทน + NAV เฉพาะวันที่ยังไม่มี | ~6,600 | ~8 ชั่วโมง |
+| `python -m scraper.run weekly` | รายชื่อกอง, overview, ค่าธรรมเนียม, พอร์ต | ~10,300 | ~12.5 ชั่วโมง |
+| `python -m scraper.run all` | weekly แล้วต่อด้วย daily | | |
+| `python -m scraper.run build` | สร้าง `web/public/data/` จาก `data/` | 0 | < 1 นาที |
 
-ตัวเลือก: `--limit N` (N กองแรก), `--funds F000000QSX,F00000GWN2` (เฉพาะกองที่ระบุ), `--workers N`, `-v`
+ตัวเลือก: `--limit N` (N กองแรก), `--funds F000000QSX,F00000GWN2` (เฉพาะกองที่ระบุ), `-v`
+โหมดทดสอบ (`--limit` / `--funds`) ไม่แตะจุดที่ค้างไว้ของรอบปกติ
 
-ครั้งแรกที่รัน daily จะดึง NAV ย้อนหลังทั้งหมด (`range=MAX`) ของทุกกอง จึงใช้เวลานานกว่าปกติ (1–2 ชั่วโมง)
+เวลาคิดจาก: เว้นระยะเฉลี่ย 2.75 วินาที + พักยาวเฉลี่ย 60 วินาทีทุก 50 request (≈1.2 วินาที/request)
++ เวลาตอบกลับ ~0.4 วินาที ≈ 4.35 วินาทีต่อ request หรือ ~4,100 request ต่อการรัน 300 นาที
+ซึ่งไม่พอสำหรับหนึ่งรอบเต็ม จึงแบ่งเป็นหลายครั้ง (ดู [การแบ่งรอบและทำต่อ](#การแบ่งรอบและทำต่อ))
 
 ### ตั้งค่าผ่าน environment variable
 
 | ตัวแปร | ค่าเริ่มต้น | ความหมาย |
 |---|---|---|
-| `FD_MIN_INTERVAL` | `0.35` | ระยะห่างขั้นต่ำระหว่าง request (วินาที) ใช้ร่วมกันทุก thread |
-| `FD_WORKERS` | `3` | จำนวน request ที่รอคำตอบพร้อมกันได้ |
-| `FD_TIMEOUT` | `20` | timeout ต่อ request (วินาที) |
-| `FD_MAX_RETRIES` | `4` | จำนวนครั้งที่ลองใหม่เมื่อเจอ timeout / 5xx / 429 |
-| `FD_RATE_LIMIT_WAIT` | `60` | รอกี่วินาทีเมื่อโดน 429 (ถ้า server ไม่บอก Retry-After) |
+| `FINNOMENA_MIN_DELAY` / `FINNOMENA_MAX_DELAY` | `1.5` / `4` | เว้นระยะแบบสุ่มระหว่าง request (วินาที) |
+| `FINNOMENA_BATCH_SIZE` | `50` | พักยาวหลังทุก ๆ กี่ request |
+| `FINNOMENA_BATCH_PAUSE_MIN` / `_MAX` | `30` / `90` | ระยะพักยาวแบบสุ่ม (วินาที) |
+| `FINNOMENA_TIMEOUT` | `30` | timeout ต่อ request (วินาที) |
+| `FINNOMENA_MAX_RETRIES` | `5` | ลองใหม่สูงสุดกี่ครั้งเมื่อเจอ 429 / 5xx / timeout |
+| `FINNOMENA_BACKOFF_BASE` | `5` | backoff ของ 5xx และ timeout: ~5, 10, 20, 40, 80 วินาที (+ jitter) |
+| `FINNOMENA_BACKOFF_BASE_429` | `30` | backoff ของ 429 ที่ไม่มี `Retry-After`: ~30, 60 วินาที (+ jitter) |
+| `FINNOMENA_BACKOFF_CAP` | `300` | backoff สูงสุดต่อครั้ง (วินาที) |
+| `FINNOMENA_MAX_RETRY_AFTER` | `900` | ถ้า `Retry-After` นานกว่านี้ จะหยุดรอบนี้แทนการรอ |
+| `FINNOMENA_MAX_CONSECUTIVE_429` | `3` | โดน 429 ติดกันกี่ครั้งจึงหยุดรอบนี้ |
+| `FINNOMENA_TIME_BUDGET_MIN` | `300` | เวลาดึงข้อมูลสูงสุดต่อการรัน (นาที) `0` = ไม่จำกัด |
+| `FINNOMENA_DAILY_MIN_GAP_HOURS` / `FINNOMENA_WEEKLY_MIN_GAP_HOURS` | `12` / `96` | รอบที่ครบแล้วต้องห่างกันอย่างน้อยกี่ชั่วโมงจึงเริ่มรอบใหม่ |
 | `FD_SITE_INDICATOR_ROWS` | `500` | จำนวนวันล่าสุดของ indicator ที่ส่งไปหน้าเว็บ |
 
 ## การทำงานโดยละเอียด
 
 ### การดึงข้อมูล
-- ทุก request ผ่าน rate limiter กลาง (ค่าเริ่มต้นไม่เกิน ~3 request/วินาที)
-- timeout, การเชื่อมต่อหลุด และ HTTP 5xx จะลองใหม่แบบ exponential backoff; HTTP 429 จะหยุดทุก thread ตาม `Retry-After`
+เรียก API อย่างสุภาพ (`scraper/client.py`):
+- **ทีละ request เท่านั้น** ไม่มีการรันขนาน ใช้ `requests.Session` เดียวตลอดการรัน
+- เว้นระยะแบบสุ่ม 1.5–4 วินาทีระหว่าง request และพักยาวแบบสุ่ม 30–90 วินาทีหลังทุก 50 request
+- 429, 5xx, timeout: ลองใหม่สูงสุด 5 ครั้งแบบ exponential backoff + jitter ถ้ามี `Retry-After` จะรอตามนั้น
+- โดน 429 ติดกัน 3 ครั้ง (หรือ `Retry-After` นานเกิน 15 นาที) จะ**หยุดรอบนี้** บันทึกจุดที่ค้าง แล้วรอบถัดไปทำต่อ
 - HTTP 4xx อื่น (เช่น 404 ไม่พบกอง) ไม่ลองซ้ำ
+- User-Agent บอกตรง ๆ ว่าเป็นสคริปต์ของโปรเจคนี้ (`fund-dashboard-scraper/... (+repo URL)`)
+  ไม่ปลอมเป็นเบราว์เซอร์ ไม่หมุน proxy หรือ header
 - **กองที่พลาดจะถูกข้าม** และบันทึกใน `data/meta/last_run.json` โดยข้อมูลเดิมของกองนั้นยังอยู่ งานทั้งหมดจะไม่ล้ม
-  (exit code เป็น 2 เฉพาะเมื่อ request ในขั้นหลักล้มเหลวทั้งหมด เช่น API ล่ม)
+- exit code: `0` ปกติ (รวมถึงหยุดเพราะหมดเวลา), `2` ทุก request ล้มเหลว (เช่น API ล่ม), `3` หยุดเพราะโดน rate limit
+
+### การแบ่งรอบและทำต่อ
+งานหนึ่ง "รอบ" (cycle) คือการไล่ครบทุกกองตามลำดับ `fund_id` ซึ่งใช้เวลาเกินกว่าที่ GitHub Actions
+ให้ต่องาน (6 ชั่วโมง) แต่ละครั้งที่รันจึงทำงานไม่เกิน `FINNOMENA_TIME_BUDGET_MIN` แล้วบันทึกจุดที่ค้างไว้ใน
+`last_run.json` → `resume.<job>` (`next_fund_id`, `done`, `total`, `last_stop_reason`) ครั้งถัดไปจะเริ่มจากกองนั้น
+เมื่อครบรอบจะบันทึก `completed_at` และยังไม่เริ่มรอบใหม่จนกว่าจะห่างจากรอบก่อนตาม `*_MIN_GAP_HOURS`
+
+- daily: รันวันละ 2 ครั้ง (22:00 และ 05:00 น.) รวม ~10 ชั่วโมงต่อวัน พอสำหรับรอบละ ~8 ชั่วโมง
+- weekly: รัน 3 ครั้งช่วงสุดสัปดาห์ (เสาร์ 08:00, เสาร์ 14:00, อาทิตย์ 08:00 น.) พอสำหรับรอบละ ~12.5 ชั่วโมง
+- ถ้ารอบไหนช้ากว่าที่คาด (เช่นโดน 429 บ่อย) ครั้งถัดไปก็จะทำต่อเอง กองท้าย ๆ จะได้ข้อมูลช้าลงหนึ่งรอบ
+- `scripts/commit-data.sh` commit `last_run.json` ทุกครั้งที่ `resume` เปลี่ยน ไม่อย่างนั้นครั้งถัดไปจะเริ่มจากจุดเดิม
+- `last_run.json` → `jobs.<job>.stats` บันทึกจำนวน request, 429, 5xx, retry, จำนวนครั้งที่พักยาว และเวลาที่ใช้รอ
 
 ### NAV แบบ incremental
 1. อ่านวันที่ล่าสุดในไฟล์ `data/nav/{fund_id}.csv`
@@ -115,8 +142,8 @@ NAV ในไฟล์กองเก็บวันที่แบบระย�
 
 | workflow | เวลา | ทำอะไร |
 |---|---|---|
-| `daily-update.yml` | จันทร์–ศุกร์ 22:00 น. (ไทย) | `scraper.run daily` แล้ว commit ถ้าข้อมูลเปลี่ยน |
-| `weekly-update.yml` | อาทิตย์ 03:00 น. (ไทย) | `scraper.run weekly` แล้ว commit ถ้าข้อมูลเปลี่ยน |
+| `daily-update.yml` | จันทร์–ศุกร์ 22:00 น. และอังคาร–เสาร์ 05:00 น. (ไทย) | `scraper.run daily` ทำต่อจากจุดที่ค้าง แล้ว commit ถ้าข้อมูลเปลี่ยน |
+| `weekly-update.yml` | เสาร์ 08:00, 14:00 และอาทิตย์ 08:00 น. (ไทย) | `scraper.run weekly` ทำต่อจากจุดที่ค้าง แล้ว commit ถ้าข้อมูลเปลี่ยน |
 | `tests.yml` | ทุก push/PR ที่แก้ scraper | pytest |
 
 - ทั้งสองงานใช้ `concurrency: data-update` จึงไม่รันทับกัน

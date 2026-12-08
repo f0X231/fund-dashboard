@@ -26,8 +26,8 @@ RULES: list[tuple[str, str]] = [
     (r"\brm\s+-[a-zA-Z]*r[a-zA-Z]*\s+(-[a-zA-Z]+\s+)*(/|~|\$HOME|\.|\*|data|notebooks|\.git)(/?\s|/?$|/\*)",
      "Recursive delete of the repo, data/, notebooks/ or .git is blocked. Delete specific files instead, after asking."),
     # full live scrape without limit is fine to ask about, but never with tiny intervals
-    (r"FD_MIN_INTERVAL=0(\.0*)?([^.\d]|$)|FD_MIN_INTERVAL=0\.0\d",
-     "Do not lower FD_MIN_INTERVAL below 0.1 s: it hammers the Finnomena API."),
+    (r"FINNOMENA_(MIN|MAX)_DELAY=['\"]?(0*\.\d*|0+)(['\"\s]|$)",
+     "Do not set FINNOMENA_MIN_DELAY/MAX_DELAY below 1 s: it hammers the Finnomena API."),
     # secrets: a reader command whose argument is a .env file (not a redirect target)
     (r"(^|[;&|]\s*)(cat|less|more|head|tail|bat)\s+([^;&|<>]*\s)?(\S*/)?\.env(\.[\w.-]+)?(\s|$|[;&|])",
      "Do not print .env files."),

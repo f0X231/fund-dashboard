@@ -1,10 +1,12 @@
 name: weekly-update
 
-# ข้อมูลที่เปลี่ยนไม่บ่อย: รายชื่อกอง, overview, ค่าธรรมเนียม, พอร์ต
-# 20:00 UTC วันเสาร์ = 03:00 น. วันอาทิตย์ เวลาไทย
+# ข้อมูลที่เปลี่ยนไม่บ่อย: รายชื่อกอง, overview, ค่าธรรมเนียม, พอร์ต ทีละกองแบบเว้นระยะ
+# ทุกกองใช้ ~10,300 request ≈ 12.5 ชม. จึงแบ่งเป็น 3 ครั้งช่วงสุดสัปดาห์ (ทำต่อจาก resume.weekly)
 on:
   schedule:
-    - cron: "0 20 * * 6"
+    - cron: "0 1 * * 6" # 08:00 น. วันเสาร์ เวลาไทย
+    - cron: "0 7 * * 6" # 14:00 น. วันเสาร์ เวลาไทย
+    - cron: "0 1 * * 0" # 08:00 น. วันอาทิตย์ เวลาไทย
   workflow_dispatch:
     inputs:
       limit:
@@ -23,7 +25,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    timeout-minutes: 345 # งบเวลาดึงข้อมูล 300 นาที + ติดตั้ง/commit
     steps:
       - uses: actions/checkout@v4
 
@@ -36,6 +38,8 @@ jobs:
 
       - name: Fetch fund list, overview, fees, portfolio
         id: fetch
+        env:
+          FINNOMENA_TIME_BUDGET_MIN: "300"
         continue-on-error: true # ไม่ให้งานหยุดก่อน commit; last_run.json จะบันทึก error ไว้
         run: python -m scraper.run weekly ${{ inputs.limit && format('--limit {0}', inputs.limit) || '' }}
 
@@ -56,5 +60,5 @@ jobs:
       - name: Fail if fetch failed
         if: steps.fetch.outcome == 'failure'
         run: |
-          echo "การดึงข้อมูลล้มเหลวทั้งงาน ดูรายละเอียดใน data/meta/last_run.json" >&2
+          echo "การดึงข้อมูลล้มเหลวทั้งงาน หรือหยุดเพราะโดน rate limit (exit 3) ดูรายละเอียดใน data/meta/last_run.json รอบถัดไปจะทำต่อจากกองที่ค้าง" >&2
           exit 1

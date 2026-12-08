@@ -8,6 +8,28 @@ set -euo pipefail
 message="${1:-data: update}"
 
 git add -A data
+
+# จุดที่ค้างไว้ (resume ใน last_run.json) ต้องถูก commit เสมอเมื่อเปลี่ยน ไม่อย่างนั้นรอบถัดไปจะเริ่มจากจุดเดิม
+resume_changed() {
+  python3 - <<'PY'
+import json, subprocess, sys
+path = "data/meta/last_run.json"
+try:
+    old = json.loads(subprocess.run(["git", "show", f"HEAD:{path}"], capture_output=True, text=True, check=True).stdout)
+except Exception:
+    old = {}
+try:
+    new = json.load(open(path, encoding="utf-8"))
+except Exception:
+    new = {}
+sys.exit(0 if old.get("resume") != new.get("resume") else 1)
+PY
+}
+if [ -z "${FORCE_META:-}" ] && resume_changed; then
+  echo "จุดที่ค้างไว้ (resume) เปลี่ยน จะ commit last_run.json"
+  FORCE_META=1
+fi
+
 if [ -z "${FORCE_META:-}" ] && git diff --cached --quiet -- data ':(exclude)data/meta/last_run.json'; then
   echo "ข้อมูลไม่เปลี่ยน ไม่ commit"
   git reset -q

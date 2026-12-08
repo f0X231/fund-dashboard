@@ -26,7 +26,8 @@ trigger other workflows, so that explicit dispatch is needed.
 | Module | Responsibility |
 |---|---|
 | `config.py` | Paths and tunables (`FD_*` env vars) |
-| `client.py` | `FinnomenaClient`: shared `RateLimiter`, retries with backoff on timeout/5xx, pause on 429, no retry on other 4xx, unwraps `{status, data}`. `fetch_all()` runs a per-fund function in a thread pool and collects errors |
+| `client.py` | `FinnomenaClient`: one session, strictly sequential; `Throttle` adds a random 1.5–4 s gap and a 30–90 s pause every 50 requests and enforces the time budget; retries 429/5xx/timeouts up to 5 times with exponential backoff + jitter or `Retry-After`; raises `RateLimitedError` after 3 consecutive 429s and `BudgetExceeded` at the deadline; no retry on other 4xx; unwraps `{status, data}` |
+| `cycle.py` | resume state: plan which funds to process this run and advance the cursor (`last_run.json → resume.<job>`) |
 | `storage.py` | Deterministic JSONL/CSV/JSON writers, write only when content changed, `merge_records()` keeps old data for failed funds |
 | `fetch_funds.py` | fund list, overview, fee, performance → `data/raw/*.jsonl` |
 | `fetch_portfolio.py` | portfolio → `data/raw/portfolio.jsonl` |

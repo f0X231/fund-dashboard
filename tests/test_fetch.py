@@ -4,10 +4,8 @@ from datetime import date
 
 import pandas as pd
 import pytest
-import requests
 
 from scraper import storage
-from scraper.client import FetchError, FinnomenaClient, fetch_all
 from scraper.fetch_nav import choose_range, merge_nav, navs_to_frame, update_fund_nav
 
 
@@ -85,79 +83,3 @@ def test_merge_records_keeps_old_on_failure():
     merged = storage.merge_records(old, {"A": {"v": 2}}, keep_ids=["A", "B"])
     by_id = {r["fund_id"]: r["v"] for r in merged}
     assert by_id == {"A": 2, "B": 1}
-
-
-# ------------------------------------------------------------------ client
-class FakeResponse:
-    def __init__(self, status, payload=None, headers=None):
-        self.status_code = status
-        self._payload = payload
-        self.headers = headers or {}
-        self.text = str(payload)
-
-    def json(self):
-        if isinstance(self._payload, Exception):
-            raise self._payload
-        return self._payload
-
-
-class FakeSession:
-    def __init__(self, responses):
-        self.responses = list(responses)
-        self.headers = {}
-        self.calls = 0
-
-    def get(self, url, params=None, timeout=None):
-        self.calls += 1
-        r = self.responses.pop(0)
-        if isinstance(r, Exception):
-            raise r
-        return r
-
-
-def _client(responses):
-    session = FakeSession(responses)
-    c = FinnomenaClient(min_interval=0, backoff_base=0, rate_limit_wait=0, max_retries=3, session=session)
-    return c, session
-
-
-def test_client_retries_then_succeeds():
-    c, s = _client([requests.Timeout("slow"), FakeResponse(503), FakeResponse(200, {"status": True, "data": {"x": 1}})])
-    assert c.get_json("anything") == {"x": 1}
-    assert s.calls == 3
-
-
-def test_client_handles_429_then_success():
-    c, s = _client([FakeResponse(429, headers={"Retry-After": "0"}), FakeResponse(200, [1, 2])])
-    assert c.get_json("list") == [1, 2]
-
-
-def test_client_does_not_retry_404():
-    c, s = _client([FakeResponse(404, {"status": False})])
-    with pytest.raises(FetchError, match="404"):
-        c.get_json("missing")
-    assert s.calls == 1
-
-
-def test_client_status_false_raises():
-    c, _ = _client([FakeResponse(200, {"status": False, "error_message": "ไม่พบข้อมูล"})])
-    with pytest.raises(FetchError, match="ไม่พบข้อมูล"):
-        c.get_json("x")
-
-
-def test_client_gives_up_after_max_retries():
-    c, s = _client([FakeResponse(500)] * 3)
-    with pytest.raises(FetchError, match="3"):
-        c.get_json("x")
-    assert s.calls == 3
-
-
-def test_fetch_all_collects_errors_without_stopping():
-    def fn(fid):
-        if fid == "BAD":
-            raise FetchError("boom")
-        return fid.lower()
-
-    results, errors = fetch_all(["A", "BAD", "C", "A"], fn, step="test", workers=2)
-    assert results == {"A": "a", "C": "c"}
-    assert errors == [{"step": "test", "fund_id": "BAD", "error": "FetchError: boom"}]

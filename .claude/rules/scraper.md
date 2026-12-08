@@ -6,7 +6,10 @@ paths:
 # Scraper rules
 
 - Every HTTP call goes through `FinnomenaClient` (`scraper/client.py`). No bare `requests` calls.
-- Per-fund work goes through `fetch_all()` so failures are collected, not raised.
+- Requests are strictly sequential: no threads, async or parallel workers. Do not lower the delays
+  in `PoliteSettings` or fake a browser User-Agent.
+- Per-fund work goes through `JobRun.step()` in `run.py`: `FetchError` is recorded and skipped,
+  `StopRun` (rate limited / time budget) ends the run and the cursor in `last_run.json` resumes it.
 - New tunables go in `scraper/config.py` as `FD_*` env vars with safe defaults; document them in README.
 - Write data only through `scraper/storage.py` (`write_jsonl`, `write_nav`, `write_json`) so output
   stays deterministic and unchanged files are not rewritten.

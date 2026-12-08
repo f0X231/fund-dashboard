@@ -1,10 +1,12 @@
 name: daily-update
 
-# ดึงผลตอบแทน + NAV (incremental) ทุกวันทำการ หลังตลาดปิดและ บลจ. ประกาศ NAV
-# 15:00 UTC = 22:00 น. เวลาไทย (จันทร์-ศุกร์) NAV ที่ประกาศช้าจะถูกเก็บในรอบถัดไป
+# ดึงผลตอบแทน + NAV ทีละกองแบบเว้นระยะ (ดู scraper/client.py)
+# ทุกกองใช้ ~6,600 request ≈ 8 ชม. เกินเวลาที่ Actions ให้ต่องาน (6 ชม.) จึงรันวันละ 2 ครั้ง
+# ครั้งละไม่เกิน FINNOMENA_TIME_BUDGET_MIN แล้วทำต่อจากกองที่ค้าง (resume.daily ใน last_run.json)
 on:
   schedule:
-    - cron: "0 15 * * 1-5"
+    - cron: "0 15 * * 1-5" # 22:00 น. เวลาไทย จันทร์-ศุกร์ (หลังตลาดปิดและ บลจ. ประกาศ NAV)
+    - cron: "0 22 * * 1-5" # 05:00 น. เวลาไทย อังคาร-เสาร์ (ทำต่อจากรอบ 22:00)
   workflow_dispatch:
     inputs:
       limit:
@@ -23,7 +25,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    timeout-minutes: 345 # งบเวลาดึงข้อมูล 300 นาที + ติดตั้ง/commit
     steps:
       - uses: actions/checkout@v4
 
@@ -36,6 +38,8 @@ jobs:
 
       - name: Fetch performance + NAV
         id: fetch
+        env:
+          FINNOMENA_TIME_BUDGET_MIN: "300"
         continue-on-error: true # ไม่ให้งานหยุดก่อน commit; last_run.json จะบันทึก error ไว้
         run: python -m scraper.run daily ${{ inputs.limit && format('--limit {0}', inputs.limit) || '' }}
 
@@ -56,5 +60,5 @@ jobs:
       - name: Fail if fetch failed
         if: steps.fetch.outcome == 'failure'
         run: |
-          echo "การดึงข้อมูลล้มเหลวทั้งงาน ดูรายละเอียดใน data/meta/last_run.json" >&2
+          echo "การดึงข้อมูลล้มเหลวทั้งงาน หรือหยุดเพราะโดน rate limit (exit 3) ดูรายละเอียดใน data/meta/last_run.json รอบถัดไปจะทำต่อจากกองที่ค้าง" >&2
           exit 1

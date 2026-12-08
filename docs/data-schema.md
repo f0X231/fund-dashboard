@@ -35,20 +35,33 @@ Sorted by date, unique dates, floats written with `%.10g`. Indicators are not st
 
 ```json
 {
-  "updated_at": "2026-12-08T05:25:49+00:00",
+  "updated_at": "2026-12-08T20:00:05+00:00",
   "data_date": "2026-12-04",
   "fund_count": 3653,
   "active_fund_count": 3322,
+  "resume": {
+    "daily":  {"cycle_started_at": "2026-12-08T15:00:03+00:00", "next_fund_id": "F00000ABCD",
+               "done": 2050, "total": 3322, "completed_at": null, "last_stop_reason": "time_budget"},
+    "weekly": {"cycle_started_at": "...", "next_fund_id": null, "done": 3653, "total": 3653,
+               "completed_at": "2026-12-06T04:12:00+00:00", "last_stop_reason": null}
+  },
   "jobs": {
-    "daily":  {"started_at": "...", "finished_at": "...", "duration_sec": 4, "requests": 10,
-               "steps": {"performance": {"ok": 5, "failed": 0, "stored": 3347},
-                         "nav": {"ok": 5, "failed": 0, "updated": 5, "up_to_date": 0,
-                                 "no_new_data": 0, "new_rows": 29610, "latest_nav_date": "2026-12-04"}},
-               "error_count": 0, "errors": [{"step": "nav", "fund_id": "F...", "error": "..."}]},
+    "daily": {"started_at": "...", "finished_at": "...", "duration_sec": 17990, "mode": "cycle",
+              "funds_planned": 3322, "funds_processed": 2050,
+              "stopped_reason": "time_budget" | "rate_limited" | null, "stop_message": "...",
+              "steps": {"performance": {"ok": 2050, "failed": 0, "stored": 3347},
+                        "nav": {"ok": 2049, "failed": 1, "updated": 1900, "up_to_date": 149, "new_rows": 1900}},
+              "stats": {"requests": 4120, "http_429": 0, "http_5xx": 2, "network_errors": 1,
+                        "retries": 3, "long_pauses": 82, "sleep_sec": 16210},
+              "error_count": 1, "errors": [{"step": "nav", "fund_id": "F...", "error": "..."}]},
     "weekly": {"...": "..."}
   }
 }
 ```
+
+- `resume.<job>` is the cursor for a cycle split across runs: the next run starts at `next_fund_id`.
+  `scripts/commit-data.sh` commits the file whenever `resume` changes.
+- `mode: "test"` marks `--limit` / `--funds` runs, which never change `resume`.
 
 ## `web/public/data/` (built at deploy, gitignored)
 
