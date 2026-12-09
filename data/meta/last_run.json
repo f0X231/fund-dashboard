@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-08T19:22:28+00:00",
+  "updated_at": "2026-12-09T05:29:00+00:00",
   "data_date": "2026-12-08",
   "fund_count": 3653,
   "active_fund_count": 3322,
   "resume": {
     "daily": {
       "cycle_started_at": "2026-12-08T14:25:21+00:00",
-      "next_fund_id": "F00001CXKD",
-      "done": 1877,
+      "next_fund_id": null,
+      "done": 3652,
       "total": 3652,
-      "completed_at": null,
-      "last_stop_reason": "time_budget"
+      "completed_at": "2026-12-09T05:29:00+00:00",
+      "last_stop_reason": null
     }
   },
   "jobs": {
@@ -40,36 +40,36 @@
       "errors": []
     },
     "daily": {
-      "started_at": "2026-12-08T14:25:21+00:00",
-      "finished_at": "2026-12-08T19:22:28+00:00",
-      "duration_sec": 17827,
+      "started_at": "2026-12-09T01:06:19+00:00",
+      "finished_at": "2026-12-09T05:29:00+00:00",
+      "duration_sec": 15761,
       "mode": "cycle",
-      "funds_planned": 3652,
-      "funds_processed": 1877,
-      "stopped_reason": "time_budget",
-      "stop_message": "time budget used up",
+      "funds_planned": 1775,
+      "funds_processed": 1775,
+      "stopped_reason": null,
+      "stop_message": null,
       "steps": {
         "performance": {
-          "ok": 1877,
+          "ok": 1775,
           "failed": 0,
-          "stored": 2951
+          "stored": 3653
         },
         "nav": {
-          "ok": 1877,
+          "ok": 1775,
           "failed": 0,
-          "updated": 1873,
-          "new_rows": 4906739,
-          "up_to_date": 4
+          "updated": 1770,
+          "new_rows": 857333,
+          "no_new_data": 5
         }
       },
       "stats": {
-        "requests": 3751,
+        "requests": 3551,
         "http_429": 0,
         "http_5xx": 0,
         "network_errors": 1,
         "retries": 1,
-        "long_pauses": 75,
-        "sleep_sec": 14513
+        "long_pauses": 71,
+        "sleep_sec": 13772
       },
       "error_count": 0,
       "errors": []
