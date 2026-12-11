@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-11T08:10:58+00:00",
-  "data_date": "2026-12-09",
+  "updated_at": "2026-12-11T14:58:11+00:00",
+  "data_date": "2026-12-11",
   "fund_count": 3658,
   "active_fund_count": 2948,
   "resume": {
     "daily": {
       "cycle_started_at": "2026-12-10T05:24:02+00:00",
-      "next_fund_id": "F00001E711",
-      "done": 2142,
-      "total": 3652,
-      "completed_at": null,
-      "last_stop_reason": "time_budget"
+      "next_fund_id": null,
+      "done": 3657,
+      "total": 3657,
+      "completed_at": "2026-12-11T14:58:10+00:00",
+      "last_stop_reason": null
     },
     "weekly": {
       "cycle_started_at": "2026-12-11T03:13:56+00:00",
@@ -72,39 +72,46 @@
       ]
     },
     "daily": {
-      "started_at": "2026-12-10T05:24:02+00:00",
-      "finished_at": "2026-12-10T10:21:49+00:00",
-      "duration_sec": 17867,
+      "started_at": "2026-12-11T11:33:01+00:00",
+      "finished_at": "2026-12-11T14:58:10+00:00",
+      "duration_sec": 12309,
       "mode": "cycle",
-      "funds_planned": 3652,
-      "funds_processed": 2142,
-      "stopped_reason": "time_budget",
-      "stop_message": "time budget used up",
+      "funds_planned": 1515,
+      "funds_processed": 1515,
+      "stopped_reason": null,
+      "stop_message": null,
       "steps": {
         "performance": {
-          "ok": 2142,
-          "failed": 0,
-          "stored": 3653
+          "ok": 1514,
+          "failed": 1,
+          "stored": 3658
         },
         "nav": {
-          "ok": 2142,
+          "ok": 1515,
           "failed": 0,
-          "updated": 2108,
-          "new_rows": 2137,
-          "up_to_date": 34
+          "updated": 1378,
+          "new_rows": 2503,
+          "up_to_date": 129,
+          "no_new_data": 8
         }
       },
       "stats": {
-        "requests": 4251,
+        "requests": 2902,
         "http_429": 0,
-        "http_5xx": 1,
-        "network_errors": 0,
+        "http_5xx": 0,
+        "network_errors": 1,
         "retries": 1,
-        "long_pauses": 85,
-        "sleep_sec": 16555
+        "long_pauses": 58,
+        "sleep_sec": 11531
       },
-      "error_count": 0,
-      "errors": []
+      "error_count": 1,
+      "errors": [
+        {
+          "step": "performance",
+          "fund_id": "F00001EVHC",
+          "error": "FetchError: HTTP 404: {\"message\":\"Can't connect to server.\"}"
+        }
+      ]
     }
   }
 }
