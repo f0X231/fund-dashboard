@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-12T12:18:49+00:00",
+  "updated_at": "2026-12-12T22:14:30+00:00",
   "data_date": "2026-12-11",
   "fund_count": 3658,
-  "active_fund_count": 2948,
+  "active_fund_count": 2944,
   "resume": {
     "daily": {
       "cycle_started_at": "2026-12-12T07:21:43+00:00",
@@ -14,8 +14,8 @@
     },
     "weekly": {
       "cycle_started_at": "2026-12-11T03:13:56+00:00",
-      "next_fund_id": "F000015CJ2",
-      "done": 1375,
+      "next_fund_id": "F00001QBBC",
+      "done": 2794,
       "total": 3658,
       "completed_at": null,
       "last_stop_reason": "time_budget"
@@ -23,50 +23,120 @@
   },
   "jobs": {
     "weekly": {
-      "started_at": "2026-12-11T03:13:52+00:00",
-      "finished_at": "2026-12-11T08:10:58+00:00",
-      "duration_sec": 17826,
+      "started_at": "2026-12-12T17:17:20+00:00",
+      "finished_at": "2026-12-12T22:14:30+00:00",
+      "duration_sec": 17830,
       "mode": "cycle",
-      "funds_planned": 3658,
-      "funds_processed": 1375,
+      "funds_planned": 2283,
+      "funds_processed": 1419,
       "stopped_reason": "time_budget",
       "stop_message": "time budget used up",
       "steps": {
         "overview": {
-          "ok": 1374,
-          "failed": 1,
+          "ok": 1412,
+          "failed": 7,
           "stored": 2951
         },
         "fee": {
-          "ok": 1371,
-          "failed": 1,
-          "stored": 1371
+          "ok": 1412,
+          "failed": 3,
+          "stored": 2783
         },
         "portfolio": {
-          "ok": 1372,
-          "failed": 0,
+          "ok": 1409,
+          "failed": 6,
           "stored": 2951
         }
       },
       "stats": {
-        "requests": 4121,
+        "requests": 4256,
         "http_429": 0,
-        "http_5xx": 1,
+        "http_5xx": 6,
         "network_errors": 0,
-        "retries": 1,
-        "long_pauses": 82,
-        "sleep_sec": 16465
+        "retries": 6,
+        "long_pauses": 85,
+        "sleep_sec": 16557
       },
-      "error_count": 2,
+      "error_count": 16,
       "errors": [
         {
+          "step": "portfolio",
+          "fund_id": "F000015E60",
+          "error": "FetchError: HTTP 404: {\"message\":\"Can't connect to server.\"}"
+        },
+        {
           "step": "overview",
-          "fund_id": "F00000ZKYJ",
+          "fund_id": "F000015E61",
+          "error": "FetchError: HTTP 404: {\"message\":\"Can't connect to server.\"}"
+        },
+        {
+          "step": "portfolio",
+          "fund_id": "F000015E61",
+          "error": "FetchError: HTTP 404: {\"message\":\"Can't connect to server.\"}"
+        },
+        {
+          "step": "overview",
+          "fund_id": "F000015E62",
           "error": "FetchError: HTTP 404: {\"message\":\"Can't connect to server.\"}"
         },
         {
           "step": "fee",
-          "fund_id": "F00000ZKYK",
+          "fund_id": "F000015E62",
+          "error": "FetchError: HTTP 404: {\"message\":\"Can't connect to server.\"}"
+        },
+        {
+          "step": "portfolio",
+          "fund_id": "F000015E62",
+          "error": "FetchError: HTTP 404: {\"message\":\"Can't connect to server.\"}"
+        },
+        {
+          "step": "overview",
+          "fund_id": "F000015E63",
+          "error": "FetchError: HTTP 404: {\"message\":\"Can't connect to server.\"}"
+        },
+        {
+          "step": "fee",
+          "fund_id": "F000015E63",
+          "error": "FetchError: HTTP 404: {\"message\":\"Can't connect to server.\"}"
+        },
+        {
+          "step": "portfolio",
+          "fund_id": "F000015E63",
+          "error": "FetchError: HTTP 404: {\"message\":\"Can't connect to server.\"}"
+        },
+        {
+          "step": "overview",
+          "fund_id": "F000015E64",
+          "error": "FetchError: HTTP 404: {\"message\":\"Can't connect to server.\"}"
+        },
+        {
+          "step": "fee",
+          "fund_id": "F000015E64",
+          "error": "FetchError: HTTP 404: {\"message\":\"Can't connect to server.\"}"
+        },
+        {
+          "step": "portfolio",
+          "fund_id": "F000015E64",
+          "error": "FetchError: HTTP 404: {\"message\":\"Can't connect to server.\"}"
+        },
+        {
+          "step": "overview",
+          "fund_id": "F000015ECD",
+          "error": "FetchError: HTTP 404: {\"message\":\"Can't connect to server.\"}"
+        },
+        {
+          "step": "portfolio",
+          "fund_id": "F00001EXGZ",
+          "error": "FetchError: HTTP 404: {\"message\":\"Can't connect to server.\"}"
+        },
+        {
+          "step": "overview",
+          "fund_id": "F00001F02I",
+          "error": "FetchError: HTTP 404: {\"message\":\"Can't connect to server.\"}"
+        },
+        {
+          "step": "overview",
+          "fund_id": "F00001GO3B",
           "error": "FetchError: HTTP 404: {\"message\":\"Can't connect to server.\"}"
         }
       ]
