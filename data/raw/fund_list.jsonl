@@ -1,7 +1,7 @@
 {"aimc_category_id": "LC00002660", "fund_id": "F000000QSX", "is_nter_pick": false, "name_th": "กองทุนเปิดอีสท์สปริง SET50 (ชนิดสะสมมูลค่า)", "short_code": "ES-SET50-A"}
 {"aimc_category_id": "LC00002470", "fund_id": "F000000QU8", "is_nter_pick": false, "name_th": "กองทุนเปิด อเบอร์ดีน โกรท", "short_code": "ABG"}
 {"aimc_category_id": "LC00002470", "fund_id": "F000000QU9", "is_nter_pick": false, "name_th": "กองทุนเปิด อเบอร์ดีน ไทยแลนด์ ออพพอร์ทูนิตี้ส์", "short_code": "ABTOPP"}
-{"aimc_category_id": "LC00002470", "fund_id": "F000000QWJ", "is_nter_pick": false, "name_th": "กองทุนเปิด อเบอร์ดีน สยาม ลีดเดอร์ส", "short_code": "ABSL"}
+{"aimc_category_id": "LC00002469", "fund_id": "F000000QWJ", "is_nter_pick": false, "name_th": "กองทุนเปิด อเบอร์ดีน สยาม ลีดเดอร์ส", "short_code": "ABSL"}
 {"aimc_category_id": "LC00002468", "fund_id": "F000000QWM", "is_nter_pick": false, "name_th": "กองทุนเปิด อเบอร์ดีน สมอล-มิดแค็พ - ชนิดสะสมมูลค่า", "short_code": "ABSM"}
 {"aimc_category_id": "LC00002479", "fund_id": "F000000QWN", "is_nter_pick": false, "name_th": "กองทุนเปิด อเบอร์ดีน สมาร์ทอินคัมเพื่อการเลี้ยงชีพ", "short_code": "ABSI-RMF"}
 {"aimc_category_id": "LC00002470", "fund_id": "F000000QWQ", "is_nter_pick": false, "name_th": "กองทุนเปิด อเบอร์ดีน สมาร์ทแคปปิตอลเพื่อการเลี้ยงชีพ", "short_code": "ABSC-RMF"}
@@ -37,7 +37,7 @@
 {"aimc_category_id": "LC00002479", "fund_id": "F000000RFI", "is_nter_pick": false, "name_th": "กองทุนเปิด ออมทรัพย์เพื่อการเลี้ยงชีพ", "short_code": "SVRMF"}
 {"aimc_category_id": "LC00002704", "fund_id": "F000000RFJ", "is_nter_pick": false, "name_th": "กองทุนเปิด พันธบัตรเพื่อการเลี้ยงชีพ", "short_code": "GBRMF"}
 {"aimc_category_id": "LC00002470", "fund_id": "F000000RFK", "is_nter_pick": false, "name_th": "กองทุนเปิด หุ้นทุนเพื่อการเลี้ยงชีพ", "short_code": "ERMF"}
-{"aimc_category_id": "LC00002470", "fund_id": "F000000RFV", "is_nter_pick": false, "name_th": "กองทุนเปิด ยูไนเต็ด มิกซ์ ปันผล หน่วยลงทุนชนิดเงินลงทุนเดิมและจ่ายเงินปันผล", "short_code": "UMIX-DIV-LD"}
+{"aimc_category_id": "LC00002488", "fund_id": "F000000RFV", "is_nter_pick": false, "name_th": "กองทุนเปิด ยูไนเต็ด มิกซ์ ปันผล หน่วยลงทุนชนิดเงินลงทุนเดิมและจ่ายเงินปันผล", "short_code": "UMIX-DIV-LD"}
 {"aimc_category_id": "LC00002489", "fund_id": "F000000RFX", "is_nter_pick": false, "name_th": "กองทุนเปิด ไทย บาลานซ์ฟันด์", "short_code": "TBF"}
 {"aimc_category_id": "LC00002470", "fund_id": "F000000RFZ", "is_nter_pick": false, "name_th": "กองทุนเปิด ยูไนเต็ด หุ้น แวลูพลัส ปันผล หน่วยลงทุนชนิดเงินลงทุนเดิมและจ่ายเงินปันผล", "short_code": "UVALUE-DIV-LD"}
 {"aimc_category_id": "LC00002469", "fund_id": "F000000RG1", "is_nter_pick": false, "name_th": "กองทุนเปิด ยูไนเต็ด หุ้น Big Cap ปันผล หน่วยลงทุนชนิดเงินลงทุนเดิมและจ่ายเงินปันผล", "short_code": "UBIG CAP-DIV-LD"}
@@ -56,9 +56,9 @@
 {"aimc_category_id": "LC00002470", "fund_id": "F000000RGI", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ หุ้นไดนามิค (ชนิดเงินลงทุนเดิม)", "short_code": "SCBLT4"}
 {"aimc_category_id": "LC00002469", "fund_id": "F000000RGK", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ หุ้นไทยแอคทีฟโกรท (ชนิดเงินลงทุนเดิม)", "short_code": "SCBLT3"}
 {"aimc_category_id": "LC00002469", "fund_id": "F000000RGL", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ หุ้นไทยปันผล (ชนิดเงินลงทุนเดิม)", "short_code": "SCBLT2"}
-{"aimc_category_id": "LC00002470", "fund_id": "F000000RGM", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ผสมปันผล 70 (ชนิดเงินลงทุนเดิม)", "short_code": "SCBLT1"}
+{"aimc_category_id": "LC00002488", "fund_id": "F000000RGM", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ผสมปันผล 70 (ชนิดเงินลงทุนเดิม)", "short_code": "SCBLT1"}
 {"aimc_category_id": "LC00002480", "fund_id": "F000000RGP", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์เกษียณสุข (ตราสารหนี้)", "short_code": "SCBRF"}
-{"aimc_category_id": "LC00002479", "fund_id": "F000000RGR", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ตราสารหนี้ระยะสั้น", "short_code": "SCBSFF"}
+{"aimc_category_id": "LC00002478", "fund_id": "F000000RGR", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ตราสารหนี้ระยะสั้น", "short_code": "SCBSFF"}
 {"aimc_category_id": "LC00002481", "fund_id": "F000000RHX", "is_nter_pick": false, "name_th": "กองทุนเปิดเค ตราสารหนี้เพื่อการเลี้ยงชีพ", "short_code": "K-FIRMF"}
 {"aimc_category_id": "LC00002487", "fund_id": "F000000RI0", "is_nter_pick": false, "name_th": "กองทุนเปิดอีสท์สปริง Global Fixed Income", "short_code": "ES-GLOBALFI"}
 {"aimc_category_id": "LC00002475", "fund_id": "F000000RI1", "is_nter_pick": false, "name_th": "กองทุนเปิดอีสท์สปริง Global Value", "short_code": "ES-GLOBALVALUE"}
@@ -66,7 +66,7 @@
 {"aimc_category_id": "LC00003270", "fund_id": "F000000RI7", "is_nter_pick": false, "name_th": "กองทุนเปิดอีสท์สปริง Premium Brands", "short_code": "ES-PREMIUMBRAND"}
 {"aimc_category_id": "LC00002660", "fund_id": "F000000RIA", "is_nter_pick": false, "name_th": "กองทุนเปิดเค เซ็ท 50", "short_code": "K-SET50"}
 {"aimc_category_id": "LC00002481", "fund_id": "F000000RIE", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงไทยตราสารหนี้ พลัส ชนิดจ่ายเงินปันผล", "short_code": "KTFIXPLUS-D"}
-{"aimc_category_id": "LC00002470", "fund_id": "F000000RIF", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงไทย 70/30 ชนิด NT", "short_code": "KT70/30-NT"}
+{"aimc_category_id": "LC00002488", "fund_id": "F000000RIF", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงไทย 70/30 ชนิด NT", "short_code": "KT70/30-NT"}
 {"aimc_category_id": "LC00002488", "fund_id": "F000000RIG", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยสร้างโอกาส", "short_code": "TOF"}
 {"aimc_category_id": "LC00002488", "fund_id": "F000000RIJ", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงไทยผสมเพื่อการเลี้ยงชีพ", "short_code": "RMF1"}
 {"aimc_category_id": "LC00002469", "fund_id": "F000000RIK", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงไทย ซีเล็คทีฟ อิควิตี้ ฟันด์", "short_code": "KTSE"}
@@ -75,14 +75,14 @@
 {"aimc_category_id": "LC00002469", "fund_id": "F000000RIO", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงไทย Active หุ้นไทย ชนิด NT", "short_code": "KT-THEQ-NT"}
 {"aimc_category_id": "LC00002470", "fund_id": "F000000RIQ", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงไทย ชาริอะฮ์ หุ้นไทย ชนิดNT", "short_code": "KT-SHARIAH-NT"}
 {"aimc_category_id": "LC00002470", "fund_id": "F000000RIR", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงไทยชาริอะฮ์เพื่อการเลี้ยงชีพ", "short_code": "KSRMF"}
-{"aimc_category_id": "LC00002481", "fund_id": "F000000RIT", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงไทยตราสารหนี้ภาครัฐเพื่อการเลี้ยงชีพ", "short_code": "RMF3"}
+{"aimc_category_id": "LC00002704", "fund_id": "F000000RIT", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงไทยตราสารหนี้ภาครัฐเพื่อการเลี้ยงชีพ", "short_code": "RMF3"}
 {"aimc_category_id": "LC00002480", "fund_id": "F000000RIU", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงไทยตราสารหนี้เพื่อการเลี้ยงชีพ", "short_code": "RMF2"}
 {"aimc_category_id": "LC00002660", "fund_id": "F000000RIW", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงไทย SET50FF Index ชนิด NT", "short_code": "KTSET50FF-NT"}
 {"aimc_category_id": "LC00002660", "fund_id": "F000000RIY", "is_nter_pick": false, "name_th": "กองทุนเปิดอีสท์สปริง SET50 ปันผล", "short_code": "ES-SET50DV"}
 {"aimc_category_id": "LC00002469", "fund_id": "F000000RIZ", "is_nter_pick": false, "name_th": "กองทุนเปิดอีสท์สปริง JUMBO 25", "short_code": "ES-JB25"}
 {"aimc_category_id": "LC00002469", "fund_id": "F000000RJ1", "is_nter_pick": false, "name_th": "กองทุนเปิดอีสท์สปริง JUMBO 25 ปันผล", "short_code": "ES-JB25DIV"}
 {"aimc_category_id": "LC00002488", "fund_id": "F000000RJ2", "is_nter_pick": false, "name_th": "กองทุนเปิดอีสท์สปริง ทุนทวี", "short_code": "ES-TTW"}
-{"aimc_category_id": "LC00002470", "fund_id": "F000000RJ3", "is_nter_pick": false, "name_th": "กองทุนเปิดอีสท์สปริง JUMBO PLUS ปันผล", "short_code": "ES-JBPDIV"}
+{"aimc_category_id": "LC00002488", "fund_id": "F000000RJ3", "is_nter_pick": false, "name_th": "กองทุนเปิดอีสท์สปริง JUMBO PLUS ปันผล", "short_code": "ES-JBPDIV"}
 {"aimc_category_id": "LC00002469", "fund_id": "F000000RJ4", "is_nter_pick": false, "name_th": "กองทุนเปิดอีสท์สปริง JUMBO 25 เพื่อการเลี้ยงชีพ", "short_code": "ES-JB25RMF"}
 {"aimc_category_id": "LC00002476", "fund_id": "F000000RJ5", "is_nter_pick": true, "name_th": "กองทุนเปิดอีสท์สปริง Emerging Markets Equity Index", "short_code": "ES-EMEQ"}
 {"aimc_category_id": "LC00002482", "fund_id": "F000000RJ6", "is_nter_pick": false, "name_th": "กองทุนเปิดอีสท์สปริง ธนบดี เพื่อการเลี้ยงชีพ", "short_code": "ES-MRMF"}
@@ -108,8 +108,8 @@
 {"aimc_category_id": "LC00002469", "fund_id": "F000000RK0", "is_nter_pick": false, "name_th": "กองทุนเปิดอีสท์สปริง Equity เพื่อการเลี้ยงชีพ", "short_code": "ES-EQRMF"}
 {"aimc_category_id": "LC00002490", "fund_id": "F000000RK1", "is_nter_pick": false, "name_th": "กองทุนเปิดบัวหลวงหุ้น 25% เพื่อการเลี้ยงชีพ", "short_code": "B25RMF"}
 {"aimc_category_id": "LC00002488", "fund_id": "F000000RK2", "is_nter_pick": false, "name_th": "กองทุนเปิดบัวหลวงเฟล็กซิเบิ้ลเพื่อการเลี้ยงชีพ", "short_code": "BFLRMF"}
-{"aimc_category_id": "LC00002470", "fund_id": "F000000RK3", "is_nter_pick": false, "name_th": "กองทุนเปิดบัวหลวงผสม 75/25", "short_code": "B-MIXED75"}
-{"aimc_category_id": "LC00002480", "fund_id": "F000000RK4", "is_nter_pick": false, "name_th": "กองทุนเปิดบัวหลวงตราสารหนี้เพื่อการเลี้ยงชีพ", "short_code": "BFRMF"}
+{"aimc_category_id": "LC00002488", "fund_id": "F000000RK3", "is_nter_pick": false, "name_th": "กองทุนเปิดบัวหลวงผสม 75/25", "short_code": "B-MIXED75"}
+{"aimc_category_id": "LC00002481", "fund_id": "F000000RK4", "is_nter_pick": false, "name_th": "กองทุนเปิดบัวหลวงตราสารหนี้เพื่อการเลี้ยงชีพ", "short_code": "BFRMF"}
 {"aimc_category_id": "LC00002469", "fund_id": "F000000RK8", "is_nter_pick": false, "name_th": "กองทุนเปิดบัวหลวงตราสารทุนเพื่อการเลี้ยงชีพ", "short_code": "BERMF"}
 {"aimc_category_id": "LC00002469", "fund_id": "F000000RK9", "is_nter_pick": false, "name_th": "กองทุนเปิดบัวหลวงหุ้นทุน", "short_code": "B-EQUITY"}
 {"aimc_category_id": "LC00002490", "fund_id": "F000000RKA", "is_nter_pick": false, "name_th": "กองทุนเปิดบีเฟล็กซ์", "short_code": "B-FLEX"}
@@ -120,7 +120,7 @@
 {"aimc_category_id": "LC00002469", "fund_id": "F000000RKK", "is_nter_pick": false, "name_th": "กองทุนเปิดบัวแก้วปันผล", "short_code": "BKD"}
 {"aimc_category_id": "LC00002478", "fund_id": "F000000RKL", "is_nter_pick": false, "name_th": "กองทุนเปิดบัวหลวงธนทวี", "short_code": "B-TNTV"}
 {"aimc_category_id": "LC00002469", "fund_id": "F000000RKM", "is_nter_pick": false, "name_th": "กองทุนเปิดบัวแก้ว", "short_code": "BKA"}
-{"aimc_category_id": "LC00002490", "fund_id": "F000000RKN", "is_nter_pick": false, "name_th": "กองทุนเปิดบีแอ็คทีฟ", "short_code": "B-ACTIVE"}
+{"aimc_category_id": "LC00002489", "fund_id": "F000000RKN", "is_nter_pick": false, "name_th": "กองทุนเปิดบีแอ็คทีฟ", "short_code": "B-ACTIVE"}
 {"aimc_category_id": "LC00002477", "fund_id": "F000000RKO", "is_nter_pick": false, "name_th": "กองทุนเปิด ทิสโก้ ไชน่า อินเดีย ดิวิเดนด์ ฟันด์", "short_code": "TISCOCID"}
 {"aimc_category_id": "LC00002469", "fund_id": "F000000RKP", "is_nter_pick": false, "name_th": "กองทุนเปิดบัวหลวงทศพล", "short_code": "BTP"}
 {"aimc_category_id": "LC00002469", "fund_id": "F000000RKQ", "is_nter_pick": false, "name_th": "กองทุนเปิดบัวแก้ว 2", "short_code": "BKA2"}
@@ -157,7 +157,7 @@
 {"aimc_category_id": "LC00002470", "fund_id": "F000000ROC", "is_nter_pick": false, "name_th": "กรุงศรีอิควิตี้ 2-เงินลงทุนเดิม", "short_code": "KFSEQ2-L"}
 {"aimc_category_id": "LC00002660", "fund_id": "F000000ROD", "is_nter_pick": false, "name_th": "กรุงศรี SET50-เงินลงทุนเดิม", "short_code": "KF-SET50-L"}
 {"aimc_category_id": "LC00002470", "fund_id": "F000000ROE", "is_nter_pick": false, "name_th": "กรุงศรีหุ้นปันผล 2-เงินลงทุนเดิม", "short_code": "KFSDIV2-L"}
-{"aimc_category_id": "LC00002470", "fund_id": "F000000ROF", "is_nter_pick": false, "name_th": "กรุงศรีบาลานซ์ปันผล 70/30-เงินลงทุนเดิม", "short_code": "KF-DB70-L"}
+{"aimc_category_id": "LC00002488", "fund_id": "F000000ROF", "is_nter_pick": false, "name_th": "กรุงศรีบาลานซ์ปันผล 70/30-เงินลงทุนเดิม", "short_code": "KF-DB70-L"}
 {"aimc_category_id": "LC00002488", "fund_id": "F000000ROI", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงศรีเฟล็กซิเบิล", "short_code": "KFFLEX"}
 {"aimc_category_id": "LC00002480", "fund_id": "F000000ROJ", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงศรีตราสารเจริญทรัพย์", "short_code": "KFSMUL"}
 {"aimc_category_id": "LC00002469", "fund_id": "F000000ROK", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงศรีเอ็นแฮนซ์เซ็ท 50 ชนิดสะสมมูลค่า", "short_code": "KFENS50-A"}
@@ -182,8 +182,8 @@
 {"aimc_category_id": "LC00002488", "fund_id": "F000000RP9", "is_nter_pick": false, "name_th": "กองทุนเปิด เฟล็กซิเบิลคุณค่า เพื่อการเลี้ยงชีพ", "short_code": "FLEX-RMF"}
 {"aimc_category_id": "LC00002479", "fund_id": "F000000RPA", "is_nter_pick": false, "name_th": "กองทุนเปิด ตราสารหนี้คุณค่า เพื่อการเลี้ยงชีพ", "short_code": "F-RMF"}
 {"aimc_category_id": "LC00002483", "fund_id": "F000000RPB", "is_nter_pick": false, "name_th": "กองทุนเปิด ตราสารการเงินคุณค่า เพื่อการเลี้ยงชีพ หน่วยลงทุนชนิดทั่วไป", "short_code": "M-RMF-A"}
-{"aimc_category_id": "LC00002469", "fund_id": "F000000RPD", "is_nter_pick": false, "name_th": "กองทุนเปิดวรรณซีเล็คทีฟโกรท หน่วยลงทุนชนิดไม่จ่ายปันผล สำหรับผู้ลงทุนทั่วไป", "short_code": "ONE-SG-RA"}
-{"aimc_category_id": "LC00002469", "fund_id": "F000000RPE", "is_nter_pick": false, "name_th": "กองทุนเปิดวรรณซีเล็คทีฟ หน่วยลงทุนชนิดจ่ายปันผล สำหรับผู้ลงทุนทั่วไป", "short_code": "ONE-S-RD"}
+{"aimc_category_id": "LC00002470", "fund_id": "F000000RPD", "is_nter_pick": false, "name_th": "กองทุนเปิดวรรณซีเล็คทีฟโกรท หน่วยลงทุนชนิดไม่จ่ายปันผล สำหรับผู้ลงทุนทั่วไป", "short_code": "ONE-SG-RA"}
+{"aimc_category_id": "LC00002470", "fund_id": "F000000RPE", "is_nter_pick": false, "name_th": "กองทุนเปิดวรรณซีเล็คทีฟ หน่วยลงทุนชนิดจ่ายปันผล สำหรับผู้ลงทุนทั่วไป", "short_code": "ONE-S-RD"}
 {"aimc_category_id": "LC00002488", "fund_id": "F000000RPF", "is_nter_pick": false, "name_th": "กองทุนเปิดวรรณเฟล็กซิเบิลคืนกำไร", "short_code": "FLEXAR"}
 {"aimc_category_id": "LC00002488", "fund_id": "F000000RPG", "is_nter_pick": false, "name_th": "กองทุนเปิดวรรณเฟล็กซิเบิล", "short_code": "ONE-FLEX"}
 {"aimc_category_id": "LC00002469", "fund_id": "F000000RPH", "is_nter_pick": false, "name_th": "กองทุนเปิด วรรณเอเอ็มเซ็ท 50 ชนิดไม่จ่ายเงินปันผล สำหรับผู้ลงทุนทั่วไป", "short_code": "1AMSET50-RA"}
@@ -205,7 +205,7 @@
 {"aimc_category_id": "LC00002480", "fund_id": "F000000RQN", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็มเอฟซีพันธบัตรเพื่อการเลี้ยงชีพ", "short_code": "M-BOND"}
 {"aimc_category_id": "LC00002469", "fund_id": "F000000RQO", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็มเอฟซีเพิ่มค่าหุ้น ชนิดหมดสิทธิประโยชน์ทางภาษี", "short_code": "MVEQL"}
 {"aimc_category_id": "LC00002469", "fund_id": "F000000RQP", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็มเอฟซีหุ้นอิสลามิก ชนิดหมดสิทธิประโยชน์ทางภาษี", "short_code": "M-IslamicEQL"}
-{"aimc_category_id": "LC00002470", "fund_id": "F000000RQQ", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็มเอฟซี โกลบอล คอร์ อิควิตี้ ชนิดหมดสิทธิประโยชน์ทางภาษี", "short_code": "MGCOREL"}
+{"aimc_category_id": "LC00002469", "fund_id": "F000000RQQ", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็มเอฟซี โกลบอล คอร์ อิควิตี้ ชนิดหมดสิทธิประโยชน์ทางภาษี", "short_code": "MGCOREL"}
 {"aimc_category_id": "LC00002469", "fund_id": "F000000RQR", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็มเอฟซี คอร์ อิควิตี้ ชนิดหมดสิทธิประโยชน์ทางภาษี", "short_code": "MCOREL"}
 {"aimc_category_id": "LC00002488", "fund_id": "F000000RQS", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็มเอฟซี อิสลามิก ฟันด์ ชนิดผู้ลงทุนทั่วไป", "short_code": "MIF-G"}
 {"aimc_category_id": "LC00002488", "fund_id": "F000000RQT", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็มเอฟซีเฟล็กซิเบิลฟันด์", "short_code": "MFX"}
@@ -214,23 +214,23 @@
 {"aimc_category_id": "LC00002488", "fund_id": "F000000RQW", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็มเอฟซี แฮปปี้ ดี ไฟฟ์ ฟันด์", "short_code": "HAPPY D5"}
 {"aimc_category_id": "LC00002470", "fund_id": "F000000RQX", "is_nter_pick": false, "name_th": "กองทุนเปิดยูไนเต็ดฟันด์", "short_code": "UNF"}
 {"aimc_category_id": "LC00002470", "fund_id": "F000000RQY", "is_nter_pick": false, "name_th": "กองทุนเปิดธีรทรัพย์", "short_code": "TS"}
-{"aimc_category_id": "LC00002470", "fund_id": "F000000RQZ", "is_nter_pick": false, "name_th": "กองทุนเปิดสตางค์แดงสอง", "short_code": "STD2"}
+{"aimc_category_id": "LC00002469", "fund_id": "F000000RQZ", "is_nter_pick": false, "name_th": "กองทุนเปิดสตางค์แดงสอง", "short_code": "STD2"}
 {"aimc_category_id": "LC00002469", "fund_id": "F000000RR0", "is_nter_pick": false, "name_th": "กองทุนเปิดธนภูมิ", "short_code": "TNP"}
 {"aimc_category_id": "LC00002469", "fund_id": "F000000RR1", "is_nter_pick": false, "name_th": "กองทุนเปิดสตางค์แดง", "short_code": "STD"}
 {"aimc_category_id": "LC00002470", "fund_id": "F000000RR2", "is_nter_pick": false, "name_th": "กองทุนทรัพย์สมบูรณ์", "short_code": "SSB"}
-{"aimc_category_id": "LC00002470", "fund_id": "F000000RR5", "is_nter_pick": false, "name_th": "กองทุนเปิดสินภิญโญแปด", "short_code": "SF8"}
-{"aimc_category_id": "LC00002470", "fund_id": "F000000RR7", "is_nter_pick": false, "name_th": "กองทุนเปิดสินภิญโญเจ็ด", "short_code": "SF7"}
-{"aimc_category_id": "LC00002470", "fund_id": "F000000RR8", "is_nter_pick": false, "name_th": "กองทุนเปิดสินภิญโญห้า", "short_code": "SF5"}
-{"aimc_category_id": "LC00002470", "fund_id": "F000000RR9", "is_nter_pick": false, "name_th": "กองทุนเปิดสินภิญโญสี่", "short_code": "SF4"}
-{"aimc_category_id": "LC00002470", "fund_id": "F000000RRA", "is_nter_pick": false, "name_th": "กองทุนเปิดนครหลวงไทย สอง", "short_code": "SCIF2"}
+{"aimc_category_id": "LC00002469", "fund_id": "F000000RR5", "is_nter_pick": false, "name_th": "กองทุนเปิดสินภิญโญแปด", "short_code": "SF8"}
+{"aimc_category_id": "LC00002469", "fund_id": "F000000RR7", "is_nter_pick": false, "name_th": "กองทุนเปิดสินภิญโญเจ็ด", "short_code": "SF7"}
+{"aimc_category_id": "LC00002469", "fund_id": "F000000RR8", "is_nter_pick": false, "name_th": "กองทุนเปิดสินภิญโญห้า", "short_code": "SF5"}
+{"aimc_category_id": "LC00002469", "fund_id": "F000000RR9", "is_nter_pick": false, "name_th": "กองทุนเปิดสินภิญโญสี่", "short_code": "SF4"}
+{"aimc_category_id": "LC00002469", "fund_id": "F000000RRA", "is_nter_pick": false, "name_th": "กองทุนเปิดนครหลวงไทย สอง", "short_code": "SCIF2"}
 {"aimc_category_id": "LC00002469", "fund_id": "F000000RRB", "is_nter_pick": false, "name_th": "กองทุนเปิดนครหลวงไทย", "short_code": "SCIF"}
 {"aimc_category_id": "LC00002470", "fund_id": "F000000RRC", "is_nter_pick": false, "name_th": "กองทุนเปิดสินชฎา", "short_code": "SCDF"}
 {"aimc_category_id": "LC00002469", "fund_id": "F000000RRD", "is_nter_pick": false, "name_th": "กองทุนเปิดทรัพย์อนันต์", "short_code": "SAN"}
-{"aimc_category_id": "LC00002470", "fund_id": "F000000RRE", "is_nter_pick": false, "name_th": "กองทุนเปิดรุ่งโรจน์หนึ่ง", "short_code": "RRF1"}
-{"aimc_category_id": "LC00002470", "fund_id": "F000000RRF", "is_nter_pick": false, "name_th": "กองทุนเปิดร่วมพัฒนาสอง", "short_code": "RPF2"}
+{"aimc_category_id": "LC00002469", "fund_id": "F000000RRE", "is_nter_pick": false, "name_th": "กองทุนเปิดรุ่งโรจน์หนึ่ง", "short_code": "RRF1"}
+{"aimc_category_id": "LC00002469", "fund_id": "F000000RRF", "is_nter_pick": false, "name_th": "กองทุนเปิดร่วมพัฒนาสอง", "short_code": "RPF2"}
 {"aimc_category_id": "LC00002660", "fund_id": "F000000RRG", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็มเอฟซี เซ็ท 50 ชนิดผู้ลงทุนทั่วไป", "short_code": "M-S50-G"}
-{"aimc_category_id": "LC00002470", "fund_id": "F000000RRI", "is_nter_pick": false, "name_th": "กองทุนเปิดตะวันออกหนึ่ง", "short_code": "DE-1"}
-{"aimc_category_id": "LC00002470", "fund_id": "F000000RRJ", "is_nter_pick": false, "name_th": "กองทุนเปิดศรีนคร", "short_code": "BMBF"}
+{"aimc_category_id": "LC00002469", "fund_id": "F000000RRI", "is_nter_pick": false, "name_th": "กองทุนเปิดตะวันออกหนึ่ง", "short_code": "DE-1"}
+{"aimc_category_id": "LC00002469", "fund_id": "F000000RRJ", "is_nter_pick": false, "name_th": "กองทุนเปิดศรีนคร", "short_code": "BMBF"}
 {"aimc_category_id": "LC00002469", "fund_id": "F000000RRK", "is_nter_pick": false, "name_th": "กองทุนเปิดแอ๊ดคินซันโกรทฟันด์", "short_code": "AGF"}
 {"aimc_category_id": "LC00002480", "fund_id": "F000000RRL", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็มเอฟซี สมาร์ท ฟิกซ์ อินคัม", "short_code": "SMARTMF"}
 {"aimc_category_id": "LC00002479", "fund_id": "F000000RRM", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็มเอฟซีตราสารหนี้ระยะสั้น", "short_code": "MMM-MF"}
@@ -238,7 +238,7 @@
 {"aimc_category_id": "LC00002470", "fund_id": "F000000RSF", "is_nter_pick": false, "name_th": "กองทุนเปิดเคเคพี หุ้นทุนเพื่อการเลี้ยงชีพ", "short_code": "KKP EQRMF"}
 {"aimc_category_id": "LC00002488", "fund_id": "F000000RSG", "is_nter_pick": false, "name_th": "กองทุนเปิดเคเคพี บาลานซ์เพื่อการเลี้ยงชีพ", "short_code": "KKP BLRMF"}
 {"aimc_category_id": "LC00002480", "fund_id": "F000000RSH", "is_nter_pick": true, "name_th": "กองทุนเปิดเคเคพี อินคัมเพื่อการเลี้ยงชีพ", "short_code": "KKP INRMF"}
-{"aimc_category_id": "LC00002470", "fund_id": "F000000RSI", "is_nter_pick": false, "name_th": "กองทุนเปิดเคเคพี ซีเล็ค อิควิตี้ ชนิดเงินลงทุนเดิม (จ่ายเงินปันผล)", "short_code": "KKP SELECT-EXL-D"}
+{"aimc_category_id": "LC00002469", "fund_id": "F000000RSI", "is_nter_pick": false, "name_th": "กองทุนเปิดเคเคพี ซีเล็ค อิควิตี้ ชนิดเงินลงทุนเดิม (จ่ายเงินปันผล)", "short_code": "KKP SELECT-EXL-D"}
 {"aimc_category_id": "LC00002479", "fund_id": "F000000RSL", "is_nter_pick": true, "name_th": "กองทุนเปิดเคเคพี ตราสารหนี้พลัส", "short_code": "KKP PLUS"}
 {"aimc_category_id": "LC00002491", "fund_id": "F000000RSO", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงศรีโอเรียนทัลเฟล็กซ์", "short_code": "KF-ORTFLEX"}
 {"aimc_category_id": "LC00002488", "fund_id": "F000000RSP", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงศรีเฟล็กซิเบิ้ล 2 เพื่อการเลี้ยงชีพ", "short_code": "KFFLEX2RMF"}
@@ -268,12 +268,12 @@
 {"aimc_category_id": "LC00002488", "fund_id": "F000001AES", "is_nter_pick": false, "name_th": "กองทุนเปิดเค หุ้นทุนบริพัตร", "short_code": "K-FEQ"}
 {"aimc_category_id": "LC00002485", "fund_id": "F000001AFZ", "is_nter_pick": false, "name_th": "กองทุนเปิด อเบอร์ดีน อีเมอร์จิ้ง ออพพอร์ทูนิตี้ส์ บอนด์ ฟันด์", "short_code": "AEOB"}
 {"aimc_category_id": "LC00002477", "fund_id": "F000001AY0", "is_nter_pick": false, "name_th": "กองทุนเปิด ทิสโก้ ไชน่า อินเดีย เพื่อการเลี้ยงชีพ", "short_code": "TCIRMF"}
-{"aimc_category_id": "LC00002470", "fund_id": "F000001AYC", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงศรีไฟแนนเชี่ยลโฟกัสปันผล", "short_code": "KFFIN-D"}
+{"aimc_category_id": "LC00002469", "fund_id": "F000001AYC", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงศรีไฟแนนเชี่ยลโฟกัสปันผล", "short_code": "KFFIN-D"}
 {"aimc_category_id": "LC00002482", "fund_id": "F000001AYD", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงศรีตราสารเงินพลัส", "short_code": "KFCASHPLUS"}
 {"aimc_category_id": "LC00002470", "fund_id": "F000001AYF", "is_nter_pick": false, "name_th": "กองทุนเปิด ยูโอบี ตราสารทุนเพื่อการเลี้ยงชีพ", "short_code": "UOBEQRMF"}
 {"aimc_category_id": "LC00002469", "fund_id": "F000001AYG", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์หุ้นทุนปันผล", "short_code": "SCBDV"}
 {"aimc_category_id": "LC00002470", "fund_id": "F000001AYH", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ เซ็ท อินเด็กซ์ ฟันด์ (ชนิดสะสมมูลค่า)", "short_code": "SCBSET"}
-{"aimc_category_id": "LC00002470", "fund_id": "F000001AYI", "is_nter_pick": false, "name_th": "กรุงศรีโกรทบาลานซ์ 70/30-เงินลงทุนเดิม", "short_code": "KF-GB70-L"}
+{"aimc_category_id": "LC00002488", "fund_id": "F000001AYI", "is_nter_pick": false, "name_th": "กรุงศรีโกรทบาลานซ์ 70/30-เงินลงทุนเดิม", "short_code": "KF-GB70-L"}
 {"aimc_category_id": "LC00002469", "fund_id": "F000001EWV", "is_nter_pick": false, "name_th": "กองทุนเปิด ไซรัส โมเมนตัม ฟันด์", "short_code": "SYRUS-M"}
 {"aimc_category_id": "LC00002488", "fund_id": "F000001F3D", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็มเอฟซี ควอนท์ - อินเทลลิเจ้นท์ พอร์ตฟอลิโอ ฟันด์", "short_code": "Q-PORT"}
 {"aimc_category_id": "LC00003270", "fund_id": "F000001F3E", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็มเอฟซี อินเตอร์เนชั่นแนล ชิค ฟันด์", "short_code": "I-CHIC"}
@@ -352,7 +352,7 @@
 {"aimc_category_id": "LC00002474", "fund_id": "F000005QMB", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงศรีไชน่าเอชแชร์อิควิตี้อินเด็กซ์", "short_code": "KF-HSHARE-INDX"}
 {"aimc_category_id": "LC00002476", "fund_id": "F00000GWN2", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงศรีลาตินอเมริกาอิควิตี้", "short_code": "KF-LATAM"}
 {"aimc_category_id": "LC00002490", "fund_id": "F00000GX4N", "is_nter_pick": false, "name_th": "กองทุนเปิด ทิสโก้ เวลธ์ คอนเซอเวทีฟ E20", "short_code": "TW-E20"}
-{"aimc_category_id": "LC00002470", "fund_id": "F00000GX58", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็มเอฟซี แอคทิฟ อิควิตี้ ฟันด์", "short_code": "M-ACTIVE"}
+{"aimc_category_id": "LC00002469", "fund_id": "F00000GX58", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็มเอฟซี แอคทิฟ อิควิตี้ ฟันด์", "short_code": "M-ACTIVE"}
 {"aimc_category_id": "LC00002496", "fund_id": "F00000HHFC", "is_nter_pick": false, "name_th": "กองทุนเปิดเคแทม ออยล์ ฟันด์", "short_code": "KT-OIL"}
 {"aimc_category_id": "LC00002497", "fund_id": "F00000HHFD", "is_nter_pick": false, "name_th": "กองทุนเปิดวรรณโกลด์ เพื่อการเลี้ยงชีพ หน่วยลงทุนชนิดทั่วไป", "short_code": "GOLD-RMF-A"}
 {"aimc_category_id": "LC00003272", "fund_id": "F00000IR6R", "is_nter_pick": false, "name_th": "กองทุนเปิด เคแทม เวิลด์ เมทัล แอนด์ ไมน์นิ่ง ฟันด์", "short_code": "KT-MINING"}
@@ -640,7 +640,7 @@
 {"aimc_category_id": "LC00002635", "fund_id": "F00000VUGP", "is_nter_pick": false, "name_th": "กองทุนเปิด ทิสโก้ โกลบอล เฮลธ์แคร์ สตาร์ พลัส", "short_code": "TGHSTARP"}
 {"aimc_category_id": "LC00002491", "fund_id": "F00000VV28", "is_nter_pick": false, "name_th": "กองทุนเปิด ยูไนเต็ด เอเชีย แปซิฟิก อินคัม ฟันด์", "short_code": "UAI"}
 {"aimc_category_id": "LC00002491", "fund_id": "F00000VV29", "is_nter_pick": false, "name_th": "กองทุนเปิด ยูโอบี สมาร์ท เอเชีย แปซิฟิก อินคัม ฟันด์", "short_code": "UOBSAI"}
-{"aimc_category_id": "LC00002470", "fund_id": "F00000VVBC", "is_nter_pick": false, "name_th": "กองทุนเปิดเค ดัชนีหุ้นธุรกิจเทคโนโลยีและการสื่อสาร", "short_code": "K-ICT"}
+{"aimc_category_id": "LC00002469", "fund_id": "F00000VVBC", "is_nter_pick": false, "name_th": "กองทุนเปิดเค ดัชนีหุ้นธุรกิจเทคโนโลยีและการสื่อสาร", "short_code": "K-ICT"}
 {"aimc_category_id": "LC00002491", "fund_id": "F00000VVBF", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงศรีเอเชียนอินคัมเฮดจ์-รับซื้อคืนอัตโนมัติ", "short_code": "KF-AINCOME-R"}
 {"aimc_category_id": "LC00002488", "fund_id": "F00000VY28", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็มเอฟซี เฟล็กซิเบิล อินเวสเมนท์", "short_code": "M-FLEX"}
 {"aimc_category_id": "LC00002491", "fund_id": "F00000VYMT", "is_nter_pick": false, "name_th": "กองทุนเปิดเค โกลบอล อินคัม-A ชนิดรับซื้อคืนอัตโนมัติ", "short_code": "K-GINCOME-A(R)"}
@@ -796,7 +796,7 @@
 {"aimc_category_id": "LC00002486", "fund_id": "F00000Y78T", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงศรีโกลบอลสมาร์ทอินคัมเพื่อการเลี้ยงชีพ", "short_code": "KF-SINCOMERMF"}
 {"aimc_category_id": "LC00002469", "fund_id": "F00000Y78U", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงไทย สมาร์ท หุ้นไทย ชนิด NT", "short_code": "KT-SMARTTHEQ-NT"}
 {"aimc_category_id": "LC00002658", "fund_id": "F00000Y78V", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงไทย พร็อพเพอร์ตี้ แอนด์ อินฟราสตรัคเจอร์ เฟล็กซิเบิ้ล เพื่อการเลี้ยงชีพ", "short_code": "KT-PIF RMF"}
-{"aimc_category_id": "LC00002470", "fund_id": "F00000Y78W", "is_nter_pick": false, "name_th": "กองทุนเปิด อเบอร์ดีน มิกซ์ ออพพอร์ทูนิตี้ส์ 70", "short_code": "ABMIX70"}
+{"aimc_category_id": "LC00002488", "fund_id": "F00000Y78W", "is_nter_pick": false, "name_th": "กองทุนเปิด อเบอร์ดีน มิกซ์ ออพพอร์ทูนิตี้ส์ 70", "short_code": "ABMIX70"}
 {"aimc_category_id": "LC00002470", "fund_id": "F00000Y78Y", "is_nter_pick": false, "name_th": "กองทุนเปิดเคเคพี สมาร์ท มินิมั่ม โวลาติลิตี้-L ชนิดเงินลงทุนเดิม", "short_code": "KKP SMART MV-L-EXL"}
 {"aimc_category_id": "LC00002485", "fund_id": "F00000Y7UV", "is_nter_pick": false, "name_th": "กองทุนเปิดอีสท์สปริง Asian Bond", "short_code": "ES-ASIANBOND"}
 {"aimc_category_id": "LC00003270", "fund_id": "F00000Y89Q", "is_nter_pick": false, "name_th": "กองทุนเปิด ทิสโก้ โกลบอล คอนซูเมอร์", "short_code": "TISCOGC"}
@@ -870,7 +870,7 @@
 {"aimc_category_id": "LC00002469", "fund_id": "F00000ZCVO", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์เพิ่มผลมั่นคง (ชนิดผู้ลงทุนกลุ่ม/บุคคล)", "short_code": "SCBPMOP"}
 {"aimc_category_id": "LC00002470", "fund_id": "F00000ZCVP", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ SET INDEX (ชนิดผู้ลงทุนกลุ่ม/บุคคล)", "short_code": "SCBSETP"}
 {"aimc_category_id": "LC00002482", "fund_id": "F00000ZCVQ", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ตราสารภาครัฐตลาดเงิน พลัส ชนิดหน่วยลงทุน P", "short_code": "SCBTMFPLUS-P"}
-{"aimc_category_id": "LC00002468", "fund_id": "F00000ZCVT", "is_nter_pick": false, "name_th": "กองทุนเปิด แอสเซทพลัส สมอล แอนด์ มิด แคป อิควิตี้ ชนิดสะสมมูลค่า", "short_code": "ASP-SME-A"}
+{"aimc_category_id": "LC00002470", "fund_id": "F00000ZCVT", "is_nter_pick": false, "name_th": "กองทุนเปิด แอสเซทพลัส สมอล แอนด์ มิด แคป อิควิตี้ ชนิดสะสมมูลค่า", "short_code": "ASP-SME-A"}
 {"aimc_category_id": "LC00002488", "fund_id": "F00000ZCVU", "is_nter_pick": false, "name_th": "กองทุนเปิด แอสเซทพลัส เฟล็กซิเบิ้ล พลัส", "short_code": "ASP-FLEXPLUS"}
 {"aimc_category_id": "LC00002481", "fund_id": "F00000ZCZK", "is_nter_pick": false, "name_th": "กองทุนเปิดเค ตราสารหนี้ พลัส ชนิดผู้ลงทุนทั่วไป", "short_code": "K-FIXEDPLUS-A"}
 {"aimc_category_id": "LC00002659", "fund_id": "F00000ZDHV", "is_nter_pick": false, "name_th": "กองทุนเปิด เฟิร์ส พลัส เอเชีย แปซิฟิก พร็อพเพอร์ตี้ รีท ชนิดสะสมมูลค่า", "short_code": "FP APREIT-A"}
@@ -923,9 +923,9 @@
 {"aimc_category_id": "LC00002491", "fund_id": "F00000ZQBX", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ Global Sustainable Population Trend เพื่อการเลี้ยงชีพ", "short_code": "SCBRMPOP"}
 {"aimc_category_id": "LC00002487", "fund_id": "F00000ZRQY", "is_nter_pick": false, "name_th": "กองทุนเปิด วรรณ โกลบอล ไฮยิลด์บอนด์ ระยะสั้น ชนิดหน่วยลงทุนสำหรับผู้ลงทุนรายใหญ่หรือผู้ลงทุนสถาบัน", "short_code": "ONE-GLOBHY-I"}
 {"aimc_category_id": "LC00002487", "fund_id": "F00000ZRQZ", "is_nter_pick": false, "name_th": "กองทุนเปิด วรรณ โกลบอล ไฮยิลด์บอนด์ ระยะสั้น ชนิดหน่วยลงทุนสำหรับผู้ลงทุนทั่วไป", "short_code": "ONE-GLOBHY-R"}
-{"aimc_category_id": "LC00002468", "fund_id": "F00000ZSK6", "is_nter_pick": false, "name_th": "กองทุนเปิด แอสเซทพลัส หุ้นไทยขนาดกลางเล็ก ชนิดมีสิทธิประโยชน์ทางภาษี", "short_code": "ASP-THSME-T"}
-{"aimc_category_id": "LC00002470", "fund_id": "F00000ZSK9", "is_nter_pick": false, "name_th": "กองทุนเปิด แอล เอช สแทรทิจี อิควิตี้ หุ้นระยะยาว ชนิดสะสมมูลค่า", "short_code": "LHTHAIEQ-A"}
-{"aimc_category_id": "LC00002470", "fund_id": "F00000ZSKA", "is_nter_pick": false, "name_th": "กองทุนเปิด แอล เอช สแทรทิจี อิควิตี้ หุ้นระยะยาว ชนิดจ่ายเงินปันผล", "short_code": "LHTHAIEQ-D"}
+{"aimc_category_id": "LC00002470", "fund_id": "F00000ZSK6", "is_nter_pick": false, "name_th": "กองทุนเปิด แอสเซทพลัส หุ้นไทยขนาดกลางเล็ก ชนิดมีสิทธิประโยชน์ทางภาษี", "short_code": "ASP-THSME-T"}
+{"aimc_category_id": "LC00002469", "fund_id": "F00000ZSK9", "is_nter_pick": false, "name_th": "กองทุนเปิด แอล เอช สแทรทิจี อิควิตี้ หุ้นระยะยาว ชนิดสะสมมูลค่า", "short_code": "LHTHAIEQ-A"}
+{"aimc_category_id": "LC00002469", "fund_id": "F00000ZSKA", "is_nter_pick": false, "name_th": "กองทุนเปิด แอล เอช สแทรทิจี อิควิตี้ หุ้นระยะยาว ชนิดจ่ายเงินปันผล", "short_code": "LHTHAIEQ-D"}
 {"aimc_category_id": "LC00002486", "fund_id": "F00000ZSKB", "is_nter_pick": false, "name_th": "กองทุนเปิดเคเคพี โกลบอล อันคอนสเตรนด์ บอนด์ เฮดจ์", "short_code": "KKP G-UBOND-H"}
 {"aimc_category_id": "LC00002659", "fund_id": "F00000ZSKC", "is_nter_pick": false, "name_th": "กองทุนเปิดอีสท์สปริง Global Property", "short_code": "ES-GPROP"}
 {"aimc_category_id": "LC00002470", "fund_id": "F00000ZSY7", "is_nter_pick": false, "name_th": "กองทุนเปิดทาลิส DIVIDEND STOCK FOCUS", "short_code": "TLDIVFOCUS"}
@@ -936,7 +936,7 @@
 {"aimc_category_id": "LC00002469", "fund_id": "F00000ZTDW", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงไทย สมาร์ท อิควิตี้ เพื่อการเลี้ยงชีพ", "short_code": "KTEF-RMF"}
 {"aimc_category_id": "LC00002858", "fund_id": "F00000ZTDX", "is_nter_pick": false, "name_th": "กองทุนเปิด แอสเซทพลัส โรโบติกส์ เพื่อการเลี้ยงชีพ", "short_code": "ASP-AIEQRMF"}
 {"aimc_category_id": "LC00002491", "fund_id": "F00000ZTDY", "is_nter_pick": false, "name_th": "กองทุนเปิด แอล เอช โกลบอล อินคัม เพื่อการเลี้ยงชีพ", "short_code": "LHGINCOMERMF"}
-{"aimc_category_id": "LC00002469", "fund_id": "F00000ZUBJ", "is_nter_pick": false, "name_th": "กองทุนเปิด ยูไนเต็ด หุ้นธรรมาภิบาลไทย", "short_code": "UTHAICG"}
+{"aimc_category_id": "LC00002470", "fund_id": "F00000ZUBJ", "is_nter_pick": false, "name_th": "กองทุนเปิด ยูไนเต็ด หุ้นธรรมาภิบาลไทย", "short_code": "UTHAICG"}
 {"aimc_category_id": "LC00002487", "fund_id": "F00000ZUPW", "is_nter_pick": false, "name_th": "กองทุนเปิด ยูไนเต็ด โกลบอล อินคัม สตราทีจิค บอนด์ ฟันด์ เพื่อการเลี้ยงชีพ", "short_code": "UGISRMF"}
 {"aimc_category_id": "LC00002470", "fund_id": "F00000ZUPX", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ Machine Learning Thai Equity ชนิดสะสมมูลค่า", "short_code": "SCBMLTA"}
 {"aimc_category_id": "LC00002487", "fund_id": "F00000ZV24", "is_nter_pick": false, "name_th": "กองทุนเปิดพรินซิเพิล โกลบอล ฟิกซ์ อินคัม D", "short_code": "PRINCIPAL GFIXED-D"}
@@ -1181,7 +1181,7 @@
 {"aimc_category_id": "LC00002476", "fund_id": "F000013YW1", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์หุ้นยั่งยืนตลาดเกิดใหม่ (ชนิดผู้ลงทุนกลุ่ม/บุคคล)", "short_code": "SCBEMEQP"}
 {"aimc_category_id": "LC00002475", "fund_id": "F000013Z8I", "is_nter_pick": true, "name_th": "​กองทุนเปิดเค Global Next Generation ชนิดสะสมมูลค่า", "short_code": "K-GNEXT-A(A)"}
 {"aimc_category_id": "LC00002485", "fund_id": "F000013Z8J", "is_nter_pick": true, "name_th": "กองทุนเปิดเค เอเชีย ไฮยีลด์ บอนด์", "short_code": "K-AHY"}
-{"aimc_category_id": "LC00002470", "fund_id": "F0000140HP", "is_nter_pick": false, "name_th": "กองทุนเปิดเค หุ้นทุน สำหรับกองทุนสำรองเลี้ยงชีพ", "short_code": "KPVDEQ"}
+{"aimc_category_id": "LC00002469", "fund_id": "F0000140HP", "is_nter_pick": false, "name_th": "กองทุนเปิดเค หุ้นทุน สำหรับกองทุนสำรองเลี้ยงชีพ", "short_code": "KPVDEQ"}
 {"aimc_category_id": "LC00002480", "fund_id": "F0000140HQ", "is_nter_pick": false, "name_th": "กองทุนเปิดเค ตราสารหนี้ สำหรับกองทุนสำรองเลี้ยงชีพ", "short_code": "KPVDFI"}
 {"aimc_category_id": "LC00002479", "fund_id": "F0000140HR", "is_nter_pick": false, "name_th": "กองทุนเปิดเค ตราสารหนี้ระยะสั้น สำหรับกองทุนสำรองเลี้ยงชีพ", "short_code": "KPVDSF"}
 {"aimc_category_id": "LC00002858", "fund_id": "F0000140HS", "is_nter_pick": false, "name_th": "กองทุนเปิด ดาโอ โกลบอล เทคโนโลยี", "short_code": "DAOL-GTECH"}
@@ -1334,8 +1334,8 @@
 {"aimc_category_id": "LC00002488", "fund_id": "F0000152UI", "is_nter_pick": false, "name_th": "กองทุนเปิด แอล เอช สมาร์ท เพื่อการออม ชนิดการออมพิเศษและจ่ายเงินปันผล", "short_code": "LHSMARTDSSF-SSFX"}
 {"aimc_category_id": "LC00002488", "fund_id": "F000015324", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็มเอฟซี ไทยเฟล็กซิเบิล เพื่อการออม ชนิดเพื่อการออม", "short_code": "MTF-SSF"}
 {"aimc_category_id": "LC00002488", "fund_id": "F000015325", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็มเอฟซี ไทยเฟล็กซิเบิล เพื่อการออม ชนิดเพื่อการออมพิเศษ", "short_code": "MTF-SSFX"}
-{"aimc_category_id": "LC00002470", "fund_id": "F000015326", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็มเอฟซี หุ้นไทย เพื่อการออม ชนิดเพื่อการออม", "short_code": "MTQ-SSF"}
-{"aimc_category_id": "LC00002470", "fund_id": "F000015327", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็มเอฟซี หุ้นไทย เพื่อการออม ชนิดเพื่อการออมพิเศษ", "short_code": "MTQ-SSFX"}
+{"aimc_category_id": "LC00002469", "fund_id": "F000015326", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็มเอฟซี หุ้นไทย เพื่อการออม ชนิดเพื่อการออม", "short_code": "MTQ-SSF"}
+{"aimc_category_id": "LC00002469", "fund_id": "F000015327", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็มเอฟซี หุ้นไทย เพื่อการออม ชนิดเพื่อการออมพิเศษ", "short_code": "MTQ-SSFX"}
 {"aimc_category_id": "LC00002660", "fund_id": "F000015328", "is_nter_pick": false, "name_th": "กองทุนเปิดพรินซิเพิล เซ็ท 50 อินเด็กซ์เพื่อการออม ชนิดเพื่อการออม", "short_code": "PRINCIPAL SET50SSF-SSF"}
 {"aimc_category_id": "LC00002660", "fund_id": "F000015329", "is_nter_pick": false, "name_th": "กองทุนเปิดพรินซิเพิล เซ็ท 50 อินเด็กซ์เพื่อการออม ชนิดเพื่อการออมพิเศษ", "short_code": "PRINCIPAL SET50SSF-SSFX"}
 {"aimc_category_id": "LC00002470", "fund_id": "F0000153RR", "is_nter_pick": false, "name_th": "กองทุนเปิด แอสเซทพลัส สมอล แอนด์ มิด แคป อิควิตี้ เพื่อการออม ชนิดเพื่อการออมพิเศษ", "short_code": "ASP-SME-SSFX"}
@@ -1397,7 +1397,7 @@
 {"aimc_category_id": "LC00002490", "fund_id": "F000015E5U", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์สมาร์ทแพลน 2 (ชนิดเพื่อการออม)", "short_code": "SCBSMART2-SSF"}
 {"aimc_category_id": "LC00002469", "fund_id": "F000015E5V", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์หุ้นทุนปันผล (ชนิดเพื่อการออม)", "short_code": "SCBDV-SSF"}
 {"aimc_category_id": "LC00002469", "fund_id": "F000015E5W", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ซีเล็คท์อิควิตี้ ฟันด์ (ชนิดเพื่อการออม)", "short_code": "SCBSE-SSF"}
-{"aimc_category_id": "LC00002470", "fund_id": "F000015E5X", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ผสมปันผล 70 (ชนิดเพื่อการออม)", "short_code": "SCBLT1-SSF"}
+{"aimc_category_id": "LC00002488", "fund_id": "F000015E5X", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ผสมปันผล 70 (ชนิดเพื่อการออม)", "short_code": "SCBLT1-SSF"}
 {"aimc_category_id": "LC00002469", "fund_id": "F000015E5Y", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ หุ้นไทยปันผล (ชนิดเพื่อการออม)", "short_code": "SCBLT2-SSF"}
 {"aimc_category_id": "LC00002469", "fund_id": "F000015E5Z", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ หุ้นไทยแอคทีฟโกรท (ชนิดเพื่อการออม)", "short_code": "SCBLT3-SSF"}
 {"aimc_category_id": "LC00002470", "fund_id": "F000015E60", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ หุ้นไดนามิค (ชนิดเพื่อการออม)", "short_code": "SCBLT4-SSF"}
@@ -1412,7 +1412,7 @@
 {"aimc_category_id": "LC00002475", "fund_id": "F000015ECH", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ หุ้น LOW VOLATILITY (ชนิดเพื่อการออม)", "short_code": "SCBLEQ-SSF"}
 {"aimc_category_id": "LC00002470", "fund_id": "F000015ECI", "is_nter_pick": false, "name_th": "กองทุนเปิด แอสเซทพลัส หุ้นไทยทวีกำไร ชนิดเงินลงทุนทั่วไป", "short_code": "ASP-THGEQ-A"}
 {"aimc_category_id": "LC00002470", "fund_id": "F000015ECJ", "is_nter_pick": false, "name_th": "กองทุนเปิด แอสเซทพลัส หุ้นไทยปันผล ชนิดเงินลงทุนทั่วไปและจ่ายเงินปันผล", "short_code": "ASP-THDEQ-A"}
-{"aimc_category_id": "LC00002468", "fund_id": "F000015ECK", "is_nter_pick": false, "name_th": "กองทุนเปิด แอสเซทพลัส หุ้นไทยขนาดกลางเล็ก ชนิดไม่มีประโยชน์ทางภาษี", "short_code": "ASP-THSME-A"}
+{"aimc_category_id": "LC00002470", "fund_id": "F000015ECK", "is_nter_pick": false, "name_th": "กองทุนเปิด แอสเซทพลัส หุ้นไทยขนาดกลางเล็ก ชนิดไม่มีประโยชน์ทางภาษี", "short_code": "ASP-THSME-A"}
 {"aimc_category_id": "LC00002470", "fund_id": "F000015EET", "is_nter_pick": false, "name_th": "กองทุนเปิด แอสเซทพลัส สมอล แอนด์ มิด แคป อิควิตี้ ชนิดเพื่อการออม", "short_code": "ASP-SME-SSF"}
 {"aimc_category_id": "LC00002486", "fund_id": "F000015EJ8", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ โกลบอล สตราทีจิก อินเวสเมนท์ (ชนิดเพื่อการออม)", "short_code": "SCBGSIF-SSF"}
 {"aimc_category_id": "LC00003272", "fund_id": "F000015F81", "is_nter_pick": false, "name_th": "กองทุนเปิด ดาโอ โกลบอล เอ็ดดูเคชั่น อิควิตี้", "short_code": "DAOL-GEDUCATION"}
@@ -1489,7 +1489,7 @@
 {"aimc_category_id": "LC00003272", "fund_id": "F000015S1A", "is_nter_pick": false, "name_th": "กองทุนเปิดเค Planetary Transition-A ชนิดสะสมมูลค่า", "short_code": "K-PLANET-A(A)"}
 {"aimc_category_id": "LC00002499", "fund_id": "F000015SDC", "is_nter_pick": false, "name_th": "กองทุนเปิดเค Global Tech PE 20A ห้ามขายผู้ลงทุนรายย่อย", "short_code": "K-GTPE20A-UI"}
 {"aimc_category_id": "LC00002660", "fund_id": "F000015SNV", "is_nter_pick": false, "name_th": "กรุงศรี SET50-สะสมมูลค่า", "short_code": "KF-SET50-A"}
-{"aimc_category_id": "LC00002470", "fund_id": "F000015SNW", "is_nter_pick": false, "name_th": "กรุงศรีบาลานซ์ปันผล 70/30-ปันผล", "short_code": "KF-DB70-D"}
+{"aimc_category_id": "LC00002488", "fund_id": "F000015SNW", "is_nter_pick": false, "name_th": "กรุงศรีบาลานซ์ปันผล 70/30-ปันผล", "short_code": "KF-DB70-D"}
 {"aimc_category_id": "LC00002470", "fund_id": "F000015SNX", "is_nter_pick": false, "name_th": "กรุงศรีหุ้นปันผล 2-ปันผล", "short_code": "KFSDIV2-D"}
 {"aimc_category_id": "LC00002470", "fund_id": "F000015SNY", "is_nter_pick": false, "name_th": "กรุงศรีอิควิตี้ 2-สะสมมูลค่า", "short_code": "KFSEQ2-A"}
 {"aimc_category_id": "LC00002480", "fund_id": "F000015SSV", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็มเอฟซี สมาร์ท ฟิกซ์ อินคัม ชนิดเพื่อการออม", "short_code": "SMARTSSF"}
@@ -1525,7 +1525,7 @@
 {"aimc_category_id": "LC00002488", "fund_id": "F000015YHN", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงไทยมั่งคั่งเพื่อการเลี้ยงชีพ", "short_code": "KTMUNG-RMF"}
 {"aimc_category_id": "LC00002490", "fund_id": "F000015YHO", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงไทยสุขใจเพื่อการเลี้ยงชีพ", "short_code": "KTSUK-RMF"}
 {"aimc_category_id": "LC00002475", "fund_id": "F000015YHQ", "is_nter_pick": false, "name_th": "กองทุนเปิดอีสท์สปริง Global Innovation ชนิดสะสมมูลค่า", "short_code": "ES-GINNO-A"}
-{"aimc_category_id": "LC00002470", "fund_id": "F000015YHR", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ผสมปันผล 70 (ชนิดปี 2020)", "short_code": "SCBLT1-2020"}
+{"aimc_category_id": "LC00002488", "fund_id": "F000015YHR", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ผสมปันผล 70 (ชนิดปี 2020)", "short_code": "SCBLT1-2020"}
 {"aimc_category_id": "LC00002469", "fund_id": "F000015YHS", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ หุ้นไทยปันผล (ชนิดปี 2020)", "short_code": "SCBLT2-2020"}
 {"aimc_category_id": "LC00002469", "fund_id": "F000015YHT", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ หุ้นไทยแอคทีฟโกรท (ชนิดปี 2020)", "short_code": "SCBLT3-2020"}
 {"aimc_category_id": "LC00002470", "fund_id": "F000015YHU", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ หุ้นไดนามิค (ชนิดปี 2020)", "short_code": "SCBLT4-2020"}
@@ -1596,7 +1596,7 @@
 {"aimc_category_id": "LC00002475", "fund_id": "F0000168AO", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็มเอฟซี โกลบอล โฟกัส ชนิดกองทุนสำรองเลี้ยงชีพ", "short_code": "MGFPVD"}
 {"aimc_category_id": "LC00002468", "fund_id": "F0000168AP", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็มเอฟซี มิด สมอล แค็ป อิควิตี้ ชนิดเพื่อการลงทุน", "short_code": "MIDSMALLEQMF"}
 {"aimc_category_id": "LC00002470", "fund_id": "F0000168AQ", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็มเอฟซี ไฮ-ดิวิเดนด์ อิควิตี้ ชนิดเพื่อการลงทุน", "short_code": "HIDIVEQMF"}
-{"aimc_category_id": "LC00002470", "fund_id": "F0000168AR", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็มเอฟซี โกลบอล คอร์ อิควิตี้ ชนิดเพื่อการลงทุน", "short_code": "MGCOREMF"}
+{"aimc_category_id": "LC00002469", "fund_id": "F0000168AR", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็มเอฟซี โกลบอล คอร์ อิควิตี้ ชนิดเพื่อการลงทุน", "short_code": "MGCOREMF"}
 {"aimc_category_id": "LC00002469", "fund_id": "F0000168AS", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็มเอฟซี คอร์ อิควิตี้ ชนิดเพื่อการลงทุน", "short_code": "MCOREMF"}
 {"aimc_category_id": "LC00003269", "fund_id": "F0000168K9", "is_nter_pick": false, "name_th": "กองทุนเปิดเคแทม ไชน่า เอแชร์ อิควิตี้ เพื่อการเลี้ยงชีพ", "short_code": "KT-Ashares RMF"}
 {"aimc_category_id": "LC00002470", "fund_id": "F0000168M3", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็มเอฟซี ไฮ-ดิวิเดนด์ พลัส ฟันด์ ชนิดกองทุนสํารองเลี้ยงชีพ", "short_code": "HIDIVPLUSPVD"}
@@ -2034,7 +2034,7 @@
 {"aimc_category_id": "LC00002703", "fund_id": "F00001DPJQ", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็มเอฟซี เวียดนาม ออพพอร์ทูนิตี้", "short_code": "MVIET"}
 {"aimc_category_id": "LC00002489", "fund_id": "F00001DPJS", "is_nter_pick": false, "name_th": "กองทุนเปิด เอไอเอ โมเดอเรท อโลเคชั่น ฟันด์", "short_code": "AIA-TMA"}
 {"aimc_category_id": "LC00002488", "fund_id": "F00001DPJT", "is_nter_pick": false, "name_th": "กองทุนเปิด เอไอเอ แอกเกรสซีฟ อโลเคชั่น ฟันด์", "short_code": "AIA-TAA"}
-{"aimc_category_id": "LC00002490", "fund_id": "F00001DPJU", "is_nter_pick": false, "name_th": "กองทุนเปิด เอไอเอ คอนเวนชั่นนอล อโลเคชั่น ฟันด์", "short_code": "AIA-TCA"}
+{"aimc_category_id": "LC00002489", "fund_id": "F00001DPJU", "is_nter_pick": false, "name_th": "กองทุนเปิด เอไอเอ คอนเวนชั่นนอล อโลเคชั่น ฟันด์", "short_code": "AIA-TCA"}
 {"aimc_category_id": "LC00003268", "fund_id": "F00001DPJV", "is_nter_pick": false, "name_th": "กองทุนเปิด เฟิร์ส พลัส สมาร์ท เอนเนอร์จี้ อิควิตี้ เอฟไอเอฟ ชนิดสะสมมูลค่า", "short_code": "FP SENERGY-A"}
 {"aimc_category_id": "LC00002481", "fund_id": "F00001DPJX", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงไทยตราสารหนี้ พลัส ชนิดผู้ลงทุนพิเศษ", "short_code": "KTFIXPLUS-X"}
 {"aimc_category_id": "LC00003268", "fund_id": "F00001DPJY", "is_nter_pick": false, "name_th": "กองทุนเปิด เฟิร์ส พลัส สมาร์ท เอนเนอร์จี้ อิควิตี้ เอฟไอเอฟ ชนิดเพื่อการออม", "short_code": "FP SENERGY-SSF"}
@@ -2089,7 +2089,7 @@
 {"aimc_category_id": "LC00002470", "fund_id": "F00001E1M7", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ หุ้นเซ็ท (ชนิดเพื่อการออมผ่านช่องทางอิเล็กทรอนิกส์)", "short_code": "SCBLTSET(SSFE)"}
 {"aimc_category_id": "LC00002497", "fund_id": "F00001E1M8", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์โกลด์ THB เฮดจ์ (ชนิดเพื่อการออมผ่านช่องทางอิเล็กทรอนิกส์)", "short_code": "SCBGOLDH(SSFE)"}
 {"aimc_category_id": "LC00002469", "fund_id": "F00001E1M9", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ หุ้นไทยแอคทีฟโกรท (ชนิดเพื่อการออมผ่านช่องทางอิเล็กทรอนิกส์)", "short_code": "SCBLT3(SSFE)"}
-{"aimc_category_id": "LC00002470", "fund_id": "F00001E1MA", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ผสมปันผล 70 (ชนิดเพื่อการออมผ่านช่องทางอิเล็กทรอนิกส์)", "short_code": "SCBLT1(SSFE)"}
+{"aimc_category_id": "LC00002488", "fund_id": "F00001E1MA", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ผสมปันผล 70 (ชนิดเพื่อการออมผ่านช่องทางอิเล็กทรอนิกส์)", "short_code": "SCBLT1(SSFE)"}
 {"aimc_category_id": "LC00002469", "fund_id": "F00001E1MB", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์หุ้นทุนปันผล (ชนิดเพื่อการออมผ่านช่องทางอิเล็กทรอนิกส์)", "short_code": "SCBDV(SSFE)"}
 {"aimc_category_id": "LC00002480", "fund_id": "F00001E1MC", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ตราสารหนี้ พลัส (ชนิดเพื่อการออมผ่านช่องทางอิเล็กทรอนิกส์)", "short_code": "SCBFP(SSFE)"}
 {"aimc_category_id": "LC00003269", "fund_id": "F00001E1MD", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ หุ้นจีนเอแชร์ (ชนิดเพื่อการออมผ่านช่องทางอิเล็กทรอนิกส์)", "short_code": "SCBCHA(SSFE)"}
@@ -2201,7 +2201,7 @@
 {"aimc_category_id": "LC00002491", "fund_id": "F00001ELL1", "is_nter_pick": false, "name_th": "กองทุนเปิด ยูไนเต็ด ซัสเทนเนเบิล ธีมเมติค ซีเล็คท์ ฟันด์ ชนิดเพื่อการออม", "short_code": "UST-SSF"}
 {"aimc_category_id": "LC00002471", "fund_id": "F00001ELRA", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ หุ้นยูเอสสมอลแคปพาสซีฟ (ชนิดเพื่อการออม)", "short_code": "SCBRS2000(SSF)"}
 {"aimc_category_id": "LC00002471", "fund_id": "F00001ELRB", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ หุ้นยูเอสสมอลแคปพาสซีฟ (ชนิดสะสมมูลค่า)", "short_code": "SCBRS2000(A)"}
-{"aimc_category_id": "LC00002470", "fund_id": "F00001ELRC", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ผสมปันผล 70 (ชนิดเพื่อการออมแบบสะสมมูลค่า)", "short_code": "SCBLT1(SSFA)"}
+{"aimc_category_id": "LC00002488", "fund_id": "F00001ELRC", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ผสมปันผล 70 (ชนิดเพื่อการออมแบบสะสมมูลค่า)", "short_code": "SCBLT1(SSFA)"}
 {"aimc_category_id": "LC00003271", "fund_id": "F00001ELRD", "is_nter_pick": false, "name_th": "กองทุนเปิด ยูไนเต็ด โกลบอล ซัสเทนเนเบิล อินฟราสตรัคเจอร์ อิควิตี้ ฟันด์ - ชนิดเพื่อการออม", "short_code": "UINFRA-SSF"}
 {"aimc_category_id": "LC00002471", "fund_id": "F00001EM1P", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์หุ้นยูเอส (ชนิดเพื่อการออมแบบสะสมมูลค่า)", "short_code": "SCBS&P500(SSFA)"}
 {"aimc_category_id": "LC00002703", "fund_id": "F00001EM6U", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ หุ้นเวียดนาม (ชนิดเพื่อการออมแบบสะสมมูลค่า)", "short_code": "SCBVIET(SSFA)"}
@@ -2320,7 +2320,7 @@
 {"aimc_category_id": "LC00002489", "fund_id": "F00001FDFD", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงศรี The One Mean ชนิดผู้ลงทุนสถาบัน", "short_code": "KF1MEAN-I"}
 {"aimc_category_id": "LC00002489", "fund_id": "F00001FDFE", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงศรี The One Mild ชนิดผู้ลงทุนสถาบัน", "short_code": "KF1MILD-I"}
 {"aimc_category_id": "LC00002499", "fund_id": "F00001FE5B", "is_nter_pick": false, "name_th": "กองทุนเปิดบีแคป วิสต้า ไพรเวท อิควิตี้ 22B ห้ามขายผู้ลงทุนรายย่อย", "short_code": "BCAP-VISPE22BUI"}
-{"aimc_category_id": "LC00002468", "fund_id": "F00001FE5C", "is_nter_pick": false, "name_th": "กองทุนเปิด แอสเซทพลัส สมอล แอนด์ มิด แคป อิควิตี้ เพื่อการเลี้ยงชีพ", "short_code": "ASP-SMERMF"}
+{"aimc_category_id": "LC00002470", "fund_id": "F00001FE5C", "is_nter_pick": false, "name_th": "กองทุนเปิด แอสเซทพลัส สมอล แอนด์ มิด แคป อิควิตี้ เพื่อการเลี้ยงชีพ", "short_code": "ASP-SMERMF"}
 {"aimc_category_id": "LC00002499", "fund_id": "F00001FGG8", "is_nter_pick": false, "name_th": "กองทุนเปิด เฟิร์ส พลัส ไทย ทริกเกอร์ ฟันด์ 6M1", "short_code": "FP TTG6M1"}
 {"aimc_category_id": "LC00002487", "fund_id": "F00001FL96", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ ตราสารหนี้ระยะสั้นต่างประเทศ ชนิดผู้ลงทุนกลุ่ม/บุคคล", "short_code": "SCBFSTP"}
 {"aimc_category_id": "LC00002487", "fund_id": "F00001FNLI", "is_nter_pick": false, "name_th": "กองทุนเปิดเคแทม Absolute Return Bond ชนิดสะสมมูลค่า", "short_code": "KT-ARB-A"}
@@ -2371,8 +2371,8 @@
 {"aimc_category_id": "LC00002475", "fund_id": "F00001GW1P", "is_nter_pick": false, "name_th": "กองทุนเปิดเคเคพี พาสซีฟ โกลบอล อิควิตี้ อันเฮดจ์ หน่วยลงทุนชนิด M", "short_code": "KKP PGE-UH-M"}
 {"aimc_category_id": "LC00002486", "fund_id": "F00001GWQH", "is_nter_pick": false, "name_th": "กองทุนเปิด ยูไนเต็ด ควอลิตี้ อินคัม ฟันด์ หน่วยลงทุนชนิดเพื่อการออม", "short_code": "UQI-SSF"}
 {"aimc_category_id": "LC00002491", "fund_id": "F00001GWQJ", "is_nter_pick": false, "name_th": "กองทุนเปิด ยูไนเต็ด อินคัม ฟันด์ TH หน่วยลงทุนชนิดเพื่อการออม", "short_code": "UIFT-SSF"}
-{"aimc_category_id": "LC00002469", "fund_id": "F00001GXDD", "is_nter_pick": false, "name_th": "กองทุนเปิด ทิสโก้ หุ้นไทย Well-being เพื่อการเลี้ยงชีพ ชนิดรองรับกองทุนสํารองเลี้ยงชีพ", "short_code": "TWBRMF-P"}
-{"aimc_category_id": "LC00002469", "fund_id": "F00001GXDE", "is_nter_pick": false, "name_th": "กองทุนเปิด ทิสโก้ หุ้นไทย Well-being เพื่อการเลี้ยงชีพ ชนิดผู้ลงทุนทั่วไป", "short_code": "TWBRMF-A"}
+{"aimc_category_id": "LC00002470", "fund_id": "F00001GXDD", "is_nter_pick": false, "name_th": "กองทุนเปิด ทิสโก้ หุ้นไทย Well-being เพื่อการเลี้ยงชีพ ชนิดรองรับกองทุนสํารองเลี้ยงชีพ", "short_code": "TWBRMF-P"}
+{"aimc_category_id": "LC00002470", "fund_id": "F00001GXDE", "is_nter_pick": false, "name_th": "กองทุนเปิด ทิสโก้ หุ้นไทย Well-being เพื่อการเลี้ยงชีพ ชนิดผู้ลงทุนทั่วไป", "short_code": "TWBRMF-A"}
 {"aimc_category_id": "LC00002487", "fund_id": "F00001GXRL", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็มเอฟซี ยูเอส แอกกริเกท บอนด์ ฟันด์ ชนิดเพื่อการออม", "short_code": "MUBOND-SSF"}
 {"aimc_category_id": "LC00002473", "fund_id": "F00001GXRM", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็มเอฟซี คอนติเนนทัล ยูโรเปียน อิควิตี้ ชนิดเพื่อการออม", "short_code": "MEURO-SSF"}
 {"aimc_category_id": "LC00002499", "fund_id": "F00001GXRW", "is_nter_pick": false, "name_th": "กองทุนเปิดบีแคป มาร์เก็ต นิวทรัล เฮ็ดจ์ ฟันด์ ห้ามขายผู้ลงทุนรายย่อย", "short_code": "BCAP-MNH UI"}
@@ -2391,9 +2391,9 @@
 {"aimc_category_id": "LC00002491", "fund_id": "F00001HAWC", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงศรีโกลบอลคอร์อโลเคชั่นเพื่อการเลี้ยงชีพ", "short_code": "KFCORERMF"}
 {"aimc_category_id": "LC00002491", "fund_id": "F00001HAWD", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงศรีโกลบอลคอร์อโลเคชั่นเพื่อการออม", "short_code": "KFCORESSF"}
 {"aimc_category_id": "LC00002489", "fund_id": "F00001HCRW", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงศรี The One Mean เพื่อการเลี้ยงชีพ", "short_code": "KF1MEANRMF"}
-{"aimc_category_id": "LC00002490", "fund_id": "F00001HCRX", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงศรี The One Mild เพื่อการเลี้ยงชีพ", "short_code": "KF1MILDRMF"}
+{"aimc_category_id": "LC00002489", "fund_id": "F00001HCRX", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงศรี The One Mild เพื่อการเลี้ยงชีพ", "short_code": "KF1MILDRMF"}
 {"aimc_category_id": "LC00002488", "fund_id": "F00001HCRY", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงศรี The One Max เพื่อการเลี้ยงชีพ", "short_code": "KF1MAXRMF"}
-{"aimc_category_id": "LC00002490", "fund_id": "F00001HCRZ", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงศรี The One Mild เพื่อการออม", "short_code": "KF1MILDSSF"}
+{"aimc_category_id": "LC00002489", "fund_id": "F00001HCRZ", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงศรี The One Mild เพื่อการออม", "short_code": "KF1MILDSSF"}
 {"aimc_category_id": "LC00002489", "fund_id": "F00001HCS0", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงศรี The One Mean เพื่อการออม", "short_code": "KF1MEANSSF"}
 {"aimc_category_id": "LC00002488", "fund_id": "F00001HCS1", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงศรี The One Max เพื่อการออม", "short_code": "KF1MAXSSF"}
 {"aimc_category_id": "LC00002471", "fund_id": "F00001HEQ9", "is_nter_pick": false, "name_th": "กองทุนเปิด เอ เอฟ ยูเอส ไวด์ โมท เฮดจ์ เพื่อการเลี้ยงชีพ", "short_code": "AFMOATHRMF"}
@@ -2406,7 +2406,7 @@
 {"aimc_category_id": "LC00003270", "fund_id": "F00001HLXZ", "is_nter_pick": false, "name_th": "กองทุนเปิดบัวหลวง Premium Brands เพื่อการเลี้ยงชีพ", "short_code": "B-PREMIUMRMF"}
 {"aimc_category_id": "LC00002491", "fund_id": "F00001HN6G", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงไทย World Class Growth ชนิดเพื่อการออม", "short_code": "KTWC-GROWTH-SSF"}
 {"aimc_category_id": "LC00002491", "fund_id": "F00001HN6H", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงไทย World Class Moderate ชนิดเพื่อการออม", "short_code": "KTWC-MODERATE-SSF"}
-{"aimc_category_id": "LC00002468", "fund_id": "F00001HR82", "is_nter_pick": false, "name_th": "กองทุนเปิด แอสเซทพลัส สมอล แอนด์ มิด แคป อิควิตี้ ชนิดผู้ลงทุนพิเศษ", "short_code": "ASP-SME-I"}
+{"aimc_category_id": "LC00002470", "fund_id": "F00001HR82", "is_nter_pick": false, "name_th": "กองทุนเปิด แอสเซทพลัส สมอล แอนด์ มิด แคป อิควิตี้ ชนิดผู้ลงทุนพิเศษ", "short_code": "ASP-SME-I"}
 {"aimc_category_id": "LC00002487", "fund_id": "F00001I1SN", "is_nter_pick": false, "name_th": "กองทุนเปิด ดาโอ อัลฟ่า บอนด์", "short_code": "DAOL-ALPHABONDS"}
 {"aimc_category_id": "LC00002491", "fund_id": "F00001I1SQ", "is_nter_pick": false, "name_th": "กองทุนเปิดอีสท์สปริง Global Multi Asset Income(ชนิดรับซื้อคืนอัตโนมัติตามแต่ละยอดเงินลงทุนที่มีกำไร)", "short_code": "ES-GAINCOME-RI"}
 {"aimc_category_id": "LC00002635", "fund_id": "F00001I1SV", "is_nter_pick": false, "name_th": "กองทุนเปิด แอล เอช เฮลธ์ อินโนเวชั่น ชนิดเพื่อการออมและจ่ายเงินปันผล", "short_code": "LHHEALTH-DSSF"}
@@ -2812,21 +2812,21 @@
 {"aimc_category_id": "LC00002475", "fund_id": "F00001QEU6", "is_nter_pick": false, "name_th": "กองทุนเปิดอีสท์สปริง Global Quality Growth-Unhedged", "short_code": "ES-GQG-UH"}
 {"aimc_category_id": "LC00002488", "fund_id": "F00001QEYZ", "is_nter_pick": false, "name_th": "กองทุนเปิด ฟิลลิป ผสมไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนใหม่", "short_code": "P-MESGX-N"}
 {"aimc_category_id": "LC00002470", "fund_id": "F00001QF7B", "is_nter_pick": false, "name_th": "กองทุนเปิด MEGA 20 ไทยเพื่อความยั่งยืนแบบพิเศษ 80-20 C ชนิดเงินลงทุนใหม่ในปี2568", "short_code": "MEGATX8020C-N"}
-{"aimc_category_id": "LC00002470", "fund_id": "F00001QF7C", "is_nter_pick": false, "name_th": "กองทุนเปิด วรรณ หุ้นไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนเดิม", "short_code": "ONE-THAIESGX-L"}
-{"aimc_category_id": "LC00002470", "fund_id": "F00001QF7D", "is_nter_pick": false, "name_th": "กองทุนเปิด วรรณ หุ้นไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนใหม่ในปี2568", "short_code": "ONE-THAIESGX-X"}
+{"aimc_category_id": "LC00002469", "fund_id": "F00001QF7C", "is_nter_pick": false, "name_th": "กองทุนเปิด วรรณ หุ้นไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนเดิม", "short_code": "ONE-THAIESGX-L"}
+{"aimc_category_id": "LC00002469", "fund_id": "F00001QF7D", "is_nter_pick": false, "name_th": "กองทุนเปิด วรรณ หุ้นไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนใหม่ในปี2568", "short_code": "ONE-THAIESGX-X"}
 {"aimc_category_id": "LC00002469", "fund_id": "F00001QF7E", "is_nter_pick": false, "name_th": "กองทุนเปิด เฟิร์ส พลัส ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนใหม่", "short_code": "FP ThaiESGX-N"}
-{"aimc_category_id": "LC00002470", "fund_id": "F00001QF7F", "is_nter_pick": false, "name_th": "กองทุนเปิด ทิสโก้ หุ้นไทยเพื่อความยั่งยืนแบบพิเศษ", "short_code": "TThaiESGX-S"}
-{"aimc_category_id": "LC00002470", "fund_id": "F00001QF7G", "is_nter_pick": false, "name_th": "กองทุนเปิด ทิสโก้ หุ้นไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนเดิม", "short_code": "TThaiESGX-L"}
+{"aimc_category_id": "LC00002469", "fund_id": "F00001QF7F", "is_nter_pick": false, "name_th": "กองทุนเปิด ทิสโก้ หุ้นไทยเพื่อความยั่งยืนแบบพิเศษ", "short_code": "TThaiESGX-S"}
+{"aimc_category_id": "LC00002469", "fund_id": "F00001QF7G", "is_nter_pick": false, "name_th": "กองทุนเปิด ทิสโก้ หุ้นไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนเดิม", "short_code": "TThaiESGX-L"}
 {"aimc_category_id": "LC00002488", "fund_id": "F00001QF7H", "is_nter_pick": false, "name_th": "กองทุนเปิด ทิสโก้ หุ้น 70 ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนพิเศษ", "short_code": "TThai70ESGX-S"}
 {"aimc_category_id": "LC00002488", "fund_id": "F00001QF7I", "is_nter_pick": false, "name_th": "กองทุนเปิด ทิสโก้ หุ้น 70 ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนเดิม", "short_code": "TThai70ESGX-L"}
 {"aimc_category_id": "LC00002488", "fund_id": "F00001QF7J", "is_nter_pick": false, "name_th": "กองทุนเปิด แอสเซทพลัส ผสมไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนพิเศษ", "short_code": "ASP-MIX ThaiESGX-X68"}
 {"aimc_category_id": "LC00002470", "fund_id": "F00001QF7K", "is_nter_pick": false, "name_th": "กองทุนเปิด แอสเซทพลัส ปันผล หุ้นไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนพิเศษ", "short_code": "ASP-DEQ ThaiESGX-X68"}
-{"aimc_category_id": "LC00002470", "fund_id": "F00001QFFP", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็มเอฟซี ไฮ-ดิวิเดนด์ ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนใหม่เฉพาะปี 2568", "short_code": "HIDIV-ESGX68"}
-{"aimc_category_id": "LC00002470", "fund_id": "F00001QFFQ", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็มเอฟซี ไฮ-ดิวิเดนด์ ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนเดิม", "short_code": "HIDIV-ESGXLTF"}
-{"aimc_category_id": "LC00002470", "fund_id": "F00001QFFR", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็มเอฟซีตราสารทุนไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนใหม่เฉพาะปี 2568", "short_code": "MEQUITY-ESGX68"}
-{"aimc_category_id": "LC00002470", "fund_id": "F00001QFFS", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็มเอฟซีตราสารทุนไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนเดิม", "short_code": "MEQUITY-ESGXLTF"}
+{"aimc_category_id": "LC00002469", "fund_id": "F00001QFFP", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็มเอฟซี ไฮ-ดิวิเดนด์ ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนใหม่เฉพาะปี 2568", "short_code": "HIDIV-ESGX68"}
+{"aimc_category_id": "LC00002469", "fund_id": "F00001QFFQ", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็มเอฟซี ไฮ-ดิวิเดนด์ ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนเดิม", "short_code": "HIDIV-ESGXLTF"}
+{"aimc_category_id": "LC00002469", "fund_id": "F00001QFFR", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็มเอฟซีตราสารทุนไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนใหม่เฉพาะปี 2568", "short_code": "MEQUITY-ESGX68"}
+{"aimc_category_id": "LC00002469", "fund_id": "F00001QFFS", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็มเอฟซีตราสารทุนไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนเดิม", "short_code": "MEQUITY-ESGXLTF"}
 {"aimc_category_id": "LC00002488", "fund_id": "F00001QFFT", "is_nter_pick": false, "name_th": "กองทุนรวมบัวหลวงผสมปันผลไทยเพื่อความยั่งยืนแบบพิเศษ", "short_code": "BMDIV-TESGX"}
-{"aimc_category_id": "LC00002470", "fund_id": "F00001QFFU", "is_nter_pick": false, "name_th": "กองทุนรวมบัวหลวงหุ้นไทยเพื่อความยั่งยืนแบบพิเศษ", "short_code": "BEQD-TESGX"}
+{"aimc_category_id": "LC00002469", "fund_id": "F00001QFFU", "is_nter_pick": false, "name_th": "กองทุนรวมบัวหลวงหุ้นไทยเพื่อความยั่งยืนแบบพิเศษ", "short_code": "BEQD-TESGX"}
 {"aimc_category_id": "LC00002488", "fund_id": "F00001QFFV", "is_nter_pick": false, "name_th": "กองทุนรวมบัวหลวงผสม 70/30 ไทยเพื่อความยั่งยืนแบบพิเศษ", "short_code": "BM70-TESGX"}
 {"aimc_category_id": "LC00002470", "fund_id": "F00001QFFW", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็มเอฟซี FTSE ชะรีอะฮ์ อินเวสเมนท์ ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนเดิม", "short_code": "MIF-ESGXLTF"}
 {"aimc_category_id": "LC00002470", "fund_id": "F00001QFFX", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็มเอฟซี FTSE ชะรีอะฮ์ อินเวสเมนท์ไทยเพื่อความยั่งยืนแบบพิเศษชนิดเงินลงทุนใหม่เฉพาะปี2568", "short_code": "MIF-ESGX68"}
@@ -2837,7 +2837,7 @@
 {"aimc_category_id": "LC00002470", "fund_id": "F00001QFHC", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ หุ้นแอคทีฟ พลัส ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดจ่ายเงินปันผล 2025", "short_code": "SCBTAPX(25D)"}
 {"aimc_category_id": "LC00002488", "fund_id": "F00001QFHD", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ ผสม 70 ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดสะสมมูลค่า2025", "short_code": "SCBT70X(25A)"}
 {"aimc_category_id": "LC00002488", "fund_id": "F00001QFHE", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ ผสม 70 ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดจ่ายเงินปันผล 2025", "short_code": "SCBT70X(25D)"}
-{"aimc_category_id": "LC00002470", "fund_id": "F00001QFHF", "is_nter_pick": false, "name_th": "กองทุนเปิดพรินซิเพิล ซีเล็คต์ หุ้นปันผลไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนใหม่", "short_code": "PRINCIPAL SEQTESGX-N"}
+{"aimc_category_id": "LC00002469", "fund_id": "F00001QFHF", "is_nter_pick": false, "name_th": "กองทุนเปิดพรินซิเพิล ซีเล็คต์ หุ้นปันผลไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนใหม่", "short_code": "PRINCIPAL SEQTESGX-N"}
 {"aimc_category_id": "LC00002488", "fund_id": "F00001QFHG", "is_nter_pick": false, "name_th": "กองทุนเปิดเคเคพี บาลานซ์ไทยเพื่อความยั่งยืนแบบพิเศษหน่วยลงทุนชนิดเงินลงทุนใหม่ (ปี 2568)", "short_code": "KKP BL THAI ESGX-2568"}
 {"aimc_category_id": "LC00002488", "fund_id": "F00001QFHH", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็มเอฟซีผสมไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนเดิม", "short_code": "MIX-ESGXLTF"}
 {"aimc_category_id": "LC00002488", "fund_id": "F00001QFHI", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็มเอฟซีผสมไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนใหม่เฉพาะปี 2568", "short_code": "MIX-ESGX68"}
@@ -2845,24 +2845,24 @@
 {"aimc_category_id": "LC00002470", "fund_id": "F00001QFJJ", "is_nter_pick": false, "name_th": "กองทุนเปิด ยูไนเต็ด หุ้นไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนเดิมปี2568และจ่ายเงินปันผล", "short_code": "UEQ-TESGX-D68L"}
 {"aimc_category_id": "LC00002470", "fund_id": "F00001QFJK", "is_nter_pick": false, "name_th": "กองทุนเปิด ยูไนเต็ด หุ้นไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนใหม่ปี2568และไม่จ่ายเงินปันผล", "short_code": "UEQ-TESGX-N68"}
 {"aimc_category_id": "LC00002470", "fund_id": "F00001QFJL", "is_nter_pick": false, "name_th": "กองทุนเปิด ยูไนเต็ด หุ้นไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนเดิมปี2568และไม่จ่ายเงินปันผล", "short_code": "UEQ-TESGX-N68L"}
-{"aimc_category_id": "LC00002470", "fund_id": "F00001QFJM", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงไทย หุ้นปันผล ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนใหม่แบบปันผล", "short_code": "KTEQDIVX-D"}
+{"aimc_category_id": "LC00002469", "fund_id": "F00001QFJM", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงไทย หุ้นปันผล ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนใหม่แบบปันผล", "short_code": "KTEQDIVX-D"}
 {"aimc_category_id": "LC00002488", "fund_id": "F00001QFJN", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงไทย อิควิตี้ พลัส 70/30 ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนใหม่แบบปันผล", "short_code": "KTEQ70PLUSX-D"}
-{"aimc_category_id": "LC00002470", "fund_id": "F00001QFJO", "is_nter_pick": false, "name_th": "กองทุนเปิดบีแคป เซ็ท ไทยเพื่อความยั่งยืนแบบพิเศษ", "short_code": "BCAPSETTHAIESGX"}
-{"aimc_category_id": "LC00002470", "fund_id": "F00001QFJP", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ ดัชนี SET100FF ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดสะสมมูลค่า 2025", "short_code": "SCBTS100X(25A)"}
-{"aimc_category_id": "LC00002470", "fund_id": "F00001QFJQ", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ ดัชนี SET100FF ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดจ่ายเงินปันผล 2025", "short_code": "SCBTS100X(25D)"}
+{"aimc_category_id": "LC00002469", "fund_id": "F00001QFJO", "is_nter_pick": false, "name_th": "กองทุนเปิดบีแคป เซ็ท ไทยเพื่อความยั่งยืนแบบพิเศษ", "short_code": "BCAPSETTHAIESGX"}
+{"aimc_category_id": "LC00002469", "fund_id": "F00001QFJP", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ ดัชนี SET100FF ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดสะสมมูลค่า 2025", "short_code": "SCBTS100X(25A)"}
+{"aimc_category_id": "LC00002469", "fund_id": "F00001QFJQ", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ ดัชนี SET100FF ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดจ่ายเงินปันผล 2025", "short_code": "SCBTS100X(25D)"}
 {"aimc_category_id": "LC00002470", "fund_id": "F00001QFJR", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงไทย อิควิตี้ พลัส ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนใหม่แบบปันผล", "short_code": "KTEQPLUSX-D"}
-{"aimc_category_id": "LC00002489", "fund_id": "F00001QFM2", "is_nter_pick": false, "name_th": "กองทุนเปิด แอล เอช เฟล็กซิเบิลไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนใหม่", "short_code": "LHTHAIESGX-X"}
-{"aimc_category_id": "LC00002489", "fund_id": "F00001QFM3", "is_nter_pick": false, "name_th": "กองทุนเปิด แอล เอช เฟล็กซิเบิลไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนเดิม", "short_code": "LHTHAIESGX-LT"}
+{"aimc_category_id": "LC00002488", "fund_id": "F00001QFM2", "is_nter_pick": false, "name_th": "กองทุนเปิด แอล เอช เฟล็กซิเบิลไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนใหม่", "short_code": "LHTHAIESGX-X"}
+{"aimc_category_id": "LC00002488", "fund_id": "F00001QFM3", "is_nter_pick": false, "name_th": "กองทุนเปิด แอล เอช เฟล็กซิเบิลไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนเดิม", "short_code": "LHTHAIESGX-LT"}
 {"aimc_category_id": "LC00002488", "fund_id": "F00001QFM4", "is_nter_pick": false, "name_th": "กองทุนเปิดเค 70:30 ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนปี 68", "short_code": "K-70ThaiESGX-68"}
-{"aimc_category_id": "LC00002469", "fund_id": "F00001QFM5", "is_nter_pick": false, "name_th": "กองทุนเปิดอีสท์สปริง หุ้นปันผล 70 ไทยเพื่อความยั่งยืนแบบพิเศษชนิดเงินลงทุนใหม่ปี 2568 แบบสะสมมูลค่า", "short_code": "ES-DIV70THAIESGX-68A"}
-{"aimc_category_id": "LC00002469", "fund_id": "F00001QFM6", "is_nter_pick": false, "name_th": "กองทุนเปิดอีสท์สปริงหุ้นปันผล70ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนใหม่ปี 2568 แบบจ่ายเงินปันผล", "short_code": "ES-DIV70THAIESGX-68D"}
+{"aimc_category_id": "LC00002488", "fund_id": "F00001QFM5", "is_nter_pick": false, "name_th": "กองทุนเปิดอีสท์สปริง หุ้นปันผล 70 ไทยเพื่อความยั่งยืนแบบพิเศษชนิดเงินลงทุนใหม่ปี 2568 แบบสะสมมูลค่า", "short_code": "ES-DIV70THAIESGX-68A"}
+{"aimc_category_id": "LC00002488", "fund_id": "F00001QFM6", "is_nter_pick": false, "name_th": "กองทุนเปิดอีสท์สปริงหุ้นปันผล70ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนใหม่ปี 2568 แบบจ่ายเงินปันผล", "short_code": "ES-DIV70THAIESGX-68D"}
 {"aimc_category_id": "LC00002469", "fund_id": "F00001QFM7", "is_nter_pick": false, "name_th": "กองทุนเปิดอีสท์สปริง หุ้นปันผล ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนใหม่ปี 2568 แบบสะสมมูลค่า", "short_code": "ES-DIVTHAIESGX-68A"}
 {"aimc_category_id": "LC00002469", "fund_id": "F00001QFM8", "is_nter_pick": false, "name_th": "กองทุนเปิดอีสท์สปริง หุ้นปันผล ไทยเพื่อความยั่งยืนแบบพิเศษชนิดเงินลงทุนใหม่ปี 2568 แบบจ่ายเงินปันผล", "short_code": "ES-DIVTHAIESGX-68D"}
-{"aimc_category_id": "LC00002489", "fund_id": "F00001QFM9", "is_nter_pick": false, "name_th": "กองทุนเปิด ยูไนเต็ด มิกซ์70/30ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนใหม่ปี2568และจ่ายเงินปันผล", "short_code": "UMIX-TESGX-D68"}
-{"aimc_category_id": "LC00002489", "fund_id": "F00001QFMA", "is_nter_pick": false, "name_th": "กองทุนเปิด ยูไนเต็ด มิกซ์70/30ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนเดิมปี2568และจ่ายเงินปันผล", "short_code": "UMIX-TESGX-D68L"}
-{"aimc_category_id": "LC00002489", "fund_id": "F00001QFMB", "is_nter_pick": false, "name_th": "กองทุนเปิด ยูไนเต็ด มิกซ์70/30ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนใหม่ปี2568และไม่จ่ายเงินปันผล", "short_code": "UMIX-TESGX-N68"}
-{"aimc_category_id": "LC00002489", "fund_id": "F00001QFMC", "is_nter_pick": false, "name_th": "กองทุนเปิด ยูไนเต็ด มิกซ์70/30ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนเดิมปี2568และไม่จ่ายเงินปันผล", "short_code": "UMIX-TESGX-N68L"}
-{"aimc_category_id": "LC00002470", "fund_id": "F00001QFME", "is_nter_pick": false, "name_th": "กองทุนเปิดเค หุ้นปันผล ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนปี 68", "short_code": "K-HDThaiESGX-68"}
+{"aimc_category_id": "LC00002488", "fund_id": "F00001QFM9", "is_nter_pick": false, "name_th": "กองทุนเปิด ยูไนเต็ด มิกซ์70/30ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนใหม่ปี2568และจ่ายเงินปันผล", "short_code": "UMIX-TESGX-D68"}
+{"aimc_category_id": "LC00002488", "fund_id": "F00001QFMA", "is_nter_pick": false, "name_th": "กองทุนเปิด ยูไนเต็ด มิกซ์70/30ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนเดิมปี2568และจ่ายเงินปันผล", "short_code": "UMIX-TESGX-D68L"}
+{"aimc_category_id": "LC00002488", "fund_id": "F00001QFMB", "is_nter_pick": false, "name_th": "กองทุนเปิด ยูไนเต็ด มิกซ์70/30ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนใหม่ปี2568และไม่จ่ายเงินปันผล", "short_code": "UMIX-TESGX-N68"}
+{"aimc_category_id": "LC00002488", "fund_id": "F00001QFMC", "is_nter_pick": false, "name_th": "กองทุนเปิด ยูไนเต็ด มิกซ์70/30ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนเดิมปี2568และไม่จ่ายเงินปันผล", "short_code": "UMIX-TESGX-N68L"}
+{"aimc_category_id": "LC00002469", "fund_id": "F00001QFME", "is_nter_pick": false, "name_th": "กองทุนเปิดเค หุ้นปันผล ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนปี 68", "short_code": "K-HDThaiESGX-68"}
 {"aimc_category_id": "LC00002488", "fund_id": "F00001QFZR", "is_nter_pick": false, "name_th": "กองทุนเปิด อเบอร์ดีน ออล ซีซันส์ ไทยเพื่อความยั่งยืนแบบพิเศษ หน่วยลงทุนชนิดเงินลงทุนใหม่ 2568", "short_code": "ABALL-TESGX1"}
 {"aimc_category_id": "LC00002488", "fund_id": "F00001QFZS", "is_nter_pick": false, "name_th": "กองทุนเปิด อเบอร์ดีน ออล ซีซันส์ ไทยเพื่อความยั่งยืนแบบพิเศษหน่วยลงทุนชนิดเงินลงทุนเดิม 2568", "short_code": "ABALL-TESGX2"}
 {"aimc_category_id": "LC00002488", "fund_id": "F00001QFZT", "is_nter_pick": false, "name_th": "กองทุนเปิด อเบอร์ดีน ออล ซีซันส์ ไทยเพื่อความยั่งยืนแบบพิเศษ หน่วยลงทุนชนิดหน่วยลงทุนใหม่", "short_code": "ABALL-TESGX3"}
@@ -2875,27 +2875,27 @@
 {"aimc_category_id": "LC00002470", "fund_id": "F00001QG6M", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ หุ้นแอคทีฟ พลัส ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนเดิมแบบปันผล", "short_code": "SCBTAPX(LTFD)"}
 {"aimc_category_id": "LC00002488", "fund_id": "F00001QG6N", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ หุ้นแอคทีฟ ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนเดิมแบบสะสมมูลค่า", "short_code": "SCBTAX(LTFA)"}
 {"aimc_category_id": "LC00002488", "fund_id": "F00001QG6O", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ หุ้นแอคทีฟ ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนเดิมแบบปันผล", "short_code": "SCBTAX(LTFD)"}
-{"aimc_category_id": "LC00002470", "fund_id": "F00001QG6P", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ ดัชนี SET100FF ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนเดิมแบบสะสมมูลค่า", "short_code": "SCBTS100X(LTFA)"}
-{"aimc_category_id": "LC00002470", "fund_id": "F00001QG6Q", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ ดัชนี SET100FF ไทยเพื่อความยั่งยืนแบบพิเศษชนิดจ่ายเงินปันผล 2025", "short_code": "SCBTS100X(LTFD)"}
+{"aimc_category_id": "LC00002469", "fund_id": "F00001QG6P", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ ดัชนี SET100FF ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนเดิมแบบสะสมมูลค่า", "short_code": "SCBTS100X(LTFA)"}
+{"aimc_category_id": "LC00002469", "fund_id": "F00001QG6Q", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ ดัชนี SET100FF ไทยเพื่อความยั่งยืนแบบพิเศษชนิดจ่ายเงินปันผล 2025", "short_code": "SCBTS100X(LTFD)"}
 {"aimc_category_id": "LC00002470", "fund_id": "F00001QG6R", "is_nter_pick": false, "name_th": "กองทุนเปิด MEGA 20 ไทยเพื่อความยั่งยืนแบบพิเศษ 80-20 U ชนิดเงินลงทุนใหม่ในปี2568", "short_code": "MEGATX8020U-N"}
 {"aimc_category_id": "LC00002488", "fund_id": "F00001QG6T", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงศรี 70/30 ไทยเพื่อความยั่งยืนแบบพิเศษ หน่วยลงทุนชนิดเงินลงทุนปี 2568", "short_code": "KF70-THAIESGX-68"}
 {"aimc_category_id": "LC00002470", "fund_id": "F00001QG6U", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงศรีหุ้นแอคทีฟไทยเพื่อความยั่งยืนแบบพิเศษ หน่วยลงทุนชนิดเงินลงทุนปี 2568", "short_code": "KFAEQ-THAIESGX-68"}
 {"aimc_category_id": "LC00002660", "fund_id": "F00001QG6V", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงศรี SET50 ไทยเพื่อความยั่งยืนแบบพิเศษ หน่วยลงทุนชนิดเงินลงทุนปี 2568", "short_code": "KFS50-THAIESGX-68"}
 {"aimc_category_id": "LC00002488", "fund_id": "F00001QH4R", "is_nter_pick": false, "name_th": "กองทุนเปิดเค 70:30 ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนเดิม", "short_code": "K-70ThaiESGX-L"}
-{"aimc_category_id": "LC00002470", "fund_id": "F00001QH4S", "is_nter_pick": false, "name_th": "กองทุนเปิดเค หุ้นปันผล ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนเดิม", "short_code": "K-HDThaiESGX-L"}
+{"aimc_category_id": "LC00002469", "fund_id": "F00001QH4S", "is_nter_pick": false, "name_th": "กองทุนเปิดเค หุ้นปันผล ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนเดิม", "short_code": "K-HDThaiESGX-L"}
 {"aimc_category_id": "LC00002469", "fund_id": "F00001QH4T", "is_nter_pick": false, "name_th": "", "short_code": "FP ThaiESGX-SW"}
 {"aimc_category_id": "LC00002471", "fund_id": "F00001QHH9", "is_nter_pick": false, "name_th": "กองทุนเปิดอีสท์สปริง Nasdaq Equity Premium Income-Unhedged ชนิดสะสมมูลค่า", "short_code": "ES-NDQPIN-UH-A"}
 {"aimc_category_id": "LC00002471", "fund_id": "F00001QHHA", "is_nter_pick": false, "name_th": "กองทุนเปิดอีสท์สปริง Nasdaq Equity Premium Income ชนิดสะสมมูลค่า", "short_code": "ES-NDQPIN-A"}
 {"aimc_category_id": "LC00002488", "fund_id": "F00001QI1E", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงศรี 70/30 ไทยเพื่อความยั่งยืนแบบพิเศษ หน่วยลงทุนชนิดเงินลงทุนเดิม", "short_code": "KF70-THAIESGX-L"}
-{"aimc_category_id": "LC00002470", "fund_id": "F00001QI1F", "is_nter_pick": false, "name_th": "กองทุนเปิดพรินซิเพิล ซีเล็คต์ หุ้นปันผลไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนเดิม", "short_code": "PRINCIPAL SEQTESGX-O"}
+{"aimc_category_id": "LC00002469", "fund_id": "F00001QI1F", "is_nter_pick": false, "name_th": "กองทุนเปิดพรินซิเพิล ซีเล็คต์ หุ้นปันผลไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนเดิม", "short_code": "PRINCIPAL SEQTESGX-O"}
 {"aimc_category_id": "LC00002470", "fund_id": "F00001QI1H", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงศรีหุ้นแอคทีฟไทยเพื่อความยั่งยืนแบบพิเศษ (หน่วยลงทุนชนิดเงินลงทุนเดิม)", "short_code": "KFAEQ-THAIESGX-L"}
 {"aimc_category_id": "LC00002660", "fund_id": "F00001QI1I", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงศรี SET50 ไทยเพื่อความยั่งยืนแบบพิเศษ หน่วยลงทุนชนิดเงินลงทุนเดิม", "short_code": "KFS50-THAIESGX-L"}
 {"aimc_category_id": "LC00002470", "fund_id": "F00001QI1J", "is_nter_pick": false, "name_th": "กองทุนเปิด MEGA 20 ไทยเพื่อความยั่งยืนแบบพิเศษ 80-20 C ชนิดเงินลงทุนเดิม", "short_code": "MEGATX8020C-L"}
-{"aimc_category_id": "LC00002470", "fund_id": "F00001QIDZ", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงไทย หุ้นปันผล ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนเดิมแบบปันผล", "short_code": "KTEQDIVX-L"}
-{"aimc_category_id": "LC00002469", "fund_id": "F00001QIE0", "is_nter_pick": false, "name_th": "กองทุนเปิดอีสท์สปริง หุ้นปันผล 70 ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนเดิมแบบสะสมมูลค่า", "short_code": "ES-DIV70THAIESGX-LA"}
+{"aimc_category_id": "LC00002469", "fund_id": "F00001QIDZ", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงไทย หุ้นปันผล ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนเดิมแบบปันผล", "short_code": "KTEQDIVX-L"}
+{"aimc_category_id": "LC00002488", "fund_id": "F00001QIE0", "is_nter_pick": false, "name_th": "กองทุนเปิดอีสท์สปริง หุ้นปันผล 70 ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนเดิมแบบสะสมมูลค่า", "short_code": "ES-DIV70THAIESGX-LA"}
 {"aimc_category_id": "LC00002470", "fund_id": "F00001QIE1", "is_nter_pick": false, "name_th": "กองทุนเปิด MEGA 20 ไทยเพื่อความยั่งยืนแบบพิเศษ 80-20 U ชนิดเงินลงทุนเดิม", "short_code": "MEGATX8020U-L"}
 {"aimc_category_id": "LC00002469", "fund_id": "F00001QIE2", "is_nter_pick": false, "name_th": "กองทุนเปิดอีสท์สปริง หุ้นปันผล ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนเดิมแบบสะสมมูลค่า", "short_code": "ES-DIVTHAIESGX-LA"}
-{"aimc_category_id": "LC00002469", "fund_id": "F00001QIE3", "is_nter_pick": false, "name_th": "กองทุนเปิดอีสท์สปริง หุ้นปันผล 70 ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนเดิมแบบจ่ายเงินปันผล", "short_code": "ES-DIV70THAIESGX-LD"}
+{"aimc_category_id": "LC00002488", "fund_id": "F00001QIE3", "is_nter_pick": false, "name_th": "กองทุนเปิดอีสท์สปริง หุ้นปันผล 70 ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนเดิมแบบจ่ายเงินปันผล", "short_code": "ES-DIV70THAIESGX-LD"}
 {"aimc_category_id": "LC00002469", "fund_id": "F00001QIE5", "is_nter_pick": false, "name_th": "กองทุนเปิดอีสท์สปริง หุ้นปันผล ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนเดิมแบบจ่ายเงินปันผล", "short_code": "ES-DIVTHAIESGX-LD"}
 {"aimc_category_id": "LC00002470", "fund_id": "F00001QIE9", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงไทย อิควิตี้ พลัส ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนเดิมแบบปันผล", "short_code": "KTEQPLUSX-L"}
 {"aimc_category_id": "LC00002488", "fund_id": "F00001QIEA", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงไทย อิควิตี้ พลัส 70/30 ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนเดิมแบบปันผล", "short_code": "KTEQ70PLUSX-L"}
@@ -2951,7 +2951,7 @@
 {"aimc_category_id": "LC00002491", "fund_id": "F00001SC90", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็มเอฟซี โกลบอล สตราทีจิค อัลโลเคชัน Unhedged", "short_code": "MGALL-UH"}
 {"aimc_category_id": "LC00002487", "fund_id": "F00001SEDU", "is_nter_pick": false, "name_th": "กองทุนเปิดเค โกลบอล ไดนามิก บอนด์ UH", "short_code": "K-GDBONDUH"}
 {"aimc_category_id": "LC00002491", "fund_id": "F00001SEDV", "is_nter_pick": false, "name_th": "กองทุนเปิด ยูไนเต็ด ซีไอโอ อินคัม ฟันด์ TH เพื่อการเลี้ยงชีพ", "short_code": "UIFTRMF"}
-{"aimc_category_id": "LC00002475", "fund_id": "F00001SEDW", "is_nter_pick": false, "name_th": "กองทุนเปิด ยูไนเต็ด ซีไอโอ โกรท ฟันด์ TH เพื่อการเลี้ยงชีพ", "short_code": "UGFTRMF"}
+{"aimc_category_id": "LC00003273", "fund_id": "F00001SEDW", "is_nter_pick": false, "name_th": "กองทุนเปิด ยูไนเต็ด ซีไอโอ โกรท ฟันด์ TH เพื่อการเลี้ยงชีพ", "short_code": "UGFTRMF"}
 {"aimc_category_id": "LC00002487", "fund_id": "F00001SEVY", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ Short Term Yield USD", "short_code": "SCBUSDYIELD"}
 {"aimc_category_id": "LC00003272", "fund_id": "F00001SF5J", "is_nter_pick": false, "name_th": "กองทุนเปิด ดาโอ แรร์เอิร์ธ แอนด์ สตราทีจิค เมทัลส์", "short_code": "DAOL-RARE"}
 {"aimc_category_id": "LC00002485", "fund_id": "F00001SF5O", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็กซ์สปริงตราสารหนี้ตลาดเกิดใหม่", "short_code": "X-EMBOND"}
@@ -3022,7 +3022,7 @@
 {"aimc_category_id": "LC00002475", "fund_id": "F00001T07J", "is_nter_pick": false, "name_th": "กองทุนเปิด แอล เอช โกลบอล เอ็นแฮนซ์", "short_code": "LHGENHANCED-A"}
 {"aimc_category_id": "LC00002471", "fund_id": "F00001T0NZ", "is_nter_pick": false, "name_th": "กองทุนเปิดบัวหลวงหุ้นยูเอสพาสซีฟเพื่อการเลี้ยงชีพ", "short_code": "B-USPASSIVERMF"}
 {"aimc_category_id": "LC00002858", "fund_id": "F00001T0UV", "is_nter_pick": false, "name_th": "กองทุนเปิด ยูไนเต็ด ยูเอสดี โกลบอล เทคโนโลยีฟันด์", "short_code": "UGTECH-USD"}
-{"aimc_category_id": "LC00002475", "fund_id": "F00001T0UW", "is_nter_pick": false, "name_th": "กองทุนเปิด ยูไนเต็ด ยูเอสดี โกลบอล ฟาวน์เดอร์ แอนด์ โอว์เนอร์ฟันด์", "short_code": "UGFO-USD"}
+{"aimc_category_id": "LC00003273", "fund_id": "F00001T0UW", "is_nter_pick": false, "name_th": "กองทุนเปิด ยูไนเต็ด ยูเอสดี โกลบอล ฟาวน์เดอร์ แอนด์ โอว์เนอร์ฟันด์", "short_code": "UGFO-USD"}
 {"aimc_category_id": "LC00002475", "fund_id": "F00001T11N", "is_nter_pick": false, "name_th": "TISCO World Equity", "short_code": "TWORLD"}
 {"aimc_category_id": "LC00002475", "fund_id": "F00001T11O", "is_nter_pick": false, "name_th": "TISCO World Equity - Unhedged", "short_code": "TWORLD-UH"}
 {"aimc_category_id": "LC00002633", "fund_id": "F00001T12C", "is_nter_pick": false, "name_th": "กองทุนเปิดอีสท์สปริง India Active Equity เพื่อการเลี้ยงชีพ", "short_code": "ES-INDAERMF"}
@@ -3067,12 +3067,12 @@
 {"aimc_category_id": "LC00002475", "fund_id": "F00001T86E", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงศรีโกลบอลดิวิเดนด์ USD", "short_code": "KF-GDIV-USD"}
 {"aimc_category_id": "LC00002487", "fund_id": "F00001T8CP", "is_nter_pick": false, "name_th": "กองทุนเปิด แอสเซทพลัส ยูเอสดี ฟิกซ์อินคัม ลิควิดิตี้", "short_code": "ASP-USDL"}
 {"aimc_category_id": "LC00002494", "fund_id": "F00001T99I", "is_nter_pick": false, "name_th": "กองทุนเปิดวรรณ พร็อพเพอร์ตี้ พลัส ฟันด์ ชนิดจ่ายเงินปันผลสำหรับผู้ลงทุนสถาบัน", "short_code": "ONE-PROP-ID"}
-{"aimc_category_id": "LC00002470", "fund_id": "F00001TA12", "is_nter_pick": false, "name_th": "กองทุนเปิดเคเคพี ซีเล็ค อิควิตี้ หน่วยลงทุนชนิดสะสมมูลค่า", "short_code": "KKP SELECT-A"}
-{"aimc_category_id": "LC00002470", "fund_id": "F00001TA13", "is_nter_pick": false, "name_th": "กองทุนเปิดเคเคพี ซีเล็ค อิควิตี้ หน่วยลงทุนชนิดจ่ายเงินปันผล", "short_code": "KKP SELECT-D"}
+{"aimc_category_id": "LC00002469", "fund_id": "F00001TA12", "is_nter_pick": false, "name_th": "กองทุนเปิดเคเคพี ซีเล็ค อิควิตี้ หน่วยลงทุนชนิดสะสมมูลค่า", "short_code": "KKP SELECT-A"}
+{"aimc_category_id": "LC00002469", "fund_id": "F00001TA13", "is_nter_pick": false, "name_th": "กองทุนเปิดเคเคพี ซีเล็ค อิควิตี้ หน่วยลงทุนชนิดจ่ายเงินปันผล", "short_code": "KKP SELECT-D"}
 {"aimc_category_id": "LC00002470", "fund_id": "F00001TA14", "is_nter_pick": false, "name_th": "กองทุนเปิดเคเคพี สมาร์ท มินิมั่ม โวลาติลิตี้-L หน่วยลงทุนชนิดทั่วไป", "short_code": "KKP SMART MV-L"}
 {"aimc_category_id": "LC00002499", "fund_id": "F00001TAY2", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์คอมเพล็กซ์รีเทิร์น 1YAD ห้ามขายผู้ลงทุนรายย่อย", "short_code": "SCBCR1YAD"}
 {"aimc_category_id": "LC00002858", "fund_id": "F00001TAY3", "is_nter_pick": false, "name_th": "กองทุนเปิด ทิสโก้ โรโบติกส์", "short_code": "TROBOTICS"}
-{"aimc_category_id": "LC00002470", "fund_id": "F00001TB74", "is_nter_pick": false, "name_th": "กองทุนเปิด ทิสโก้ หุ้นไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนใหม่", "short_code": "TThaiESGX-A"}
+{"aimc_category_id": "LC00002469", "fund_id": "F00001TB74", "is_nter_pick": false, "name_th": "กองทุนเปิด ทิสโก้ หุ้นไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนใหม่", "short_code": "TThaiESGX-A"}
 {"aimc_category_id": "LC00002488", "fund_id": "F00001TB75", "is_nter_pick": false, "name_th": "กองทุนเปิด ทิสโก้ หุ้น 70 ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนใหม่", "short_code": "TThai70ESGX-A"}
 {"aimc_category_id": "LC00002488", "fund_id": "F00001TB76", "is_nter_pick": false, "name_th": "กองทุนเปิด แอสเซทพลัส ผสมไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนใหม่", "short_code": "ASP-MIX ThaiESGX-T"}
 {"aimc_category_id": "LC00002470", "fund_id": "F00001TB77", "is_nter_pick": false, "name_th": "กองทุนเปิด แอสเซทพลัส ปันผล หุ้นไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนใหม่", "short_code": "ASP-DEQ ThaiESGX-T"}
@@ -3082,13 +3082,13 @@
 {"aimc_category_id": "LC00002470", "fund_id": "F00001TB7B", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ หุ้นแอคทีฟ พลัส ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดสะสมมูลค่า 2026", "short_code": "SCBTAPX(26A)"}
 {"aimc_category_id": "LC00002488", "fund_id": "F00001TB7C", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ หุ้นแอคทีฟ ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดจ่ายเงินปันผล 2026", "short_code": "SCBTAX(26D)"}
 {"aimc_category_id": "LC00002488", "fund_id": "F00001TB7D", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ หุ้นแอคทีฟ ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดสะสมมูลค่า 2026", "short_code": "SCBTAX(26A)"}
-{"aimc_category_id": "LC00002470", "fund_id": "F00001TB7E", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ ดัชนี SET100FF ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดจ่ายเงินปันผล 2026", "short_code": "SCBTS100X(26D)"}
-{"aimc_category_id": "LC00002470", "fund_id": "F00001TB7F", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ ดัชนี SET100FF ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดสะสมมูลค่า 2026", "short_code": "SCBTS100X(26A)"}
+{"aimc_category_id": "LC00002469", "fund_id": "F00001TB7E", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ ดัชนี SET100FF ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดจ่ายเงินปันผล 2026", "short_code": "SCBTS100X(26D)"}
+{"aimc_category_id": "LC00002469", "fund_id": "F00001TB7F", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ ดัชนี SET100FF ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดสะสมมูลค่า 2026", "short_code": "SCBTS100X(26A)"}
 {"aimc_category_id": "LC00002499", "fund_id": "F00001TB7G", "is_nter_pick": false, "name_th": "กองทุนเปิดพรินซิเพิล ไพรเวท เครดิต ห้ามขายผู้ลงทุนรายย่อย ชนิดผู้ลงทุนกลุ่ม", "short_code": "PRINCIPAL PCREDITUI-C"}
 {"aimc_category_id": "LC00002488", "fund_id": "F00001TB7H", "is_nter_pick": false, "name_th": "กองทุนเปิดเคเคพี บาลานซ์ไทยเพื่อความยั่งยืนแบบพิเศษ หน่วยลงทุนชนิดเงินลงทุนใหม่", "short_code": "KKP BL THAI ESGX"}
 {"aimc_category_id": "LC00002499", "fund_id": "F00001TB7O", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงศรี Flagship All Stars หน่วยลงทุนชนิดจ่ายเงินปันผล", "short_code": "KFFAST-D"}
 {"aimc_category_id": "LC00002470", "fund_id": "F00001TB7P", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงศรี Active SET50 หน่วยลงทุนชนิดจ่ายเงินปันผล", "short_code": "KF-ASET50-D"}
-{"aimc_category_id": "LC00002470", "fund_id": "F00001TB7Q", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงศรีโกรทบาลานซ์ 70/30 หน่วยลงทุนชนิดจ่ายเงินปันผล", "short_code": "KF-GB70-D"}
+{"aimc_category_id": "LC00002488", "fund_id": "F00001TB7Q", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงศรีโกรทบาลานซ์ 70/30 หน่วยลงทุนชนิดจ่ายเงินปันผล", "short_code": "KF-GB70-D"}
 {"aimc_category_id": "LC00002470", "fund_id": "F00001TB7R", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงศรีหุ้นไดนามิค 2 หน่วยลงทุนชนิดจ่ายเงินปันผล", "short_code": "KFDYNAMIC2-D"}
 {"aimc_category_id": "LC00002470", "fund_id": "F00001TB7S", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงศรีไทยออลสตาร์ 2 หน่วยลงทุนชนิดจ่ายเงินปันผล", "short_code": "KFTSTAR2-D"}
 {"aimc_category_id": "LC00002468", "fund_id": "F00001TB7T", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงศรีไทยสมอล-มิดแคปอิควิตี้ 2 หน่วยลงทุนชนิดจ่ายเงินปันผล", "short_code": "KFTHAISM2-D"}
@@ -3104,19 +3104,19 @@
 {"aimc_category_id": "LC00002470", "fund_id": "F00001TCAS", "is_nter_pick": false, "name_th": "กองทุนเปิด MEGA 20 ไทยเพื่อความยั่งยืนแบบพิเศษ 80-20 U ชนิดเงินลงทุนใหม่ตั้งแต่ปี 2569", "short_code": "MEGATX8020U-T"}
 {"aimc_category_id": "LC00002488", "fund_id": "F00001TCLL", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็มเอฟซีผสมไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนใหม่หลังปี 2568", "short_code": "MIX-ESGX"}
 {"aimc_category_id": "LC00002470", "fund_id": "F00001TCLM", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็มเอฟซี FTSE ชะรีอะฮ์ อินเวสเมนท์ไทยเพื่อความยั่งยืนแบบพิเศษชนิดเงินลงทุนใหม่หลังปี 2568", "short_code": "MIF-ESGX"}
-{"aimc_category_id": "LC00002470", "fund_id": "F00001TCLN", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็มเอฟซี ไฮ-ดิวิเดนด์ ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนใหม่หลังปี 2568", "short_code": "HIDIV-ESGX"}
-{"aimc_category_id": "LC00002470", "fund_id": "F00001TCLO", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็มเอฟซีตราสารทุนไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนใหม่หลังปี 2568", "short_code": "MEQUITY-ESGX"}
+{"aimc_category_id": "LC00002469", "fund_id": "F00001TCLN", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็มเอฟซี ไฮ-ดิวิเดนด์ ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนใหม่หลังปี 2568", "short_code": "HIDIV-ESGX"}
+{"aimc_category_id": "LC00002469", "fund_id": "F00001TCLO", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็มเอฟซีตราสารทุนไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนใหม่หลังปี 2568", "short_code": "MEQUITY-ESGX"}
 {"aimc_category_id": "LC00002475", "fund_id": "F00001TD4K", "is_nter_pick": false, "name_th": "กองทุนเปิดเคแทม โกลบอล อิควิตี้ พาสซีฟ ฟันด์ ชนิดผู้ลงทุนสถาบัน", "short_code": "KT-GEQ-I"}
 {"aimc_category_id": "LC00002499", "fund_id": "F00001TDMN", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์คอมเพล็กซ์รีเทิร์น 1YAE ห้ามขายผู้ลงทุนรายย่อย", "short_code": "SCBCR1YAE"}
 {"aimc_category_id": "LC00002487", "fund_id": "F00001TDZX", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ อินคัม USD", "short_code": "SCBUSDINC"}
 {"aimc_category_id": "LC00002499", "fund_id": "F00001TEMW", "is_nter_pick": false, "name_th": "กองทุนเปิด ยูไนเต็ด พันธบัตรรัฐต่างประเทศ 1 ปี 2", "short_code": "UFGOV1Y2"}
-{"aimc_category_id": "LC00002469", "fund_id": "F00001TESA", "is_nter_pick": false, "name_th": "กองทุนเปิดอีสท์สปริง หุ้นปันผล 70 ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดสะสมมูลค่า", "short_code": "ES-DIV70THAIESGX-A"}
+{"aimc_category_id": "LC00002488", "fund_id": "F00001TESA", "is_nter_pick": false, "name_th": "กองทุนเปิดอีสท์สปริง หุ้นปันผล 70 ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดสะสมมูลค่า", "short_code": "ES-DIV70THAIESGX-A"}
 {"aimc_category_id": "LC00002469", "fund_id": "F00001TF5T", "is_nter_pick": false, "name_th": "กองทุนเปิดอีสท์สปริง หุ้นปันผล ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดสะสมมูลค่า", "short_code": "ES-DIVTHAIESGX-A"}
 {"aimc_category_id": "LC00002499", "fund_id": "F00001TF5U", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์คอมเพล็กซ์รีเทิร์น 1YAF ห้ามขายผู้ลงทุนรายย่อย", "short_code": "SCBCR1YAF"}
 {"aimc_category_id": "LC00002481", "fund_id": "F00001TGCJ", "is_nter_pick": false, "name_th": "กองทุนเปิด แอสเซทพลัส ตราสารหนี้ไทย แอคทีฟ", "short_code": "ASP-ACTFIX"}
 {"aimc_category_id": "LC00002499", "fund_id": "F00001TGM0", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็มเอฟซี ออโตคอลลาเบิล อินคัม Hedged (ชนิดรับซื้อคืนหน่วยลงทุนโดยอัตโนมัติ)", "short_code": "M-AUTOCALL-H-AR"}
 {"aimc_category_id": "LC00002499", "fund_id": "F00001TGM2", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็มเอฟซี ออโตคอลลาเบิล อินคัม Unhedged (ชนิดรับซื้อคืนหน่วยลงทุนโดยอัตโนมัติ)", "short_code": "M-AUTOCALL-UH-AR"}
-{"aimc_category_id": "LC00002475", "fund_id": "F00001TGRH", "is_nter_pick": false, "name_th": "กองทุนเปิด ยูไนเต็ด ยูเอสดี โกลบอล ดิวิเดนด์ พลัส ฟันด์", "short_code": "UGDIVP-USD"}
+{"aimc_category_id": "LC00003273", "fund_id": "F00001TGRH", "is_nter_pick": false, "name_th": "กองทุนเปิด ยูไนเต็ด ยูเอสดี โกลบอล ดิวิเดนด์ พลัส ฟันด์", "short_code": "UGDIVP-USD"}
 {"aimc_category_id": "LC00002475", "fund_id": "F00001TGRI", "is_nter_pick": false, "name_th": "กองทุนเปิด ยูไนเต็ด โกลบอล ดิวิเดนด์ พลัส ฟันด์", "short_code": "UGDIVP"}
 {"aimc_category_id": "LC00002858", "fund_id": "F00001TGRJ", "is_nter_pick": false, "name_th": "กองทุนเปิด ยูไนเต็ด ยูเอสดี ยูเอส เทคโนโลยี อิควิตี้ ฟันด์", "short_code": "UUSTECH-USD"}
 {"aimc_category_id": "LC00002635", "fund_id": "F00001TGYY", "is_nter_pick": false, "name_th": "กองทุนเปิด ดาโอ ไชน่า ไบโอเทค", "short_code": "DAOL-CHINABIO"}
@@ -3138,7 +3138,7 @@
 {"aimc_category_id": "LC00002499", "fund_id": "F00001TJ60", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์คอมเพล็กซ์รีเทิร์น 1YAI ห้ามขายผู้ลงทุนรายย่อย", "short_code": "SCBCR1YAI"}
 {"aimc_category_id": "LC00002497", "fund_id": "F00001TJ61", "is_nter_pick": false, "name_th": "กองทุนเปิด ทิสโก้ โกลด์ อันเฮดจ์", "short_code": "TGOLD-UH"}
 {"aimc_category_id": "LC00002499", "fund_id": "F00001TJET", "is_nter_pick": false, "name_th": "กองทุนเปิด ยูไนเต็ด ตราสารหนี้ภาครัฐต่างประเทศ USD 6M2", "short_code": "UFGUSD6M2"}
-{"aimc_category_id": "LC00002475", "fund_id": "F00001TK6Y", "is_nter_pick": false, "name_th": "กองทุนเปิด ยูไนเต็ด ยูเอสดี ซีไอโอ โกรท ฟันด์", "short_code": "UGFT-USD"}
+{"aimc_category_id": "LC00003273", "fund_id": "F00001TK6Y", "is_nter_pick": false, "name_th": "กองทุนเปิด ยูไนเต็ด ยูเอสดี ซีไอโอ โกรท ฟันด์", "short_code": "UGFT-USD"}
 {"aimc_category_id": "LC00002491", "fund_id": "F00001TK6Z", "is_nter_pick": false, "name_th": "กองทุนเปิด ยูไนเต็ด ยูเอสดี ซีไอโอ อินคัม ฟันด์", "short_code": "UIFT-USD"}
 {"aimc_category_id": "LC00002486", "fund_id": "F00001TK70", "is_nter_pick": false, "name_th": "กองทุนเปิด ยูไนเต็ด ยูเอสดี เรดดี้ ฟันด์", "short_code": "USDREADY"}
 {"aimc_category_id": "LC00002858", "fund_id": "F00001TKI8", "is_nter_pick": false, "name_th": "กองทุนเปิด เอแทรคเกอร์ส สเปซ อินโนเวเตอร์ส", "short_code": "A-JEDI"}
@@ -3157,7 +3157,7 @@
 {"aimc_category_id": "LC00002475", "fund_id": "F00001UFD2", "is_nter_pick": false, "name_th": "กองทุนเปิดพรินซิเพิล อินเตอร์เนชั่นแนล เอ็กซ์ ยูเอส อิควิตี้ ชนิดสะสมมูลค่า", "short_code": "PRINCIPAL INXUS-A"}
 {"aimc_category_id": "LC00002475", "fund_id": "F00001UFD3", "is_nter_pick": false, "name_th": "กองทุนเปิดพรินซิเพิล อินเตอร์เนชั่นแนล เอ็กซ์ ยูเอส อิควิตี้ ชนิดผู้ลงทุนกลุ่ม", "short_code": "PRINCIPAL INXUS-C"}
 {"aimc_category_id": "LC00002703", "fund_id": "F00001UFMU", "is_nter_pick": false, "name_th": "กองทุนเปิด ท็อป 11 เวียดนาม", "short_code": "TOP11VNM"}
-{"aimc_category_id": "LC00002469", "fund_id": "F00001UGEN", "is_nter_pick": false, "name_th": "กองทุนเปิดอีสท์สปริง หุ้นปันผล 70 ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดจ่ายเงินปันผล", "short_code": "ES-DIV70THAIESGX-D"}
+{"aimc_category_id": "LC00002488", "fund_id": "F00001UGEN", "is_nter_pick": false, "name_th": "กองทุนเปิดอีสท์สปริง หุ้นปันผล 70 ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดจ่ายเงินปันผล", "short_code": "ES-DIV70THAIESGX-D"}
 {"aimc_category_id": "LC00002499", "fund_id": "F00001UHJQ", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็มเอฟซี สเตเบิ้ล อินคัม 47 ห้ามขายผู้ลงทุนรายย่อย", "short_code": "MSI47AI"}
 {"aimc_category_id": "LC00002469", "fund_id": "F00001UHJR", "is_nter_pick": false, "name_th": "กองทุนเปิดอีสท์สปริง หุ้นปันผล ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดจ่ายเงินปันผล", "short_code": "ES-DIVTHAIESGX-D"}
 {"aimc_category_id": "LC00002499", "fund_id": "F00001UI3D", "is_nter_pick": false, "name_th": "กองทุนเปิด ยูไนเต็ด พันธบัตรรัฐบาลต่างประเทศ USD 6M12", "short_code": "UGUSD6M12"}
@@ -3167,7 +3167,7 @@
 {"aimc_category_id": "LC00002491", "fund_id": "F00001UIH7", "is_nter_pick": false, "name_th": "กองทุนเปิดเคแทม Global Wealth Guard ชนิดสะสมมูลค่า", "short_code": "KT-GWG-A"}
 {"aimc_category_id": "LC00002491", "fund_id": "F00001UIH8", "is_nter_pick": false, "name_th": "กองทุนเปิดเคแทม Global Wealth Guard ชนิดผู้ลงทุนพิเศษ", "short_code": "KT-GWG-X"}
 {"aimc_category_id": "LC00002491", "fund_id": "F00001UIH9", "is_nter_pick": false, "name_th": "กองทุนเปิดเคแทม Global Wealth Balanced ชนิดผู้ลงทุนพิเศษ", "short_code": "KT-GWB-X"}
-{"aimc_category_id": "LC00002470", "fund_id": "F00001UIHA", "is_nter_pick": false, "name_th": "กองทุนเปิดพรินซิเพิล ซีเล็คต์ หุ้นปันผลไทยเพื่อความยั่งยืนแบบพิเศษ-T", "short_code": "PRINCIPAL SEQTESGX-T"}
+{"aimc_category_id": "LC00002469", "fund_id": "F00001UIHA", "is_nter_pick": false, "name_th": "กองทุนเปิดพรินซิเพิล ซีเล็คต์ หุ้นปันผลไทยเพื่อความยั่งยืนแบบพิเศษ-T", "short_code": "PRINCIPAL SEQTESGX-T"}
 {"aimc_category_id": "LC00003272", "fund_id": "F00001UJJF", "is_nter_pick": false, "name_th": "กองทุนเปิด ดาโอ จูเนียร์ โกลด์ ไมน์เนอร์", "short_code": "DAOL-GOLDXJ"}
 {"aimc_category_id": "LC00003272", "fund_id": "F00001UJJI", "is_nter_pick": false, "name_th": "กองทุนเปิด แอล เอช โกลบอล ดีเฟนส์ ชนิดสะสมมูลค่า", "short_code": "LHGDEFENSE-A"}
 {"aimc_category_id": "LC00003272", "fund_id": "F00001UJJJ", "is_nter_pick": false, "name_th": "กองทุนเปิด แอล เอช โกลบอล ดีเฟนส์ ชนิดจ่ายเงินปันผล", "short_code": "LHGDEFENSE-D"}
@@ -3226,7 +3226,6 @@
 {"aimc_category_id": "LC00002475", "fund_id": "F0000289Y6", "is_nter_pick": false, "name_th": "กองทุนเปิด ดาโอ อะกริบิสซิเนส", "short_code": "DAOL-AGRI"}
 {"aimc_category_id": "LC00002499", "fund_id": "F000028ACF", "is_nter_pick": false, "name_th": "กองทุนเปิด ยูไนเต็ด พันธบัตรรัฐบาลต่างประเทศ USD 3M14", "short_code": "UGUSD3M14"}
 {"aimc_category_id": "LC00002475", "fund_id": "F000028ANU", "is_nter_pick": false, "name_th": "กองทุนเปิด ดาโอ อิเล็กทริฟิเคชัน", "short_code": "DAOL-VOLT"}
-{"aimc_category_id": "LC00002475", "fund_id": "F00002JII8", "is_nter_pick": false, "name_th": "กองทุนเปิด แอสเซทพลัส โกลบอล ควอลิตี้ โกรท อิควิตี้ 3เดือน1", "short_code": "ASP-GQG 3M1"}
 {"aimc_category_id": "LC00002475", "fund_id": "F00002JIZD", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็กซ์สปริง อิเล็คทริฟิเคชัน อิควิตี้", "short_code": "X-VOLT"}
 {"aimc_category_id": "LC00002471", "fund_id": "F00002JIZF", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ US Sustainable Core Focus Equity USD", "short_code": "SCBUSDUSFOCUS"}
 {"aimc_category_id": "LC00002474", "fund_id": "F00002JJE4", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็มเอฟซี ไชน่า มิด สมอล อิควิตี้", "short_code": "MCMIDSMALL"}
@@ -3251,8 +3250,8 @@
 {"aimc_category_id": "LC00002471", "fund_id": "F00002JMR6", "is_nter_pick": false, "name_th": "กองทุนเปิดเคแทม S&P 500 ชนิดสะสมมูลค่า USD", "short_code": "KT-S&P500-USD-A"}
 {"aimc_category_id": "LC00002470", "fund_id": "F00002JMVD", "is_nter_pick": false, "name_th": "กองทุนเปิด ยูไนเต็ด หุ้นไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดปี2569เป็นต้นไปและจ่ายเงินปันผล", "short_code": "UEQ-TESGX-D"}
 {"aimc_category_id": "LC00002470", "fund_id": "F00002JMVE", "is_nter_pick": false, "name_th": "กองทุนเปิด ยูไนเต็ด หุ้นไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดปี2569เป็นต้นไปและไม่จ่ายเงินปันผล", "short_code": "UEQ-TESGX-N"}
-{"aimc_category_id": "LC00002489", "fund_id": "F00002JMVF", "is_nter_pick": false, "name_th": "กองทุนเปิด ยูไนเต็ด มิกซ์70/30ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดปี2569เป็นต้นไปและจ่ายเงินปันผล", "short_code": "UMIX-TESGX-D"}
-{"aimc_category_id": "LC00002489", "fund_id": "F00002JMVG", "is_nter_pick": false, "name_th": "กองทุนเปิด ยูไนเต็ด มิกซ์70/30ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดปี2569เป็นต้นไปและไม่จ่ายเงินปันผล", "short_code": "UMIX-TESGX-N"}
+{"aimc_category_id": "LC00002488", "fund_id": "F00002JMVF", "is_nter_pick": false, "name_th": "กองทุนเปิด ยูไนเต็ด มิกซ์70/30ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดปี2569เป็นต้นไปและจ่ายเงินปันผล", "short_code": "UMIX-TESGX-D"}
+{"aimc_category_id": "LC00002488", "fund_id": "F00002JMVG", "is_nter_pick": false, "name_th": "กองทุนเปิด ยูไนเต็ด มิกซ์70/30ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดปี2569เป็นต้นไปและไม่จ่ายเงินปันผล", "short_code": "UMIX-TESGX-N"}
 {"aimc_category_id": "LC00002489", "fund_id": "F00002JMX2", "is_nter_pick": false, "name_th": "กองทุนเปิด บียู คอร์พอร์ต ชนิดสะสมมูลค่า", "short_code": "BYOU-COREPORT-A"}
 {"aimc_category_id": "LC00002499", "fund_id": "F00002JMX3", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงศรีพันธบัตรไทย 6M63", "short_code": "KFTGB6M63"}
 {"aimc_category_id": "LC00002499", "fund_id": "F00002JMX4", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็มเอฟซีกาญจนทรัพย์ 9 ซีรี่ส์ 3 ห้ามขายผู้ลงทุนรายย่อย", "short_code": "MKAI9S3"}
@@ -3272,7 +3271,6 @@
 {"aimc_category_id": "LC00002499", "fund_id": "F00002JO2S", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ตราสารภาครัฐ 6 เดือน 88", "short_code": "SCBSB6M88"}
 {"aimc_category_id": "LC00002858", "fund_id": "F00002JO9C", "is_nter_pick": false, "name_th": "กองทุนเปิดเคแทม World Technology (ชนิดสะสมมูลค่า USD)", "short_code": "KT-TECHNOLOGY-USD-A"}
 {"aimc_category_id": "LC00002635", "fund_id": "F00002JO9D", "is_nter_pick": false, "name_th": "กองทุนเปิดเคแทม เวิลด์ เฮลธ์แคร์ ฟันด์ ชนิดสะสมมูลค่า USD", "short_code": "KT-HEALTHCARE-USD-A"}
-{"aimc_category_id": "LC00002475", "fund_id": "F00002JR1Z", "is_nter_pick": false, "name_th": "กองทุนเปิด แอสเซทพลัส โกลบอล ควอลิตี้ โกรท อิควิตี้ 3เดือน2", "short_code": "ASP-GQG 3M2"}
 {"aimc_category_id": "LC00002499", "fund_id": "F00002JR20", "is_nter_pick": false, "name_th": "กองทุนรวมบัวหลวงธนรัฐ 11/26", "short_code": "B11/26"}
 {"aimc_category_id": "LC00002475", "fund_id": "F00002JR21", "is_nter_pick": false, "name_th": "กองทุนเปิด ดาโอ โดรน แอนด์ โมเดิร์น วอร์แฟร์", "short_code": "DAOL-DRONE"}
 {"aimc_category_id": "LC00002499", "fund_id": "F00002JR22", "is_nter_pick": false, "name_th": "กองทุนเปิดอีสท์สปริง พันธบัตรรัฐบาลต่างประเทศ 6M1 USD", "short_code": "ES-FGOVUSD6M1"}
@@ -3285,7 +3283,7 @@
 {"aimc_category_id": "LC00002499", "fund_id": "F00002JR2B", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ตราสารภาครัฐ 6 เดือน 89", "short_code": "SCBSB6M89"}
 {"aimc_category_id": "LC00002471", "fund_id": "F00002JR2C", "is_nter_pick": false, "name_th": "กองทุนเปิดทาลิส SPACE TECH", "short_code": "TLSPACE-X"}
 {"aimc_category_id": "LC00002499", "fund_id": "F00002JR2D", "is_nter_pick": false, "name_th": "กองทุนเปิด ยูไนเต็ด พันธบัตรรัฐ 6 เดือน 47", "short_code": "UGOV6M47"}
-{"aimc_category_id": "LC00002475", "fund_id": "F00002JR2E", "is_nter_pick": false, "name_th": "กองทุนเปิด ยูไนเต็ด เวิลด์ อิควิตี้ พาสซีฟ ฟันด์", "short_code": "UWEQP"}
+{"aimc_category_id": "LC00003273", "fund_id": "F00002JR2E", "is_nter_pick": false, "name_th": "กองทุนเปิด ยูไนเต็ด เวิลด์ อิควิตี้ พาสซีฟ ฟันด์", "short_code": "UWEQP"}
 {"aimc_category_id": "LC00002475", "fund_id": "F00002JR2F", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็กซ์สปริง สเปซ อินโนเวเตอร์ อิควิตี้", "short_code": "X-SPACE"}
 {"aimc_category_id": "LC00002497", "fund_id": "F00002JR2G", "is_nter_pick": false, "name_th": "กองทุนเปิด วรรณ โกลด์ ชนิดช่องทางพิเศษและไม่ป้องกันความเสี่ยงจากอัตราแลกเปลี่ยน", "short_code": "ONE-GOLD-X-UH"}
 {"aimc_category_id": "LC00002499", "fund_id": "F00002JRAX", "is_nter_pick": false, "name_th": "กองทุนเปิด แอล เอช ตราสารภาครัฐ USD 6M1", "short_code": "LHSBUSD6M1"}
@@ -3444,7 +3442,7 @@
 {"aimc_category_id": "LC00002499", "fund_id": "F00002KC1I", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงไทยพันธบัตร 3M10S", "short_code": "KTGOV3M10S"}
 {"aimc_category_id": "LC00002499", "fund_id": "F00002KC1J", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงไทย ตราสารหนี้ภาครัฐ USD 6M2", "short_code": "KTGOVUSD6M2"}
 {"aimc_category_id": "LC00002499", "fund_id": "F00002KC1K", "is_nter_pick": false, "name_th": "กองทุนเปิด ยูไนเต็ด ตราสารภาครัฐต่างประเทศ USD 6 เดือน 2", "short_code": "USOVUSD6M2"}
-{"aimc_category_id": "LC00002475", "fund_id": "F00002KC1L", "is_nter_pick": false, "name_th": "กองทุนเปิด แอล เอช เวิลด์ อิควิตี้ ชนิดสะสมมูลค่า", "short_code": "LHWORLD-A"}
+{"aimc_category_id": "LC00003273", "fund_id": "F00002KC1L", "is_nter_pick": false, "name_th": "กองทุนเปิด แอล เอช เวิลด์ อิควิตี้ ชนิดสะสมมูลค่า", "short_code": "LHWORLD-A"}
 {"aimc_category_id": "LC00002499", "fund_id": "F00002KCUZ", "is_nter_pick": false, "name_th": "กองทุนรวมบัวหลวงธนรัฐ 16/26", "short_code": "B16/26"}
 {"aimc_category_id": "LC00002499", "fund_id": "F00002KCV0", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงศรีพันธบัตรไทย 6M70", "short_code": "KFTGB6M70"}
 {"aimc_category_id": "LC00002499", "fund_id": "F00002KCV1", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงไทยพันธบัตร 3M11S", "short_code": "KTGOV3M11S"}
@@ -3462,10 +3460,10 @@
 {"aimc_category_id": "LC00002499", "fund_id": "F00002KDZC", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ตราสารภาครัฐ 3 เดือน 115", "short_code": "SCBSB3M115"}
 {"aimc_category_id": "LC00002469", "fund_id": "F00002KE8Y", "is_nter_pick": false, "name_th": "กองทุนเปิดเค หุ้นไทยปันผล-T ชนิดสะสมมูลค่า", "short_code": "K-EQD-T(A)"}
 {"aimc_category_id": "LC00002469", "fund_id": "F00002KE8Z", "is_nter_pick": false, "name_th": "กองทุนเปิดเค หุ้นไทยปันผล-A ชนิดสะสมมูลค่า", "short_code": "K-EQD-A(A)"}
-{"aimc_category_id": "LC00002475", "fund_id": "F00002KEIN", "is_nter_pick": false, "name_th": "กองทุนเปิดอีสท์สปริง Global Core Equity USD", "short_code": "ES-GCORE-USD"}
-{"aimc_category_id": "LC00002475", "fund_id": "F00002KEIO", "is_nter_pick": false, "name_th": "กองทุนเปิดอีสท์สปริง Global Multi Asset Income USD", "short_code": "ES-GAINCOME-USD"}
+{"aimc_category_id": "LC00003273", "fund_id": "F00002KEIN", "is_nter_pick": false, "name_th": "กองทุนเปิดอีสท์สปริง Global Core Equity USD", "short_code": "ES-GCORE-USD"}
+{"aimc_category_id": "LC00003273", "fund_id": "F00002KEIO", "is_nter_pick": false, "name_th": "กองทุนเปิดอีสท์สปริง Global Multi Asset Income USD", "short_code": "ES-GAINCOME-USD"}
 {"aimc_category_id": "LC00002499", "fund_id": "F00002KEIP", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงไทยพันธบัตร 6M37", "short_code": "KTGOV6M37"}
-{"aimc_category_id": "LC00002487", "fund_id": "F00002KEIQ", "is_nter_pick": false, "name_th": "กองทุนเปิดอีสท์สปริง Global Income USD", "short_code": "ES-GINCOME-USD"}
+{"aimc_category_id": "LC00002486", "fund_id": "F00002KEIQ", "is_nter_pick": false, "name_th": "กองทุนเปิดอีสท์สปริง Global Income USD", "short_code": "ES-GINCOME-USD"}
 {"aimc_category_id": "LC00002858", "fund_id": "F00002KFU7", "is_nter_pick": false, "name_th": "กองทุนเปิด ดาโอ ดาต้า เซนเตอร์", "short_code": "DAOL-DATACENTER"}
 {"aimc_category_id": "LC00002499", "fund_id": "F00002KFU8", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงศรีพันธบัตรไทย 5M4", "short_code": "KFTGB5M4"}
 {"aimc_category_id": "LC00002499", "fund_id": "F00002KFU9", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงไทยพันธบัตร 3M12S", "short_code": "KTGOV3M12S"}
@@ -3516,7 +3514,7 @@
 {"aimc_category_id": "LC00002477", "fund_id": "F00002KIZ5", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ หุ้น Asia ex Japan Passive เพื่อการเลี้ยงชีพ", "short_code": "SCBRMAXJ"}
 {"aimc_category_id": "LC00002499", "fund_id": "F00002KIZ6", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ตราสารภาครัฐ 3 เดือน 118", "short_code": "SCBSB3M118"}
 {"aimc_category_id": "LC00002858", "fund_id": "F00002KIZ7", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ Semiconductor เพื่อการเลี้ยงชีพ", "short_code": "SCBRMSEMI"}
-{"aimc_category_id": "LC00002487", "fund_id": "F00002KIZ8", "is_nter_pick": false, "name_th": "กองทุนเปิดทาลิส WORLD BOND-HEDGE", "short_code": "TLWORLDBOND-H-X"}
+{"aimc_category_id": "LC00002486", "fund_id": "F00002KIZ8", "is_nter_pick": false, "name_th": "กองทุนเปิดทาลิส WORLD BOND-HEDGE", "short_code": "TLWORLDBOND-H-X"}
 {"aimc_category_id": "LC00002499", "fund_id": "F00002KIZ9", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ตราสารภาครัฐ 6 เดือน 103", "short_code": "SCBSB6M103"}
 {"aimc_category_id": "LC00002487", "fund_id": "F00002KIZA", "is_nter_pick": false, "name_th": "กองทุนเปิดทาลิส WORLD BOND เพื่อการเลี้ยงชีพ", "short_code": "TLWORLDBONDRMF"}
 {"aimc_category_id": "LC00002487", "fund_id": "F00002KIZB", "is_nter_pick": false, "name_th": "กองทุนเปิดทาลิส WORLD BOND-UNHEDGE", "short_code": "TLWORLDBOND-UH-X"}
@@ -3531,7 +3529,7 @@
 {"aimc_category_id": "LC00002499", "fund_id": "F00002KK0P", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงไทยพันธบัตร 6M38", "short_code": "KTGOV6M38"}
 {"aimc_category_id": "LC00002499", "fund_id": "F00002KK0Q", "is_nter_pick": false, "name_th": "กองทุนเปิด ยูไนเต็ด ตราสารภาครัฐ 6 เดือน 3", "short_code": "USOV6M3"}
 {"aimc_category_id": "LC00002499", "fund_id": "F00002KK0R", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ตราสารภาครัฐ 3 เดือน 119", "short_code": "SCBSB3M119"}
-{"aimc_category_id": "LC00002475", "fund_id": "F00002KKV2", "is_nter_pick": false, "name_th": "กองทุนเปิด แอล เอช เวิลด์ อิควิตี้ ชนิดกองทุนสำรองเลี้ยงชีพและสะสมมูลค่า", "short_code": "LHWORLD-PA"}
+{"aimc_category_id": "LC00003273", "fund_id": "F00002KKV2", "is_nter_pick": false, "name_th": "กองทุนเปิด แอล เอช เวิลด์ อิควิตี้ ชนิดกองทุนสำรองเลี้ยงชีพและสะสมมูลค่า", "short_code": "LHWORLD-PA"}
 {"aimc_category_id": "LC00002858", "fund_id": "F00002KM1E", "is_nter_pick": false, "name_th": "กองทุนเปิด เอแทรคเกอร์ส โกลบอล เซมิคอนดักเตอร์", "short_code": "A-GSEMI"}
 {"aimc_category_id": "LC00002472", "fund_id": "F00002KM1F", "is_nter_pick": false, "name_th": "กองทุนเปิด ดาโอ เจแปน แบงก์", "short_code": "DAOL-JAPANBANK"}
 {"aimc_category_id": "LC00002489", "fund_id": "F00002KM1G", "is_nter_pick": false, "name_th": "กองทุนเปิดเค WP Lifetime Income ชนิดรับซื้อคืนอัตโนมัติ", "short_code": "K-WPLIFETIME(R)"}
@@ -3548,7 +3546,7 @@
 {"aimc_category_id": "LC00002471", "fund_id": "F00002KM1R", "is_nter_pick": true, "name_th": "กองทุนเปิด วรรณ USA Value", "short_code": "ONE-USAV"}
 {"aimc_category_id": "LC00002499", "fund_id": "F00002KM1S", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ตราสารภาครัฐ USD 1 ปี 2", "short_code": "SCBSBUSD1Y2"}
 {"aimc_category_id": "LC00002499", "fund_id": "F00002KM1T", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ตราสารภาครัฐ 6 เดือน 104", "short_code": "SCBSB6M104"}
-{"aimc_category_id": "LC00002470", "fund_id": "F00002KM9W", "is_nter_pick": false, "name_th": "กองทุนเปิดเค หุ้นปันผล ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนใหม่", "short_code": "K-HDThaiESGX-N"}
+{"aimc_category_id": "LC00002469", "fund_id": "F00002KM9W", "is_nter_pick": false, "name_th": "กองทุนเปิดเค หุ้นปันผล ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนใหม่", "short_code": "K-HDThaiESGX-N"}
 {"aimc_category_id": "LC00002488", "fund_id": "F00002KM9X", "is_nter_pick": false, "name_th": "กองทุนเปิดเค 70:30 ไทยเพื่อความยั่งยืนแบบพิเศษ ชนิดเงินลงทุนใหม่", "short_code": "K-70ThaiESGX-N"}
 {"aimc_category_id": "LC00002499", "fund_id": "F00002KMKY", "is_nter_pick": false, "name_th": "กองทุนเปิด ยูไนเต็ด ยูเอสดี ยูเอส-ไชน่า คอมเพล็กซ์ รีเทิร์น", "short_code": "UUSCCR1Y1-USD"}
 {"aimc_category_id": "LC00002499", "fund_id": "F00002KMP2", "is_nter_pick": false, "name_th": "กองทุนรวมบัวหลวงธนรัฐ 18/26", "short_code": "B18/26"}
@@ -3639,6 +3637,7 @@
 {"aimc_category_id": "LC00002499", "fund_id": "F00002KSEZ", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ตราสารภาครัฐ 3 เดือน 125", "short_code": "SCBSB3M125"}
 {"aimc_category_id": "LC00002499", "fund_id": "F00002KSF0", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์คอมเพล็กซ์รีเทิร์น 1YAR ห้ามขายผู้ลงทุนรายย่อย", "short_code": "SCBCR1YAR"}
 {"aimc_category_id": "LC00002499", "fund_id": "F00002KSF1", "is_nter_pick": false, "name_th": "กองทุนเปิด ยูไนเต็ด ตราสารภาครัฐ 6 เดือน 5", "short_code": "USOV6M5"}
+{"aimc_category_id": "LC00002487", "fund_id": "F00002KSF2", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ Ultra Short Treasury USD", "short_code": "SCBUSDTBILL"}
 {"aimc_category_id": "LC00002487", "fund_id": "F00002KSP1", "is_nter_pick": false, "name_th": "กองทุนเปิดซิกเนเจอร์ โกลบอล ไดนามิก อินคัม", "short_code": "SIGNATURE GINCOME-C"}
 {"aimc_category_id": "LC00002487", "fund_id": "F00002KSP2", "is_nter_pick": false, "name_th": "กองทุนเปิดพรินซิเพิล โกลบอล ฟิกซ์ อินคัม A", "short_code": "PRINCIPAL GFIXED-A"}
 {"aimc_category_id": "LC00002499", "fund_id": "F00002KSUK", "is_nter_pick": false, "name_th": "กองทุนเปิดเค พันธบัตรต่างประเทศ 6MS USD", "short_code": "K-FGB6MS(USD)"}
@@ -3646,8 +3645,14 @@
 {"aimc_category_id": "LC00002499", "fund_id": "F00002KSUN", "is_nter_pick": false, "name_th": "กองทุนเปิดเค Global Low Duration Bond UH", "short_code": "K-GLOBONDUH"}
 {"aimc_category_id": "LC00002499", "fund_id": "F00002KSUO", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงศรีตราสารหนี้ 6M11-ห้ามขายผู้ลงทุนรายย่อย (AI)", "short_code": "KFXAI6M11"}
 {"aimc_category_id": "LC00002499", "fund_id": "F00002KSUP", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงไทยพันธบัตร 3M19S", "short_code": "KTGOV3M19S"}
+{"aimc_category_id": "LC00002499", "fund_id": "F00002KSUQ", "is_nter_pick": false, "name_th": "กองทุนเปิด ท็อป 11 แบงก์", "short_code": "TOP11BANK"}
 {"aimc_category_id": "LC00002487", "fund_id": "F00002KTI8", "is_nter_pick": false, "name_th": "กองทุนเปิดเค โกลบอล ไดนามิก บอนด์ ชนิดสะสมมูลค่า", "short_code": "K-GDBOND-Z(A)"}
+{"aimc_category_id": "LC00002499", "fund_id": "F00002KTXT", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ตราสารภาครัฐ 6 เดือน 108", "short_code": "SCBSB6M108"}
 {"aimc_category_id": "LC00002479", "fund_id": "F00002KTYP", "is_nter_pick": false, "name_th": "กองทุนเปิด ยูไนเต็ด อินคัม เดลี่ อัลตร้า พลัส ฟันด์ ชนิดเพื่อผู้ลงทุนนิติบุคคล", "short_code": "UIDPLUS-I"}
 {"aimc_category_id": "LC00002471", "fund_id": "F00002KUMV", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็มเอฟซี ยูเอส อิควิตี้ พรีเมี่ยม อินคัม Unhedged ชนิดผู้ลงทุนกลุ่ม/บุคคล", "short_code": "M-JEPI-UH-S"}
+{"aimc_category_id": "LC00002475", "fund_id": "F00002KUNH", "is_nter_pick": false, "name_th": "กองทุนเปิด วรรณ World Stock เพื่อการเลี้ยงชีพ", "short_code": "ONE-WORLDRMF"}
+{"aimc_category_id": "LC00002499", "fund_id": "F00002KUNJ", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงไทยพันธบัตร 3M20S", "short_code": "KTGOV3M20S"}
+{"aimc_category_id": "LC00002499", "fund_id": "F00002KUNK", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ตราสารภาครัฐ 3 เดือน 126", "short_code": "SCBSB3M126"}
 {"aimc_category_id": "LC00002487", "fund_id": "F00002KVDM", "is_nter_pick": false, "name_th": "กองทุนเปิดซิกเนเจอร์ โกลบอล ไดนามิก อินคัม ชนิดสกุลเงินดอลลาร์สหรัฐแบบสะสมมูลค่า", "short_code": "SIGNATURE GINCOME-USD-A"}
+{"aimc_category_id": "LC00002499", "fund_id": "F00002KWWV", "is_nter_pick": false, "name_th": "กองทุนรวมบัวหลวงธนรัฐ 21/26", "short_code": "B21/26"}
 {"aimc_category_id": "LC00002660", "fund_id": "FOUSA06LQF", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยเด็กซ์เซ็ท 50 อีทีเอฟ", "short_code": "TDEX"}
