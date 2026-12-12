@@ -19,3 +19,6 @@ data/nav/*_nav.csv
 .idea/
 .vscode/
 *.tmp
+
+# local patch files (applied with git apply, not committed)
+patches/

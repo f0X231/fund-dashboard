@@ -27,6 +27,10 @@ jobs:
     timeout-minutes: 345 # งบเวลาดึงข้อมูล 300 นาที + ติดตั้ง/commit
     steps:
       - uses: actions/checkout@v4
+        with:
+          # run ที่รอคิว concurrency จะได้ github.sha ของตอนที่ถูกสั่ง (อาจเก่ากว่า main ปัจจุบัน)
+          # ให้ดึง branch ล่าสุดตอนเริ่มงานแทน จะได้ต่อจากข้อมูลและ resume ที่งานก่อนหน้า push ไว้
+          ref: ${{ github.ref_name }}
 
       - uses: actions/setup-python@v5
         with:

@@ -49,3 +49,10 @@
   separate `nav/{id}.json`; detail files carry `has_nav`. Data workflows no longer call
   `gh workflow run` (deploy listens to `workflow_run`), rule `workflows.md` updated. Checked in
   headless Chrome at desktop and 390 px widths with 35 local funds.
+- 2026-12-12: Fixed failed "Commit if data changed" steps (daily 2026-12-10 and 2026-12-11). Cause: a
+  run queued behind another in the `data-update` concurrency group checks out `github.sha` from when it
+  was triggered, so it started from an old commit and its push was rejected; the `git pull --rebase`
+  retry then conflicted on last_run.json and the whole run's data was lost. Data workflows now check
+  out `ref: github.ref_name` (latest branch at job start). As a fallback, `commit-data.sh` no longer
+  rebases: it rebuilds the commit on the latest remote (this job's changed data files win, other files
+  come from the remote) and 3-way merges last_run.json per key with `scraper.merge_meta`.

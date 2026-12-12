@@ -62,3 +62,6 @@ Web: `cd web && npm ci && npm run dev | test | lint | build` (run `scraper.run b
   change a formula, update `tests/test_indicators.py` and say why.
 - Tests must not hit the network. Use fakes like those in `tests/test_fetch.py`.
 - Do not commit, push or open PRs without asking. Never force-push. Work on `develop`; PRs go to `main`.
+
+## Git rule
+ห้ามรัน git commit, git push, git merge, gh pr create เด็ดขาด ให้แก้ไฟล์แล้วแสดง git diff ให้ฉันตรวจ ฉันจะ commit เอง
