@@ -72,9 +72,15 @@ Sorted by date, unique dates, floats written with `%.10g`. Indicators are not st
 | `filters.json` | `{broad_categories, categories, amcs, risk_levels, tax_types}` |
 | `market.json` | `{total, by_broad_category, by_category, by_amc, by_risk, by_tax_type}`; each item `{key, count, net_assets, median_return_1y/3y/5y}` |
 | `funds/{fund_id}.json` | detail fields, `performance{period: {fund, category_avg}}`, `risk{period: {std, sharpe, max_drawdown}}`, `returns_year[{year, fund, category_avg}]`, `portfolio{asset, sector, region, market, top_holdings: {date, items: [[name, pct]]}}`, `has_nav`, `snapshot` |
-| `nav/{fund_id}.json` | `{fund_id, t0, dt, v, ind_from, ind}`; only for funds with a NAV file; loaded lazily by the detail and compare pages |
+| `nav/{fund_id}.json` | `{fund_id, t0, dt, v}`; only for funds with a NAV file; loaded lazily by the detail and compare pages |
 
-`nav/{fund_id}.json` encoding: `t0` = first date, `dt[i]` = days since previous row (`dt[0] = 0`), `v` = NAV values,
-`ind_from` = index of the first row that has indicators, `ind{EMA20, EMA50, EMA90, EMA200,
-Bollinger_Upper/Mid/Lower, MACD, MACD_Signal, MACD_Histogram, RSI14, RSI_Signal, %K, %D}` arrays
-aligned to `v[ind_from:]`. Missing values are `null`.
+`nav/{fund_id}.json` encoding: `t0` = first date, `dt[i]` = days since previous row (`dt[0] = 0`), `v` = NAV values
+rounded to 4 decimals (full history). Missing values are `null`.
+
+Indicators are not stored in the file. The browser computes them from `v` over the full history
+(`web/src/lib/indicators.ts`: EMA20/50/90/200, Bollinger_Upper/Mid/Lower, MACD, MACD_Signal,
+MACD_Histogram, RSI14, RSI_Signal, %K, %D). That code ports the pandas algorithms used by
+`scraper/indicators.py`, which stays the source of truth; `web/src/lib/indicators.test.ts` checks every
+indicator and row against Python output in `web/src/lib/__fixtures__/indicators.json` (|diff| ≤ 1e-9),
+regenerated with `.venv/bin/python -m scripts.make_indicator_fixture`. The screener's `rsi14` and
+streak columns (`funds.json`, `snapshot`) are still computed in Python at build time.

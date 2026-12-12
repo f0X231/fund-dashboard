@@ -6,7 +6,8 @@
 - filters.json         ตัวเลือกสำหรับ filter (ประเภท, บลจ., ความเสี่ยง, ภาษี)
 - market.json          สรุปตามประเภทและ บลจ.
 - funds/{fund_id}.json รายละเอียดกอง + พอร์ต + ผลตอบแทนแต่ละช่วงและรายปี
-- nav/{fund_id}.json   NAV รายวัน + EMA, MACD, RSI, Stochastic, Bollinger (เฉพาะกองที่มีไฟล์ NAV)
+- nav/{fund_id}.json   NAV รายวัน (เฉพาะกองที่มีไฟล์ NAV) indicator คำนวณในเบราว์เซอร์
+                       (web/src/lib/indicators.ts) จึงไม่ต้องส่งไปในไฟล์
 
     python -m scraper.build_site_data
 """
@@ -49,14 +50,6 @@ DETAIL_FIELDS = [
     "net_assets", "nav_date",
 ]
 
-INDICATOR_COLUMNS = {
-    "EMA20": 4, "EMA50": 4, "EMA90": 4, "EMA200": 4,
-    "Bollinger_Upper": 4, "Bollinger_Mid": 4, "Bollinger_Lower": 4,
-    "MACD": 5, "MACD_Signal": 5, "MACD_Histogram": 5,
-    "RSI14": 2, "RSI_Signal": 2, "%K": 2, "%D": 2,
-}
-
-
 def _num(v: Any, digits: int = 4) -> float | int | None:
     if v is None:
         return None
@@ -81,11 +74,14 @@ def _jsonable(v: Any) -> Any:
 
 
 # ------------------------------------------------------------------- NAV
-def nav_payload(nav: pd.DataFrame, indicator_rows: int) -> tuple[dict, dict]:
+def nav_payload(nav: pd.DataFrame) -> tuple[dict, dict]:
     """คืน (payload สำหรับไฟล์กอง, snapshot ล่าสุดสำหรับ screener)
 
     วันที่เข้ารหัสเป็นระยะห่าง (วัน) จากแถวก่อนหน้า เพื่อลดขนาดไฟล์
     t0 = วันแรก, dt[i] = จำนวนวันจากแถว i-1 (dt[0] = 0)
+
+    ไม่ส่ง indicator: เว็บคำนวณเองจาก v ด้วย web/src/lib/indicators.ts (ทำให้ไฟล์เล็กลง ~70%
+    และมี indicator ครบทุกช่วงเวลา) ที่นี่คำนวณแค่ค่าล่าสุดสำหรับ snapshot ของตาราง
     """
     nav = nav.dropna(subset=["value"]).sort_values("date").reset_index(drop=True)
     if nav.empty:
@@ -94,13 +90,10 @@ def nav_payload(nav: pd.DataFrame, indicator_rows: int) -> tuple[dict, dict]:
     dates = pd.to_datetime(nav["date"])
     dt = dates.diff().dt.days.fillna(0).astype(int).tolist()
 
-    tail = ind.tail(indicator_rows)
     payload = {
         "t0": nav["date"].iloc[0],
         "dt": dt,
         "v": [_num(x, 4) for x in nav["value"]],
-        "ind_from": int(len(nav) - len(tail)),
-        "ind": {col: [_num(x, d) for x in tail[col]] for col, d in INDICATOR_COLUMNS.items()},
     }
     last = ind.iloc[-1]
     snapshot = {
@@ -161,7 +154,7 @@ def category_year_averages(funds: pd.DataFrame, yearly: dict[str, list[dict]]) -
 
 
 # ------------------------------------------------------------------- main
-def build(out_dir: Path | None = None, indicator_rows: int = config.SITE_INDICATOR_ROWS) -> dict:
+def build(out_dir: Path | None = None) -> dict:
     out_dir = out_dir or config.SITE_DATA_DIR
     overview = storage.read_jsonl(OVERVIEW_FILE)
     performance = storage.read_jsonl(PERFORMANCE_FILE)
@@ -197,7 +190,7 @@ def build(out_dir: Path | None = None, indicator_rows: int = config.SITE_INDICAT
         nav_data, snap = ({}, {})
         if nav_file.exists():
             try:
-                nav_data, snap = nav_payload(storage.read_nav(nav_file), indicator_rows)
+                nav_data, snap = nav_payload(storage.read_nav(nav_file))
                 nav_count += bool(nav_data)
             except Exception as e:  # noqa: BLE001 - ไฟล์เสียกองเดียวไม่ควรทำให้ build ล้ม
                 log.warning("คำนวณ NAV ของ %s ไม่ได้: %s", fid, e)

@@ -55,7 +55,7 @@ The compare selection is kept in `localStorage`.
 | `fetch_nav.py` | incremental NAV: skip if `performance.data_date` ≤ last date in file, otherwise smallest range covering the gap, append only missing dates |
 | `indicators.py` | EMA 20/50/90/200, MACD 12/26/9, RSI 14 (Wilder) + EMA5 signal, pseudo-Stochastic 14/3, Bollinger 20/2, streaks |
 | `clean.py` | parse/explode portfolio JSON, split region vs market, active filter, null handling, fee parsing, fund table |
-| `build_site_data.py` | writes `meta.json`, `funds.json`, `filters.json`, `market.json`, `funds/{id}.json`, `nav/{id}.json` |
+| `build_site_data.py` | writes `meta.json`, `funds.json`, `filters.json`, `market.json`, `funds/{id}.json`, `nav/{id}.json` (NAV only; the web computes chart indicators in `web/src/lib/indicators.ts`) |
 | `run.py` | CLI, writes `last_run.json`, exit 2 only if the main step failed completely |
 | `import_legacy.py` | one-off conversion of the notebook's CSV exports |
 

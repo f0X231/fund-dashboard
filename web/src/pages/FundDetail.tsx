@@ -4,6 +4,7 @@ import { Status } from "../components/Layout";
 import { compareStore, useCompare } from "../lib/compare";
 import { useData } from "../lib/data";
 import { millionBaht, num, pct, signClass, thaiDate } from "../lib/format";
+import { computeIndicators } from "../lib/indicators";
 import { decodeNav, RANGE_LABEL, RANGES, rangeStart, startIndex, type Range } from "../lib/nav";
 import { href, MAX_COMPARE } from "../lib/route";
 import type { FundDetail as Detail, NavFile, Period, Section } from "../types/data";
@@ -168,12 +169,16 @@ function NavSection({ fundId, hasNav }: { fundId: string; hasNav: boolean }) {
     ema: { EMA20: false, EMA50: true, EMA90: false, EMA200: true }, bollinger: false,
   });
   const nav = useMemo(() => (file.data ? decodeNav(file.data) : null), [file.data]);
+  // computed once per fund over the full history; switching ranges only slices
+  const ind = useMemo(() => (nav ? computeIndicators(nav.values) : null), [nav]);
   const from = useMemo(() => {
     if (!nav || nav.dates.length === 0) return 0;
     return startIndex(nav.dates, rangeStart(nav.dates[nav.dates.length - 1] as string, range));
   }, [nav, range]);
-  const option = useMemo(() => (nav ? navChartOption(nav, from, overlays) : null), [nav, from, overlays]);
-  const indStart = file.data && nav ? nav.dates[file.data.ind_from] : null;
+  const option = useMemo(
+    () => (nav && ind ? navChartOption(nav, ind, from, overlays) : null),
+    [nav, ind, from, overlays],
+  );
 
   return (
     <section aria-labelledby="navh">
@@ -204,7 +209,7 @@ function NavSection({ fundId, hasNav }: { fundId: string; hasNav: boolean }) {
             </fieldset>
           </div>
           {option && <EChart option={option} height={NAV_CHART_HEIGHT} ariaLabel="กราฟ NAV พร้อม EMA, Bollinger, MACD, RSI และ Stochastic" />}
-          {indStart && <p className="muted small">indicator คำนวณจาก NAV ทั้งหมด แต่แสดงตั้งแต่ {thaiDate(indStart)} เป็นต้นไป</p>}
+          <p className="muted small">indicator คำนวณจาก NAV ทั้งหมดของกอง ช่วงแรกของกองที่เพิ่งจดทะเบียน (เช่น EMA200 ในช่วง 200 วันแรก) อาจยังไม่นิ่ง</p>
         </Status>
       )}
     </section>

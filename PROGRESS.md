@@ -26,8 +26,6 @@
 - Repo size: NAV for all ~3,600 funds is ~300 MB, and `performance.jsonl` (~8 MB) changes almost
   every line daily. Options: drop `amount` from NAV CSVs, or stop committing `performance.jsonl`
   and rebuild it at deploy time.
-- Site size: NAV now lives in `nav/{id}.json`, ~85 KB per fund (~280 MB for 3,322 funds; Pages
-  limit is 1 GB). Detail files are ~5 KB. Tunable via `FD_SITE_INDICATOR_ROWS` (default 500).
 - Delete the legacy files `data/raw/*.csv` and `data/nav/*_nav.csv` (gitignored, already imported)?
 
 ## Log
@@ -56,3 +54,12 @@
   out `ref: github.ref_name` (latest branch at job start). As a fallback, `commit-data.sh` no longer
   rebases: it rebuilds the commit on the latest remote (this job's changed data files win, other files
   come from the remote) and 3-way merges last_run.json per key with `scraper.merge_meta`.
+- 2026-12-12: Decision: chart indicators are computed in the browser instead of at build time.
+  Measured on `origin/main` data (2,948 active funds): `nav/*.json` was 189 MB (66 MB gzip), 72% of it
+  the 500-row `ind` arrays. `nav_payload` now writes only `{fund_id, t0, dt, v}` (full history) and
+  `FD_SITE_INDICATOR_ROWS` is gone. `web/src/lib/indicators.ts` ports the pandas algorithms of
+  `scraper/indicators.py` (still the source of truth); Vitest compares every indicator and row with
+  Python output for 3 real funds (short/flat, long, 745-day gap) + a synthetic null case
+  (`scripts/make_indicator_fixture.py`, |diff| ≤ 1e-9; a one-off sweep of 400 funds gave max 2.4e-11).
+  Charts now have indicators for every range, warmed up from the first NAV. Rejected: trimming NAV
+  history to N years (loses data for little gain) and integer-delta NAV encoding (small gzip gain).

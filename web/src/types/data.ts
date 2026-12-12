@@ -124,21 +124,13 @@ export interface FundDetail {
   } | null;
 }
 
-export const INDICATOR_KEYS = [
-  "EMA20", "EMA50", "EMA90", "EMA200",
-  "Bollinger_Upper", "Bollinger_Mid", "Bollinger_Lower",
-  "MACD", "MACD_Signal", "MACD_Histogram",
-  "RSI14", "RSI_Signal", "%K", "%D",
-] as const;
-export type IndicatorKey = (typeof INDICATOR_KEYS)[number];
-
-/** nav/{fund_id}.json. Dates are delta-encoded: t0 + cumulative dt (days). */
+/**
+ * nav/{fund_id}.json. Dates are delta-encoded: t0 + cumulative dt (days).
+ * Indicators are not in the file: the browser computes them from v (lib/indicators.ts).
+ */
 export interface NavFile {
   fund_id: string;
   t0: string;
   dt: number[];
   v: Num[];
-  /** index into v where the indicator arrays start */
-  ind_from: number;
-  ind: Record<IndicatorKey, Num[]>;
 }

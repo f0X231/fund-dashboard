@@ -1,5 +1,6 @@
 import type { EChartsOption } from "../components/EChart";
 import { num } from "../lib/format";
+import type { Indicators } from "../lib/indicators";
 import type { NavSeries } from "../lib/nav";
 import type { Num } from "../types/data";
 
@@ -16,8 +17,12 @@ const MAIN_H = 300;
 const SUB_H = 90;
 const GAP = 36;
 
-/** Build the multi-panel option for nav[from..]: NAV + overlays, then MACD, RSI, Stochastic panels. */
-export function navChartOption(nav: NavSeries, from: number, overlays: Overlays): EChartsOption {
+/**
+ * Build the multi-panel option for nav[from..]: NAV + overlays, then MACD, RSI, Stochastic panels.
+ * `ind` is computeIndicators(nav.values) over the full history, so EMA200 etc. are warmed up
+ * before the visible range starts.
+ */
+export function navChartOption(nav: NavSeries, ind: Indicators, from: number, overlays: Overlays): EChartsOption {
   const dates = nav.dates.slice(from);
   const cut = (a: Num[]) => a.slice(from);
   const tops = [8, 8 + MAIN_H + GAP, 8 + MAIN_H + GAP + SUB_H + GAP, 8 + MAIN_H + GAP + 2 * (SUB_H + GAP)];
@@ -28,28 +33,28 @@ export function navChartOption(nav: NavSeries, from: number, overlays: Overlays)
   });
 
   const series: object[] = [line("NAV", cut(nav.values), 0, "#1d4ed8", { lineStyle: { width: 2, color: "#1d4ed8" } })];
-  for (const k of EMA_KEYS) if (overlays.ema[k]) series.push(line(k, cut(nav.ind[k]), 0, EMA_COLOR[k]));
+  for (const k of EMA_KEYS) if (overlays.ema[k]) series.push(line(k, cut(ind[k]), 0, EMA_COLOR[k]));
   if (overlays.bollinger) {
     const dashed = { lineStyle: { width: 1, type: "dashed", color: "#64748b" } };
-    series.push(line("Bollinger บน", cut(nav.ind.Bollinger_Upper), 0, "#64748b", dashed));
-    series.push(line("Bollinger กลาง", cut(nav.ind.Bollinger_Mid), 0, "#94a3b8", { lineStyle: { width: 1, color: "#94a3b8" } }));
-    series.push(line("Bollinger ล่าง", cut(nav.ind.Bollinger_Lower), 0, "#64748b", dashed));
+    series.push(line("Bollinger บน", cut(ind.Bollinger_Upper), 0, "#64748b", dashed));
+    series.push(line("Bollinger กลาง", cut(ind.Bollinger_Mid), 0, "#94a3b8", { lineStyle: { width: 1, color: "#94a3b8" } }));
+    series.push(line("Bollinger ล่าง", cut(ind.Bollinger_Lower), 0, "#64748b", dashed));
   }
-  const hist = cut(nav.ind.MACD_Histogram);
+  const hist = cut(ind.MACD_Histogram);
   series.push({
     name: "MACD Histogram", type: "bar", xAxisIndex: 1, yAxisIndex: 1, barWidth: "60%",
     data: hist.map((v) => (v === null ? null : { value: v, itemStyle: { color: v >= 0 ? "#16a34a" : "#dc2626" } })),
   });
-  series.push(line("MACD", cut(nav.ind.MACD), 1, "#2563eb"));
-  series.push(line("Signal", cut(nav.ind.MACD_Signal), 1, "#f59e0b"));
+  series.push(line("MACD", cut(ind.MACD), 1, "#2563eb"));
+  series.push(line("Signal", cut(ind.MACD_Signal), 1, "#f59e0b"));
   const levels = (lo: number, hi: number) => ({
     silent: true, symbol: "none", label: { show: false },
     lineStyle: { type: "dotted", color: "#94a3b8" }, data: [{ yAxis: lo }, { yAxis: hi }],
   });
-  series.push(line("RSI 14", cut(nav.ind.RSI14), 2, "#7c3aed", { markLine: levels(30, 70) }));
-  series.push(line("RSI Signal", cut(nav.ind.RSI_Signal), 2, "#f59e0b"));
-  series.push(line("%K", cut(nav.ind["%K"]), 3, "#0891b2", { markLine: levels(20, 80) }));
-  series.push(line("%D", cut(nav.ind["%D"]), 3, "#db2777"));
+  series.push(line("RSI 14", cut(ind.RSI14), 2, "#7c3aed", { markLine: levels(30, 70) }));
+  series.push(line("RSI Signal", cut(ind.RSI_Signal), 2, "#f59e0b"));
+  series.push(line("%K", cut(ind["%K"]), 3, "#0891b2", { markLine: levels(20, 80) }));
+  series.push(line("%D", cut(ind["%D"]), 3, "#db2777"));
 
   const titles = ["", "MACD (12, 26, 9)", "RSI (14)", "Stochastic (14, 3)"];
   return {

@@ -72,7 +72,6 @@ python -m scraper.run build               # สร้าง JSON ให้เว
 | `FINNOMENA_MAX_CONSECUTIVE_429` | `3` | โดน 429 ติดกันกี่ครั้งจึงหยุดรอบนี้ |
 | `FINNOMENA_TIME_BUDGET_MIN` | `300` | เวลาดึงข้อมูลสูงสุดต่อการรัน (นาที) `0` = ไม่จำกัด |
 | `FINNOMENA_DAILY_MIN_GAP_HOURS` / `FINNOMENA_WEEKLY_MIN_GAP_HOURS` | `12` / `96` | รอบที่ครบแล้วต้องห่างกันอย่างน้อยกี่ชั่วโมงจึงเริ่มรอบใหม่ |
-| `FD_SITE_INDICATOR_ROWS` | `500` | จำนวนวันล่าสุดของ indicator ที่ส่งไปหน้าเว็บ |
 
 ## การทำงานโดยละเอียด
 
@@ -105,7 +104,7 @@ python -m scraper.run build               # สร้าง JSON ให้เว
 2. ถ้า `data_date` ใน performance บอกว่า API ยังไม่มี NAV ใหม่กว่าในไฟล์ จะข้ามโดยไม่ยิง request
 3. ไม่อย่างนั้นจะเลือก range ที่เล็กที่สุดที่ครอบคลุมช่วงที่ขาด (`1W`, `1M`, `3M`, `1Y`, `MAX`) และเพิ่มเฉพาะวันที่ยังไม่มี
 
-ไฟล์ NAV เก็บแค่ `date,value,amount` ส่วน indicator คำนวณตอน build
+ไฟล์ NAV เก็บแค่ `date,value,amount` ส่วน indicator ไม่ถูกเก็บ (เว็บคำนวณเองตอนเปิดกราฟ)
 (notebook เดิมเก็บ 26 คอลัมน์ ประมาณ 1 MB ต่อกอง ถ้าเก็บทุกกองจะเกิน 3 GB)
 
 ### การทำความสะอาด (clean.py)
@@ -125,6 +124,10 @@ Stochastic 14/3 (ใช้ NAV แทน high/low เพราะกองทุ
 ตรวจกับไฟล์ NAV เดิมจาก notebook แล้ว ค่าตรงกัน (ต่างไม่เกิน 1e-13) ยกเว้น streak ที่ notebook รุ่นเดือน ส.ค. 2025
 ให้ค่า 0 แทนค่าติดลบ ส่วนโค้ดนี้ทำตาม notebook รุ่นล่าสุด
 
+กราฟบนเว็บคำนวณ indicator ในเบราว์เซอร์ด้วย `web/src/lib/indicators.ts` ซึ่งพอร์ตอัลกอริทึมของ pandas มาตรง ๆ
+และมี test เทียบกับค่าจาก Python ทุกแถว (ต่างไม่เกิน 1e-9) `scraper/indicators.py` ยังเป็นตัวจริง
+ถ้าแก้สูตรต้องแก้ทั้งสองที่ แล้วสร้าง fixture ใหม่ด้วย `.venv/bin/python -m scripts.make_indicator_fixture`
+
 ### ข้อมูลสำหรับเว็บ (`web/public/data/`)
 สร้างตอน deploy จึงไม่ถูก commit
 
@@ -135,10 +138,10 @@ Stochastic 14/3 (ใช้ NAV แทน high/low เพราะกองทุ
 | `filters.json` | ตัวเลือก filter: ประเภท, บลจ., ระดับความเสี่ยง, ประเภทภาษี |
 | `market.json` | จำนวนกอง ขนาดรวม และ median return 1/3/5 ปี ตามประเภท, บลจ., ความเสี่ยง, ภาษี |
 | `funds/{fund_id}.json` | รายละเอียดกอง, ผลตอบแทนเทียบค่าเฉลี่ยกลุ่ม, ผลตอบแทนรายปี, พอร์ต |
-| `nav/{fund_id}.json` | NAV + indicator (โหลดเฉพาะตอนเปิดหน้ากองหรือหน้าเทียบ) |
+| `nav/{fund_id}.json` | NAV รายวันทั้งหมด (โหลดเฉพาะตอนเปิดหน้ากองหรือหน้าเทียบ) |
 
 NAV ในไฟล์ `nav/` เก็บวันที่แบบระยะห่าง: `t0` คือวันแรก, `dt[i]` คือจำนวนวันจากแถวก่อนหน้า
-และ indicator มีเฉพาะ `FD_SITE_INDICATOR_ROWS` แถวสุดท้าย (เริ่มที่ index `ind_from`)
+ไม่มี indicator ในไฟล์ เว็บคำนวณจาก NAV ทั้งหมดเอง (ไฟล์เล็กลงราว 70% และมี indicator ครบทุกช่วงเวลา)
 
 ## GitHub Actions
 

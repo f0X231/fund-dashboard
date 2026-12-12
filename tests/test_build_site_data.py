@@ -55,7 +55,7 @@ def site(tmp_path, monkeypatch):
     monkeypatch.setattr(bsd, "PORTFOLIO_FILE", raw / "portfolio.jsonl")
     monkeypatch.setattr(config, "NAV_DIR", nav)
     monkeypatch.setattr(config, "LAST_RUN_FILE", last_run)
-    summary = bsd.build(out_dir=out, indicator_rows=100)
+    summary = bsd.build(out_dir=out)
     return out, summary
 
 
@@ -94,7 +94,7 @@ def test_meta_json(site):
     assert not (site[0] / "last_run.json").exists()
 
 
-def test_nav_file_decodes_and_aligns_with_indicators(site):
+def test_nav_file_decodes_and_has_no_indicators(site):
     out, _ = site
     assert sorted(p.name for p in (out / "nav").iterdir()) == ["A.json"]
     nav = load(out / "nav" / "A.json")
@@ -107,11 +107,18 @@ def test_nav_file_decodes_and_aligns_with_indicators(site):
         dates.append(d.isoformat())
     assert dates == src["date"].tolist()
     assert nav["v"] == pytest.approx(src["value"].tolist())
-    assert nav["ind_from"] == len(src) - 100
-    for col in ("EMA20", "EMA50", "EMA200", "Bollinger_Upper", "Bollinger_Lower", "MACD", "MACD_Signal",
-                "MACD_Histogram", "RSI14", "%K", "%D"):
-        assert len(nav["ind"][col]) == 100, col
-    assert all(0 <= x <= 100 for x in nav["ind"]["RSI14"] if x is not None)
+    # indicators are computed in the browser (web/src/lib/indicators.ts), not shipped
+    assert set(nav) == {"fund_id", "t0", "dt", "v"}
+
+
+def test_snapshot_still_has_latest_indicators(site):
+    out, _ = site
+    a = load(out / "funds" / "A.json")["snapshot"]
+    assert a["nav_last_date"] == nav_frame()["date"].iloc[-1]
+    assert 0 <= a["rsi14"] <= 100
+    assert isinstance(a["above_ema200_streak"], int) and isinstance(a["macd_hist_streak"], int)
+    row = funds_rows(out)["A"]
+    assert row["rsi14"] == a["rsi14"] and row["above_ema200_streak"] == a["above_ema200_streak"]
 
 
 def test_detail_file_has_no_nav_but_has_portfolio_and_category_average(site):
@@ -130,7 +137,7 @@ def test_build_is_deterministic_and_removes_stale_files(site, tmp_path):
     out, _ = site
     (out / "nav" / "OLD.json").write_text("{}")
     before = {p.relative_to(out): p.read_bytes() for p in out.rglob("*.json") if p.name != "OLD.json"}
-    bsd.build(out_dir=out, indicator_rows=100)
+    bsd.build(out_dir=out)
     after = {p.relative_to(out): p.read_bytes() for p in out.rglob("*.json")}
     assert after == before
 

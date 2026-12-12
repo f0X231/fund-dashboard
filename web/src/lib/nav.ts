@@ -1,10 +1,8 @@
-import { INDICATOR_KEYS, type IndicatorKey, type NavFile, type Num } from "../types/data";
+import type { NavFile, Num } from "../types/data";
 
 export interface NavSeries {
   dates: string[]; // YYYY-MM-DD
   values: Num[];
-  /** full-length arrays, null before nav.ind_from */
-  ind: Record<IndicatorKey, Num[]>;
 }
 
 const DAY_MS = 86_400_000;
@@ -14,7 +12,7 @@ export function addDays(iso: string, days: number): string {
   return new Date(t).toISOString().slice(0, 10);
 }
 
-/** Expand the delta-encoded dates and pad indicator arrays to the full length. */
+/** Expand the delta-encoded dates. Indicators come from computeIndicators(values) when needed. */
 export function decodeNav(file: NavFile): NavSeries {
   const n = file.v.length;
   const dates: string[] = new Array(n);
@@ -23,14 +21,7 @@ export function decodeNav(file: NavFile): NavSeries {
     t += (file.dt[i] ?? 0) * DAY_MS;
     dates[i] = new Date(t).toISOString().slice(0, 10);
   }
-  const ind = {} as Record<IndicatorKey, Num[]>;
-  for (const key of INDICATOR_KEYS) {
-    const src = file.ind[key] ?? [];
-    const out: Num[] = new Array(n).fill(null);
-    for (let i = 0; i < src.length && file.ind_from + i < n; i++) out[file.ind_from + i] = src[i] ?? null;
-    ind[key] = out;
-  }
-  return { dates, values: file.v, ind };
+  return { dates, values: file.v };
 }
 
 export const RANGES = ["1M", "3M", "6M", "1Y", "3Y", "ALL"] as const;

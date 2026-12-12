@@ -51,7 +51,5 @@ CYCLE_MIN_GAP_HOURS = {
     "weekly": env_float("FINNOMENA_WEEKLY_MIN_GAP_HOURS", 96),
 }
 
-# จำนวนแถวท้ายสุดของ indicator ที่ส่งไปหน้าเว็บ (ประมาณ 2 ปีทำการ)
-SITE_INDICATOR_ROWS = env_int("FD_SITE_INDICATOR_ROWS", 500)
 # เก็บ error ใน last_run.json สูงสุดกี่รายการ (นับจำนวนจริงไว้แยก)
 MAX_LOGGED_ERRORS = 300

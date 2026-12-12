@@ -1,18 +1,16 @@
 import { describe, expect, it } from "vitest";
-import { INDICATOR_KEYS, type NavFile } from "../types/data";
+import type { NavFile } from "../types/data";
 import { addDays, commonStart, cumulativeReturn, decodeNav, rangeStart, startIndex } from "./nav";
 
 function file(): NavFile {
-  const ind = Object.fromEntries(INDICATOR_KEYS.map((k) => [k, [1, 2]])) as NavFile["ind"];
-  return { fund_id: "F1", t0: "2026-01-30", dt: [0, 1, 3, 1], v: [10, 11, null, 12], ind_from: 2, ind };
+  return { fund_id: "F1", t0: "2026-01-30", dt: [0, 1, 3, 1], v: [10, 11, null, 12] };
 }
 
 describe("decodeNav", () => {
-  it("expands delta dates and pads indicators", () => {
+  it("expands delta dates", () => {
     const nav = decodeNav(file());
     expect(nav.dates).toEqual(["2026-01-30", "2026-01-31", "2026-02-03", "2026-02-04"]);
     expect(nav.values).toEqual([10, 11, null, 12]);
-    expect(nav.ind.EMA20).toEqual([null, null, 1, 2]);
   });
 });
 
