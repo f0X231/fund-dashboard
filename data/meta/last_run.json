@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-13T01:45:21+00:00",
-  "data_date": "2026-12-11",
+  "updated_at": "2026-12-15T15:05:12+00:00",
+  "data_date": "2026-12-15",
   "fund_count": 3658,
   "active_fund_count": 3623,
   "resume": {
     "daily": {
       "cycle_started_at": "2026-12-12T07:21:43+00:00",
-      "next_fund_id": "F00001EEKB",
-      "done": 2170,
-      "total": 3655,
-      "completed_at": null,
-      "last_stop_reason": "time_budget"
+      "next_fund_id": null,
+      "done": 3624,
+      "total": 3624,
+      "completed_at": "2026-12-15T15:05:12+00:00",
+      "last_stop_reason": null
     },
     "weekly": {
       "cycle_started_at": "2026-12-11T03:13:56+00:00",
@@ -67,36 +67,37 @@
       ]
     },
     "daily": {
-      "started_at": "2026-12-12T07:21:43+00:00",
-      "finished_at": "2026-12-12T12:18:49+00:00",
-      "duration_sec": 17826,
+      "started_at": "2026-12-15T11:48:10+00:00",
+      "finished_at": "2026-12-15T15:05:12+00:00",
+      "duration_sec": 11822,
       "mode": "cycle",
-      "funds_planned": 3655,
-      "funds_processed": 2170,
-      "stopped_reason": "time_budget",
-      "stop_message": "time budget used up",
+      "funds_planned": 1454,
+      "funds_processed": 1454,
+      "stopped_reason": null,
+      "stop_message": null,
       "steps": {
         "performance": {
-          "ok": 2170,
+          "ok": 1454,
           "failed": 0,
           "stored": 3658
         },
         "nav": {
-          "ok": 2170,
+          "ok": 1454,
           "failed": 0,
-          "updated": 2133,
-          "new_rows": 2399,
-          "up_to_date": 37
+          "updated": 1352,
+          "new_rows": 3449,
+          "up_to_date": 97,
+          "no_new_data": 5
         }
       },
       "stats": {
-        "requests": 4303,
+        "requests": 2811,
         "http_429": 0,
         "http_5xx": 0,
         "network_errors": 0,
         "retries": 0,
-        "long_pauses": 86,
-        "sleep_sec": 16869
+        "long_pauses": 56,
+        "sleep_sec": 11009
       },
       "error_count": 0,
       "errors": []
