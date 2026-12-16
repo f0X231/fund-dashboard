@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-16T12:13:07+00:00",
+  "updated_at": "2026-12-16T14:50:01+00:00",
   "data_date": "2026-12-15",
   "fund_count": 3658,
   "active_fund_count": 3623,
   "resume": {
     "daily": {
       "cycle_started_at": "2026-12-16T07:16:06+00:00",
-      "next_fund_id": "F00001E4AQ",
-      "done": 2132,
+      "next_fund_id": null,
+      "done": 3623,
       "total": 3623,
-      "completed_at": null,
-      "last_stop_reason": "time_budget"
+      "completed_at": "2026-12-16T14:50:01+00:00",
+      "last_stop_reason": null
     },
     "weekly": {
       "cycle_started_at": "2026-12-11T03:13:56+00:00",
@@ -67,36 +67,37 @@
       ]
     },
     "daily": {
-      "started_at": "2026-12-16T07:16:06+00:00",
-      "finished_at": "2026-12-16T12:13:07+00:00",
-      "duration_sec": 17821,
+      "started_at": "2026-12-16T12:13:58+00:00",
+      "finished_at": "2026-12-16T14:50:01+00:00",
+      "duration_sec": 9363,
       "mode": "cycle",
-      "funds_planned": 3623,
-      "funds_processed": 2132,
-      "stopped_reason": "time_budget",
-      "stop_message": "time budget used up",
+      "funds_planned": 1491,
+      "funds_processed": 1491,
+      "stopped_reason": null,
+      "stop_message": null,
       "steps": {
         "performance": {
-          "ok": 2132,
+          "ok": 1491,
           "failed": 0,
           "stored": 3658
         },
         "nav": {
-          "ok": 2132,
+          "ok": 1491,
           "failed": 0,
-          "updated": 2112,
-          "new_rows": 5162,
-          "up_to_date": 20
+          "updated": 795,
+          "new_rows": 1263,
+          "up_to_date": 691,
+          "no_new_data": 5
         }
       },
       "stats": {
-        "requests": 4244,
+        "requests": 2291,
         "http_429": 0,
         "http_5xx": 0,
         "network_errors": 0,
         "retries": 0,
-        "long_pauses": 84,
-        "sleep_sec": 16599
+        "long_pauses": 45,
+        "sleep_sec": 8708
       },
       "error_count": 0,
       "errors": []
