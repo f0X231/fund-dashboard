@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-15T15:05:12+00:00",
+  "updated_at": "2026-12-16T12:13:07+00:00",
   "data_date": "2026-12-15",
   "fund_count": 3658,
   "active_fund_count": 3623,
   "resume": {
     "daily": {
-      "cycle_started_at": "2026-12-12T07:21:43+00:00",
-      "next_fund_id": null,
-      "done": 3624,
-      "total": 3624,
-      "completed_at": "2026-12-15T15:05:12+00:00",
-      "last_stop_reason": null
+      "cycle_started_at": "2026-12-16T07:16:06+00:00",
+      "next_fund_id": "F00001E4AQ",
+      "done": 2132,
+      "total": 3623,
+      "completed_at": null,
+      "last_stop_reason": "time_budget"
     },
     "weekly": {
       "cycle_started_at": "2026-12-11T03:13:56+00:00",
@@ -67,37 +67,36 @@
       ]
     },
     "daily": {
-      "started_at": "2026-12-15T11:48:10+00:00",
-      "finished_at": "2026-12-15T15:05:12+00:00",
-      "duration_sec": 11822,
+      "started_at": "2026-12-16T07:16:06+00:00",
+      "finished_at": "2026-12-16T12:13:07+00:00",
+      "duration_sec": 17821,
       "mode": "cycle",
-      "funds_planned": 1454,
-      "funds_processed": 1454,
-      "stopped_reason": null,
-      "stop_message": null,
+      "funds_planned": 3623,
+      "funds_processed": 2132,
+      "stopped_reason": "time_budget",
+      "stop_message": "time budget used up",
       "steps": {
         "performance": {
-          "ok": 1454,
+          "ok": 2132,
           "failed": 0,
           "stored": 3658
         },
         "nav": {
-          "ok": 1454,
+          "ok": 2132,
           "failed": 0,
-          "updated": 1352,
-          "new_rows": 3449,
-          "up_to_date": 97,
-          "no_new_data": 5
+          "updated": 2112,
+          "new_rows": 5162,
+          "up_to_date": 20
         }
       },
       "stats": {
-        "requests": 2811,
+        "requests": 4244,
         "http_429": 0,
         "http_5xx": 0,
         "network_errors": 0,
         "retries": 0,
-        "long_pauses": 56,
-        "sleep_sec": 11009
+        "long_pauses": 84,
+        "sleep_sec": 16599
       },
       "error_count": 0,
       "errors": []
