@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-18T00:26:39+00:00",
+  "updated_at": "2026-12-18T04:38:06+00:00",
   "data_date": "2026-12-17",
   "fund_count": 3658,
   "active_fund_count": 3623,
   "resume": {
     "daily": {
       "cycle_started_at": "2026-12-17T19:29:34+00:00",
-      "next_fund_id": "F00001E8TX",
-      "done": 2144,
+      "next_fund_id": null,
+      "done": 3623,
       "total": 3623,
-      "completed_at": null,
-      "last_stop_reason": "time_budget"
+      "completed_at": "2026-12-18T04:38:06+00:00",
+      "last_stop_reason": null
     },
     "weekly": {
       "cycle_started_at": "2026-12-11T03:13:56+00:00",
@@ -67,37 +67,37 @@
       ]
     },
     "daily": {
-      "started_at": "2026-12-17T19:29:34+00:00",
-      "finished_at": "2026-12-18T00:26:39+00:00",
-      "duration_sec": 17825,
+      "started_at": "2026-12-18T01:19:00+00:00",
+      "finished_at": "2026-12-18T04:38:06+00:00",
+      "duration_sec": 11946,
       "mode": "cycle",
-      "funds_planned": 3623,
-      "funds_processed": 2144,
-      "stopped_reason": "time_budget",
-      "stop_message": "time budget used up",
+      "funds_planned": 1479,
+      "funds_processed": 1479,
+      "stopped_reason": null,
+      "stop_message": null,
       "steps": {
         "performance": {
-          "ok": 2144,
+          "ok": 1479,
           "failed": 0,
           "stored": 3658
         },
         "nav": {
-          "ok": 2144,
+          "ok": 1479,
           "failed": 0,
-          "updated": 2118,
-          "new_rows": 3385,
-          "up_to_date": 25,
-          "no_new_data": 1
+          "updated": 1371,
+          "new_rows": 2034,
+          "up_to_date": 102,
+          "no_new_data": 6
         }
       },
       "stats": {
-        "requests": 4265,
+        "requests": 2858,
         "http_429": 0,
         "http_5xx": 0,
         "network_errors": 2,
         "retries": 2,
-        "long_pauses": 85,
-        "sleep_sec": 16540
+        "long_pauses": 57,
+        "sleep_sec": 11060
       },
       "error_count": 0,
       "errors": []
