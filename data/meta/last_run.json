@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T10:52:10+00:00",
+  "updated_at": "2026-12-19T17:48:52+00:00",
   "data_date": "2026-12-18",
   "fund_count": 3670,
   "active_fund_count": 3623,
@@ -14,8 +14,8 @@
     },
     "weekly": {
       "cycle_started_at": "2026-12-19T05:55:03+00:00",
-      "next_fund_id": "F000015KUW",
-      "done": 1452,
+      "next_fund_id": "F00001QG6K",
+      "done": 2872,
       "total": 3670,
       "completed_at": null,
       "last_stop_reason": "time_budget"
@@ -23,39 +23,39 @@
   },
   "jobs": {
     "weekly": {
-      "started_at": "2026-12-19T05:55:01+00:00",
-      "finished_at": "2026-12-19T10:52:10+00:00",
-      "duration_sec": 17829,
+      "started_at": "2026-12-19T12:51:03+00:00",
+      "finished_at": "2026-12-19T17:48:51+00:00",
+      "duration_sec": 17868,
       "mode": "cycle",
-      "funds_planned": 3670,
-      "funds_processed": 1452,
+      "funds_planned": 2218,
+      "funds_processed": 1420,
       "stopped_reason": "time_budget",
       "stop_message": "time budget used up",
       "steps": {
         "overview": {
-          "ok": 1452,
+          "ok": 1420,
           "failed": 0,
           "stored": 3658
         },
         "fee": {
-          "ok": 1449,
+          "ok": 1416,
           "failed": 0,
           "stored": 3622
         },
         "portfolio": {
-          "ok": 1449,
+          "ok": 1416,
           "failed": 0,
           "stored": 3630
         }
       },
       "stats": {
-        "requests": 4351,
+        "requests": 4253,
         "http_429": 0,
         "http_5xx": 0,
         "network_errors": 0,
         "retries": 0,
-        "long_pauses": 87,
-        "sleep_sec": 16682
+        "long_pauses": 85,
+        "sleep_sec": 16725
       },
       "error_count": 0,
       "errors": []
