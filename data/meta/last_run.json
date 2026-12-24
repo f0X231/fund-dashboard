@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-24T01:21:10+00:00",
+  "updated_at": "2026-12-24T05:45:36+00:00",
   "data_date": "2026-12-23",
   "fund_count": 3670,
   "active_fund_count": 3626,
   "resume": {
     "daily": {
       "cycle_started_at": "2026-12-23T20:22:41+00:00",
-      "next_fund_id": "F00001E1SJ",
-      "done": 2111,
+      "next_fund_id": null,
+      "done": 3626,
       "total": 3626,
-      "completed_at": null,
-      "last_stop_reason": "time_budget"
+      "completed_at": "2026-12-24T05:45:36+00:00",
+      "last_stop_reason": null
     },
     "weekly": {
       "cycle_started_at": "2026-12-19T05:55:03+00:00",
@@ -61,36 +61,37 @@
       "errors": []
     },
     "daily": {
-      "started_at": "2026-12-23T20:22:41+00:00",
-      "finished_at": "2026-12-24T01:21:10+00:00",
-      "duration_sec": 17909,
+      "started_at": "2026-12-24T02:20:42+00:00",
+      "finished_at": "2026-12-24T05:45:36+00:00",
+      "duration_sec": 12293,
       "mode": "cycle",
-      "funds_planned": 3626,
-      "funds_processed": 2111,
-      "stopped_reason": "time_budget",
-      "stop_message": "time budget used up",
+      "funds_planned": 1515,
+      "funds_processed": 1515,
+      "stopped_reason": null,
+      "stop_message": null,
       "steps": {
         "performance": {
-          "ok": 2111,
+          "ok": 1515,
           "failed": 0,
           "stored": 3670
         },
         "nav": {
-          "ok": 2111,
+          "ok": 1515,
           "failed": 0,
-          "updated": 2091,
-          "new_rows": 3076,
-          "up_to_date": 20
+          "updated": 1409,
+          "new_rows": 1921,
+          "up_to_date": 100,
+          "no_new_data": 6
         }
       },
       "stats": {
-        "requests": 4202,
+        "requests": 2931,
         "http_429": 0,
-        "http_5xx": 0,
+        "http_5xx": 1,
         "network_errors": 0,
-        "retries": 0,
-        "long_pauses": 84,
-        "sleep_sec": 16753
+        "retries": 1,
+        "long_pauses": 58,
+        "sleep_sec": 11347
       },
       "error_count": 0,
       "errors": []
