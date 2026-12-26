@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-26T04:43:34+00:00",
+  "updated_at": "2026-12-26T11:55:43+00:00",
   "data_date": "2026-12-25",
-  "fund_count": 3670,
-  "active_fund_count": 3626,
+  "fund_count": 3687,
+  "active_fund_count": 3625,
   "resume": {
     "daily": {
       "cycle_started_at": "2026-12-25T20:21:46+00:00",
@@ -13,49 +13,49 @@
       "last_stop_reason": null
     },
     "weekly": {
-      "cycle_started_at": "2026-12-19T05:55:03+00:00",
-      "next_fund_id": null,
-      "done": 3670,
-      "total": 3670,
-      "completed_at": "2026-12-20T08:29:11+00:00",
-      "last_stop_reason": null
+      "cycle_started_at": "2026-12-26T06:58:38+00:00",
+      "next_fund_id": "F000015IAT",
+      "done": 1439,
+      "total": 3687,
+      "completed_at": null,
+      "last_stop_reason": "time_budget"
     }
   },
   "jobs": {
     "weekly": {
-      "started_at": "2026-12-20T05:49:03+00:00",
-      "finished_at": "2026-12-20T08:29:11+00:00",
-      "duration_sec": 9608,
+      "started_at": "2026-12-26T06:58:35+00:00",
+      "finished_at": "2026-12-26T11:55:42+00:00",
+      "duration_sec": 17827,
       "mode": "cycle",
-      "funds_planned": 798,
-      "funds_processed": 798,
-      "stopped_reason": null,
-      "stop_message": null,
+      "funds_planned": 3687,
+      "funds_processed": 1439,
+      "stopped_reason": "time_budget",
+      "stop_message": "time budget used up",
       "steps": {
         "overview": {
-          "ok": 798,
+          "ok": 1439,
           "failed": 0,
           "stored": 3670
         },
         "fee": {
-          "ok": 761,
+          "ok": 1435,
           "failed": 0,
           "stored": 3635
         },
         "portfolio": {
-          "ok": 761,
+          "ok": 1435,
           "failed": 0,
           "stored": 3642
         }
       },
       "stats": {
-        "requests": 2321,
+        "requests": 4310,
         "http_429": 0,
         "http_5xx": 0,
         "network_errors": 0,
         "retries": 0,
-        "long_pauses": 46,
-        "sleep_sec": 8916
+        "long_pauses": 86,
+        "sleep_sec": 16849
       },
       "error_count": 0,
       "errors": []
