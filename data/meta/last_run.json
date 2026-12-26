@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-26T01:18:50+00:00",
+  "updated_at": "2026-12-26T04:43:34+00:00",
   "data_date": "2026-12-25",
   "fund_count": 3670,
   "active_fund_count": 3626,
   "resume": {
     "daily": {
       "cycle_started_at": "2026-12-25T20:21:46+00:00",
-      "next_fund_id": "F00001I1W4",
-      "done": 2406,
+      "next_fund_id": null,
+      "done": 3626,
       "total": 3626,
-      "completed_at": null,
-      "last_stop_reason": "time_budget"
+      "completed_at": "2026-12-26T04:43:34+00:00",
+      "last_stop_reason": null
     },
     "weekly": {
       "cycle_started_at": "2026-12-19T05:55:03+00:00",
@@ -61,42 +61,43 @@
       "errors": []
     },
     "daily": {
-      "started_at": "2026-12-25T20:21:46+00:00",
-      "finished_at": "2026-12-26T01:18:50+00:00",
-      "duration_sec": 17824,
+      "started_at": "2026-12-26T02:08:46+00:00",
+      "finished_at": "2026-12-26T04:43:34+00:00",
+      "duration_sec": 9288,
       "mode": "cycle",
-      "funds_planned": 3626,
-      "funds_processed": 2406,
-      "stopped_reason": "time_budget",
-      "stop_message": "time budget used up",
+      "funds_planned": 1220,
+      "funds_processed": 1220,
+      "stopped_reason": null,
+      "stop_message": null,
       "steps": {
         "performance": {
-          "ok": 2405,
+          "ok": 1219,
           "failed": 1,
           "stored": 3670
         },
         "nav": {
-          "ok": 2406,
+          "ok": 1220,
           "failed": 0,
-          "updated": 1876,
-          "new_rows": 2179,
-          "up_to_date": 530
+          "updated": 929,
+          "new_rows": 1025,
+          "up_to_date": 277,
+          "no_new_data": 14
         }
       },
       "stats": {
-        "requests": 4282,
+        "requests": 2163,
         "http_429": 0,
         "http_5xx": 0,
         "network_errors": 0,
         "retries": 0,
-        "long_pauses": 85,
-        "sleep_sec": 16672
+        "long_pauses": 43,
+        "sleep_sec": 8699
       },
       "error_count": 1,
       "errors": [
         {
           "step": "performance",
-          "fund_id": "F000014HU5",
+          "fund_id": "F00001Q4X9",
           "error": "FetchError: HTTP 404: {\"message\":\"Can't connect to server.\"}"
         }
       ]
