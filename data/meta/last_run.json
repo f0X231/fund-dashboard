@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-30T02:38:29+00:00",
+  "updated_at": "2026-12-30T05:28:50+00:00",
   "data_date": "2026-12-29",
   "fund_count": 3687,
   "active_fund_count": 3637,
   "resume": {
     "daily": {
       "cycle_started_at": "2026-12-29T21:41:28+00:00",
-      "next_fund_id": "F00001EVHC",
-      "done": 2257,
+      "next_fund_id": null,
+      "done": 3637,
       "total": 3637,
-      "completed_at": null,
-      "last_stop_reason": "time_budget"
+      "completed_at": "2026-12-30T05:28:50+00:00",
+      "last_stop_reason": null
     },
     "weekly": {
       "cycle_started_at": "2026-12-26T06:58:38+00:00",
@@ -61,36 +61,37 @@
       "errors": []
     },
     "daily": {
-      "started_at": "2026-12-29T21:41:28+00:00",
-      "finished_at": "2026-12-30T02:38:29+00:00",
-      "duration_sec": 17821,
+      "started_at": "2026-12-30T02:39:39+00:00",
+      "finished_at": "2026-12-30T05:28:50+00:00",
+      "duration_sec": 10151,
       "mode": "cycle",
-      "funds_planned": 3637,
-      "funds_processed": 2257,
-      "stopped_reason": "time_budget",
-      "stop_message": "time budget used up",
+      "funds_planned": 1380,
+      "funds_processed": 1380,
+      "stopped_reason": null,
+      "stop_message": null,
       "steps": {
         "performance": {
-          "ok": 2257,
+          "ok": 1380,
           "failed": 0,
           "stored": 3687
         },
         "nav": {
-          "ok": 2257,
+          "ok": 1380,
           "failed": 0,
-          "updated": 2017,
-          "new_rows": 2034,
-          "up_to_date": 240
+          "updated": 1101,
+          "new_rows": 1208,
+          "up_to_date": 274,
+          "no_new_data": 5
         }
       },
       "stats": {
-        "requests": 4274,
+        "requests": 2486,
         "http_429": 0,
         "http_5xx": 0,
         "network_errors": 0,
         "retries": 0,
-        "long_pauses": 85,
-        "sleep_sec": 16548
+        "long_pauses": 49,
+        "sleep_sec": 9476
       },
       "error_count": 0,
       "errors": []
