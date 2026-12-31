@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-30T05:28:50+00:00",
-  "data_date": "2026-12-29",
+  "updated_at": "2026-12-31T01:57:04+00:00",
+  "data_date": "2026-12-30",
   "fund_count": 3687,
   "active_fund_count": 3637,
   "resume": {
     "daily": {
-      "cycle_started_at": "2026-12-29T21:41:28+00:00",
-      "next_fund_id": null,
-      "done": 3637,
+      "cycle_started_at": "2026-12-30T21:00:00+00:00",
+      "next_fund_id": "F00001EL8O",
+      "done": 2185,
       "total": 3637,
-      "completed_at": "2026-12-30T05:28:50+00:00",
-      "last_stop_reason": null
+      "completed_at": null,
+      "last_stop_reason": "time_budget"
     },
     "weekly": {
       "cycle_started_at": "2026-12-26T06:58:38+00:00",
@@ -61,40 +61,61 @@
       "errors": []
     },
     "daily": {
-      "started_at": "2026-12-30T02:39:39+00:00",
-      "finished_at": "2026-12-30T05:28:50+00:00",
-      "duration_sec": 10151,
+      "started_at": "2026-12-30T21:00:00+00:00",
+      "finished_at": "2026-12-31T01:57:04+00:00",
+      "duration_sec": 17824,
       "mode": "cycle",
-      "funds_planned": 1380,
-      "funds_processed": 1380,
-      "stopped_reason": null,
-      "stop_message": null,
+      "funds_planned": 3637,
+      "funds_processed": 2185,
+      "stopped_reason": "time_budget",
+      "stop_message": "time budget used up",
       "steps": {
         "performance": {
-          "ok": 1380,
-          "failed": 0,
+          "ok": 2184,
+          "failed": 1,
           "stored": 3687
         },
         "nav": {
-          "ok": 1380,
-          "failed": 0,
-          "updated": 1101,
-          "new_rows": 1208,
-          "up_to_date": 274,
-          "no_new_data": 5
+          "ok": 2182,
+          "failed": 3,
+          "updated": 2086,
+          "new_rows": 2237,
+          "up_to_date": 86,
+          "no_new_data": 10
         }
       },
       "stats": {
-        "requests": 2486,
+        "requests": 4284,
         "http_429": 0,
         "http_5xx": 0,
         "network_errors": 0,
         "retries": 0,
-        "long_pauses": 49,
-        "sleep_sec": 9476
+        "long_pauses": 85,
+        "sleep_sec": 16650
       },
-      "error_count": 0,
-      "errors": []
+      "error_count": 4,
+      "errors": [
+        {
+          "step": "performance",
+          "fund_id": "F000000RJH",
+          "error": "FetchError: HTTP 404: {\"message\":\"Can't connect to server.\"}"
+        },
+        {
+          "step": "nav",
+          "fund_id": "F00000VQ5R",
+          "error": "FetchError: HTTP 404: {\"message\":\"Can't connect to server.\"}"
+        },
+        {
+          "step": "nav",
+          "fund_id": "F0000151BJ",
+          "error": "FetchError: HTTP 404: {\"message\":\"Can't connect to server.\"}"
+        },
+        {
+          "step": "nav",
+          "fund_id": "F000016E65",
+          "error": "FetchError: HTTP 404: {\"message\":\"Can't connect to server.\"}"
+        }
+      ]
     }
   }
 }
