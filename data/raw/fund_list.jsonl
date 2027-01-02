@@ -2065,7 +2065,7 @@
 {"aimc_category_id": "LC00002477", "fund_id": "F00001DYEJ", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ ดัชนีหุ้น Asia ex Japan (ชนิดสะสมมูลค่า)", "short_code": "SCBAXJ(A)"}
 {"aimc_category_id": "LC00002477", "fund_id": "F00001DYEL", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ ดัชนีหุ้น Asia ex Japan (ชนิดเพื่อการออม)", "short_code": "SCBAXJ(SSF)"}
 {"aimc_category_id": "LC00002499", "fund_id": "F00001DZ14", "is_nter_pick": false, "name_th": "กองทุนเปิด ดาโอ ไทย ทริกเกอร์ 6M", "short_code": "DAOL-THAITRIG6M"}
-{"aimc_category_id": "LC00002475", "fund_id": "F00001DZ6Z", "is_nter_pick": false, "name_th": "กองทุนเปิด พรินซิเพิล โกลบอล โกรท อิควิตี้ ชนิดสะสมมูลค่า", "short_code": "PRINCIPAL GGE-A"}
+{"aimc_category_id": "LC00002475", "fund_id": "F00001DZ6Z", "is_nter_pick": false, "name_th": "กองทุนเปิดพรินซิเพิล โกลบอล อิควิตี้ แอพโซลูท รีเทิร์น ชนิดสะสมมูลค่า", "short_code": "PRINCIPAL GEAR-A"}
 {"aimc_category_id": "LC00002659", "fund_id": "F00001DZLP", "is_nter_pick": false, "name_th": "กองทุนเปิด ยูไนเต็ด โกลบอล เรียล เอสเตท ฟันด์ ซีเลคชั่น ห้ามขายผู้ลงทุนรายย่อย N", "short_code": "UGREF-UI-N"}
 {"aimc_category_id": "LC00003272", "fund_id": "F00001DZLQ", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ แพลทตินัม โกลบอล ฟันด์ (ชนิดช่องทางอิเล็กทรอนิกส์)", "short_code": "SCBPGF(E)"}
 {"aimc_category_id": "LC00003272", "fund_id": "F00001DZLS", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ แพลทตินัม โกลบอล เพื่อการเลี้ยงชีพ (ชนิดสะสมมูลค่า)", "short_code": "SCBRMPGF(A)"}
@@ -2148,7 +2148,7 @@
 {"aimc_category_id": "LC00003273", "fund_id": "F00001E8TW", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ Global Value Equity (ชนิดสะสมมูลค่า)", "short_code": "SCBGVALUE(A)"}
 {"aimc_category_id": "LC00003273", "fund_id": "F00001E8TX", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ Global Value Equity (ชนิดช่องทางอิเล็กทรอนิกส์)", "short_code": "SCBGVALUE(E)"}
 {"aimc_category_id": "LC00002479", "fund_id": "F00001E8TZ", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงไทยตราสารหนี้ระยะสั้น พลัส (ชนิดเพื่อการออม)", "short_code": "KTSTPLUS-SSF"}
-{"aimc_category_id": "LC00002475", "fund_id": "F00001E9K8", "is_nter_pick": false, "name_th": "กองทุนเปิด พรินซิเพิล โกลบอล โกรท อิควิตี้ ชนิดผู้ลงทุนกลุ่ม", "short_code": "PRINCIPAL GGE-C"}
+{"aimc_category_id": "LC00002475", "fund_id": "F00001E9K8", "is_nter_pick": false, "name_th": "กองทุนเปิดพรินซิเพิล โกลบอล อิควิตี้ แอพโซลูท รีเทิร์น ชนิดผู้ลงทุนกลุ่ม", "short_code": "PRINCIPAL GEAR-C"}
 {"aimc_category_id": "LC00003273", "fund_id": "F00001EAA7", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ Global Quality Equity (ชนิดช่องทางอิเล็กทรอนิกส์)", "short_code": "SCBGQUAL(E)"}
 {"aimc_category_id": "LC00003271", "fund_id": "F00001EAA8", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็มเอฟซี โกลบอล ซัสเทนเนเบิล อินฟราสตรัคเจอร์", "short_code": "MINFRA"}
 {"aimc_category_id": "LC00002472", "fund_id": "F00001EAL8", "is_nter_pick": false, "name_th": "กองทุนเปิดพรินซิเพิล เจแปนนิส อิควิตี้ ชนิดผู้ลงทุนพิเศษ", "short_code": "PRINCIPAL JEQ-X"}
@@ -2927,7 +2927,7 @@
 {"aimc_category_id": "LC00002482", "fund_id": "F00001RVY6", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงไทยตราสารตลาดเงินภาครัฐ ชนิด KTB", "short_code": "KTSV-KTB"}
 {"aimc_category_id": "LC00002475", "fund_id": "F00001RZTP", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็กซ์สปริงเทคโนโลยีพลังงานนิวเคลียร์และยูเรเนียม", "short_code": "X-NUCTECH"}
 {"aimc_category_id": "LC00002487", "fund_id": "F00001S2UQ", "is_nter_pick": false, "name_th": "กองทุนเปิดเค โกลบอล ตราสารหนี้ระยะสั้น Unhedged", "short_code": "K-GSF(UH)"}
-{"aimc_category_id": "LC00002474", "fund_id": "F00001S2WX", "is_nter_pick": true, "name_th": "กองทุนเปิด เฟิร์ส พลัส ไชน่า โกลบอล วิชั่น", "short_code": "FP CNGLOV"}
+{"aimc_category_id": "LC00002474", "fund_id": "F00001S2WX", "is_nter_pick": false, "name_th": "กองทุนเปิด เฟิร์ส พลัส ไชน่า โกลบอล วิชั่น", "short_code": "FP CNGLOV"}
 {"aimc_category_id": "LC00002499", "fund_id": "F00001S2WZ", "is_nter_pick": false, "name_th": "กองทุนเปิด ยูไนเต็ด ไพรเวท อินฟราสตรัคเจอร์ ห้ามขายผู้ลงทุนรายย่อย ชนิดรับซื้อคืนหน่วยลงทุนแบบปกติ", "short_code": "UPINFRA-UI-N"}
 {"aimc_category_id": "LC00002475", "fund_id": "F00001S3YO", "is_nter_pick": false, "name_th": "กองทุนเปิด แอล เอช โกลบอล อิควิตี้ ซีเล็ค ชนิดสะสมมูลค่า", "short_code": "LHGSELECT-A"}
 {"aimc_category_id": "LC00002475", "fund_id": "F00001S3YP", "is_nter_pick": false, "name_th": "กองทุนเปิด แอล เอช โกลบอล อิควิตี้ ซีเล็ค ชนิดจ่ายเงินปันผล", "short_code": "LHGSELECT-D"}
@@ -3666,6 +3666,7 @@
 {"aimc_category_id": "LC00002858", "fund_id": "F00002KW6T", "is_nter_pick": false, "name_th": "กองทุนเปิดเค เอเชีย เทคโนโลยี หุ้นทุน UH", "short_code": "K-ATECHUH"}
 {"aimc_category_id": "LC00002499", "fund_id": "F00002KW6U", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงศรีพันธบัตรไทย 6M75", "short_code": "KFTGB6M75"}
 {"aimc_category_id": "LC00002635", "fund_id": "F00002KW6V", "is_nter_pick": false, "name_th": "กองทุนเปิดทาลิส WORLD HEALTH", "short_code": "TLWORLDHEALTH-X"}
+{"aimc_category_id": "LC00002499", "fund_id": "F00002KW6W", "is_nter_pick": false, "name_th": "กองทุนเปิดเค พันธบัตร 6 เดือน DS", "short_code": "K-GB6MDS"}
 {"aimc_category_id": "LC00002491", "fund_id": "F00002KW6X", "is_nter_pick": false, "name_th": "กองทุนเปิดเอ็มเอฟซี โกลบอล สตราทีจิค อัลโลเคชัน เพื่อการเลี้ยงชีพ Unhedged", "short_code": "MGALL-RMF-UH"}
 {"aimc_category_id": "LC00002635", "fund_id": "F00002KW6Y", "is_nter_pick": false, "name_th": "กองทุนเปิดทาลิส WORLD HEALTH เพื่อการเลี้ยงชีพ", "short_code": "TLWORLDHEALTHRMF"}
 {"aimc_category_id": "LC00002475", "fund_id": "F00002KWJB", "is_nter_pick": false, "name_th": "กองทุนเปิด แอล เอช โกลบอล โกลด์ ไมเนอร์ส อิควิตี้ อันเฮดจ์ เพื่อการเลี้ยงชีพ", "short_code": "LHRINGRMF-UH"}
@@ -3679,9 +3680,17 @@
 {"aimc_category_id": "LC00002475", "fund_id": "F00002KZ3U", "is_nter_pick": false, "name_th": "กองทุนเปิดทาลิส โกลบอล อิควิตี้ แอลโลเคชั่น เพื่อการเลี้ยงชีพ", "short_code": "TLA-GEQRMF"}
 {"aimc_category_id": "LC00002499", "fund_id": "F00002KZCU", "is_nter_pick": false, "name_th": "กองทุนรวมบัวหลวงธนรัฐ 22/26", "short_code": "B22/26"}
 {"aimc_category_id": "LC00003269", "fund_id": "F00002KZCV", "is_nter_pick": false, "name_th": "กองทุนเปิด ดาโอ ไชน่า เซมิคอนดักเตอร์", "short_code": "DAOL-CHINASEMI"}
+{"aimc_category_id": "LC00002499", "fund_id": "F00002KZCW", "is_nter_pick": false, "name_th": "กองทุนเปิดเค พันธบัตร 6 เดือน DT", "short_code": "K-GB6MDT"}
+{"aimc_category_id": "LC00002499", "fund_id": "F00002KZCX", "is_nter_pick": false, "name_th": "กองทุนเปิดเค พันธบัตรต่างประเทศ 6MT USD", "short_code": "K-FGB6MT(USD)"}
+{"aimc_category_id": "LC00002499", "fund_id": "F00002KZCY", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงไทยพันธบัตร 3M22S", "short_code": "KTGOV3M22S"}
 {"aimc_category_id": "LC00002499", "fund_id": "F00002KZCZ", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ตราสารภาครัฐ 3 เดือน 128", "short_code": "SCBSB3M128"}
 {"aimc_category_id": "LC00002499", "fund_id": "F00002KZD0", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ตราสารภาครัฐ 6 เดือน 110", "short_code": "SCBSB6M110"}
 {"aimc_category_id": "LC00002475", "fund_id": "F00002KZD1", "is_nter_pick": false, "name_th": "กองทุนเปิดทาลิส WORLD 100", "short_code": "TLWORLD100"}
 {"aimc_category_id": "LC00002475", "fund_id": "F00002KZD2", "is_nter_pick": false, "name_th": "กองทุนเปิดทาลิส WORLD 100 เพื่อการเลี้ยงชีพ", "short_code": "TLWORLD100RMF"}
+{"aimc_category_id": "LC00002499", "fund_id": "F00002L00T", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงศรีพันธบัตรไทย 6M76", "short_code": "KFTGB6M76"}
 {"aimc_category_id": "LC00002475", "fund_id": "F00002L00U", "is_nter_pick": false, "name_th": "กองทุนเปิดเค Global Next Generation UH", "short_code": "K-GNEXTUH"}
+{"aimc_category_id": "LC00002499", "fund_id": "F00002L00V", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ตราสารภาครัฐ 3 เดือน 129", "short_code": "SCBSB3M129"}
+{"aimc_category_id": "LC00002499", "fund_id": "F00002L00W", "is_nter_pick": false, "name_th": "กองทุนเปิดกรุงไทยพันธบัตร 3M23S", "short_code": "KTGOV3M23S"}
+{"aimc_category_id": "LC00002499", "fund_id": "F00002L00X", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยพาณิชย์ตราสารภาครัฐ 6 เดือน 111", "short_code": "SCBSB6M111"}
+{"aimc_category_id": "LC00002499", "fund_id": "F00002L00Y", "is_nter_pick": false, "name_th": "กองทุนเปิด ยูไนเต็ด ตราสารภาครัฐ 6 เดือน 6", "short_code": "USOV6M6"}
 {"aimc_category_id": "LC00002660", "fund_id": "FOUSA06LQF", "is_nter_pick": false, "name_th": "กองทุนเปิดไทยเด็กซ์เซ็ท 50 อีทีเอฟ", "short_code": "TDEX"}

@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-02T01:45:31+00:00",
+  "updated_at": "2027-01-02T12:26:10+00:00",
   "data_date": "2026-12-30",
-  "fund_count": 3687,
-  "active_fund_count": 3637,
+  "fund_count": 3696,
+  "active_fund_count": 3636,
   "resume": {
     "daily": {
       "cycle_started_at": "2027-01-01T21:32:45+00:00",
@@ -13,52 +13,58 @@
       "last_stop_reason": null
     },
     "weekly": {
-      "cycle_started_at": "2026-12-26T06:58:38+00:00",
-      "next_fund_id": null,
-      "done": 3687,
-      "total": 3687,
-      "completed_at": "2026-12-27T09:30:51+00:00",
-      "last_stop_reason": null
+      "cycle_started_at": "2027-01-02T07:28:31+00:00",
+      "next_fund_id": "F000015GA9",
+      "done": 1420,
+      "total": 3696,
+      "completed_at": null,
+      "last_stop_reason": "time_budget"
     }
   },
   "jobs": {
     "weekly": {
-      "started_at": "2026-12-27T06:46:13+00:00",
-      "finished_at": "2026-12-27T09:30:51+00:00",
-      "duration_sec": 9878,
+      "started_at": "2027-01-02T07:28:29+00:00",
+      "finished_at": "2027-01-02T12:26:09+00:00",
+      "duration_sec": 17860,
       "mode": "cycle",
-      "funds_planned": 799,
-      "funds_processed": 799,
-      "stopped_reason": null,
-      "stop_message": null,
+      "funds_planned": 3696,
+      "funds_processed": 1420,
+      "stopped_reason": "time_budget",
+      "stop_message": "time budget used up",
       "steps": {
         "overview": {
-          "ok": 799,
+          "ok": 1420,
           "failed": 0,
           "stored": 3687
         },
         "fee": {
-          "ok": 759,
-          "failed": 0,
+          "ok": 1414,
+          "failed": 1,
           "stored": 3652
         },
         "portfolio": {
-          "ok": 759,
+          "ok": 1415,
           "failed": 0,
           "stored": 3659
         }
       },
       "stats": {
-        "requests": 2318,
+        "requests": 4251,
         "http_429": 0,
         "http_5xx": 0,
         "network_errors": 0,
         "retries": 0,
-        "long_pauses": 46,
-        "sleep_sec": 9209
+        "long_pauses": 85,
+        "sleep_sec": 16721
       },
-      "error_count": 0,
-      "errors": []
+      "error_count": 1,
+      "errors": [
+        {
+          "step": "fee",
+          "fund_id": "F00000Z177",
+          "error": "FetchError: HTTP 404: {\"message\":\"Can't connect to server.\"}"
+        }
+      ]
     },
     "daily": {
       "started_at": "2027-01-01T21:32:45+00:00",
